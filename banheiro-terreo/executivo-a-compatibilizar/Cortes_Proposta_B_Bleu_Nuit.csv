@@ -1,0 +1,716 @@
+Warning: truncated output (original token count: 12398)
+Total output lines: 880
+
+Face;Superficie;Fiada.Coluna;u0_mm;v0_mm;Largura_mm;Altura_mm;Inteira
+P1;Fundo do box / nicho;1.1;0.0;0.0;31.0;155.0;False
+P1;Fundo do box / nicho;1.2;33.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.3;190.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.4;347.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.5;504.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.6;661.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.7;818.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.8;975.0;0.0;155.0;155.0;True
+P1;Fundo do box / nicho;1.9;1132.0;0.0;38.0;155.0;False
+P1;Fundo do box / nicho;2.1;0.0;157.0;31.0;155.0;False
+P1;Fundo do box / nicho;2.2;33.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.3;190.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.4;347.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.5;504.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.6;661.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.7;818.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.8;975.0;157.0;155.0;155.0;True
+P1;Fundo do box / nicho;2.9;1132.0;157.0;38.0;155.0;False
+P1;Fundo do box / nicho;3.1;0.0;314.0;31.0;155.0;False
+P1;Fundo do box / nicho;3.2;33.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.3;190.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.4;347.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.5;504.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.6;661.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.7;818.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.8;975.0;314.0;155.0;155.0;True
+P1;Fundo do box / nicho;3.9;1132.0;314.0;38.0;155.0;False
+P1;Fundo do box / nicho;4.1;0.0;471.0;31.0;155.0;False
+P1;Fundo do box / nicho;4.2;33.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.3;190.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.4;347.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.5;504.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.6;661.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.7;818.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.8;975.0;471.0;155.0;155.0;True
+P1;Fundo do box / nicho;4.9;1132.0;471.0;38.0;155.0;False
+P1;Fundo do box / nicho;5.1;0.0;628.0;31.0;155.0;False
+P1;Fundo do box / nicho;5.2;33.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.3;190.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.4;347.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.5;504.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.6;661.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.7;818.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.8;975.0;628.0;155.0;155.0;True
+P1;Fundo do box / nicho;5.9;1132.0;628.0;38.0;155.0;False
+P1;Fundo do box / nicho;6.1;0.0;785.0;31.0;155.0;False
+P1;Fundo do box / nicho;6.2;33.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.3;190.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.4;347.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.5;504.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.6;661.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.7;818.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.8;975.0;785.0;155.0;155.0;True
+P1;Fundo do box / nicho;6.9;1132.0;785.0;38.0;155.0;False
+P1;Fundo do box / nicho;7.1;0.0;942.0;31.0;155.0;False
+P1;Fundo do box / nicho;7.2;33.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.3;190.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.4;347.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.5;504.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.6;661.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.7;818.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.8;975.0;942.0;155.0;155.0;True
+P1;Fundo do box / nicho;7.9;1132.0;942.0;38.0;155.0;False
+P1;Fundo do box / nicho;8.1;0.0;1498;31.0;70.0;False
+P1;Fundo do box / nicho;8.2;33.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.3;190.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.4;347.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.5;504.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.6;661.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.7;818.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.8;975.0;1498;155.0;70.0;False
+P1;Fundo do box / nicho;8.9;1132.0;1498;38.0;70.0;False
+P1;Fundo do box / nicho;9.1;0.0;1570.0;31.0;155.0;False
+P1;Fundo do box / nicho;9.2;33.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.3;190.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.4;347.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.5;504.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.6;661.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.7;818.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.8;975.0;1570.0;155.0;155.0;True
+P1;Fundo do box / nicho;9.9;1132.0;1570.0;38.0;155.0;False
+P1;Fundo do box / nicho;10.1;0.0;1727.0;31.0;155.0;False
+P1;Fundo do box / nicho;10.2;33.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.3;190.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.4;347.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.5;504.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.6;661.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.7;818.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.8;975.0;1727.0;155.0;155.0;True
+P1;Fundo do box / nicho;10.9;1132.0;1727.0;38.0;155.0;False
+P1;Fundo do box / nicho;11.1;0.0;1884.0;31.0;155.0;False
+P1;Fundo do box / nicho;11.2;33.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.3;190.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.4;347.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.5;504.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.6;661.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.7;818.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.8;975.0;1884.0;155.0;155.0;True
+P1;Fundo do box / nicho;11.9;1132.0;1884.0;38.0;155.0;False
+P1;Fundo do box / nicho;12.1;0.0;2041.0;31.0;155.0;False
+P1;Fundo do box / nicho;12.2;33.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.3;190.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.4;347.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.5;504.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.6;661.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.7;818.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.8;975.0;2041.0;155.0;155.0;True
+P1;Fundo do box / nicho;12.9;1132.0;2041.0;38.0;155.0;False
+P1;Fundo do box / nicho;13.1;0.0;2198.0;31.0;155.0;False
+P1;Fundo do box / nicho;13.2;33.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.3;190.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.4;347.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.5;504.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.6;661.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.7;818.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.8;975.0;2198.0;155.0;155.0;True
+P1;Fundo do box / nicho;13.9;1132.0;2198.0;38.0;155.0;False
+P1;Fundo do box / nicho;14.1;0.0;2355.0;31.0;143.0;False
+P1;Fundo do box / nicho;14.2;33.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.3;190.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.4;347.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.5;504.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.6;661.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.7;818.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.8;975.0;2355.0;155.0;143.0;False
+P1;Fundo do box / nicho;14.9;1132.0;2355.0;38.0;143.0;False
+P2;Face da AT no box;1.1;0.0;0.0;46.5;155.0;False
+P2;Face da AT no box;1.2;48.5;0.0;155.0;155.0;True
+P2;Face da AT no box;1.3;205.5;0.0;155.0;155.0;True
+P2;Face da AT no box;1.4;362.5;0.0;155.0;155.0;True
+P2;Face da AT no box;1.5;519.5;0.0;155.0;155.0;True
+P2;Face da AT no box;1.6;676.5;0.0;155.0;155.0;True
+P2;Face da AT no box;1.7;833.5;0.0;66.5;155.0;False
+P2;Face da AT no box;2.1;0.0;157.0;46.5;155.0;False
+P2;Face da AT no box;2.2;48.5;157.0;155.0;155.0;True
+P2;Face da AT no box;2.3;205.5;157.0;155.0;155.0;True
+P2;Face da AT no box;2.4;362.5;157.0;155.0;155.0;True
+P2;Face da AT no box;2.5;519.5;157.0;155.0;155.0;True
+P2;Face da AT no box;2.6;676.5;157.0;155.0;155.0;True
+P2;Face da AT no box;2.7;833.5;157.0;66.5;155.0;False
+P2;Face da AT no box;3.1;0.0;314.0;46.5;155.0;False
+P2;Face da AT no box;3.2;48.5;314.0;155.0;155.0;True
+P2;Face da AT no box;3.3;205.5;314.0;155.0;155.0;True
+P2;Face da AT no box;3.4;362.5;314.0;155.0;155.0;True
+P2;Face da AT no box;3.5;519.5;314.0;155.0;155.0;True
+P2;Face da AT no box;3.6;676.5;314.0;155.0;155.0;True
+P2;Face da AT no box;3.7;833.5;314.0;66.5;155.0;False
+P2;Face da AT no box;4.1;0.0;471.0;46.5;155.0;False
+P2;Face da AT no box;4.2;48.5;471.0;155.0;155.0;True
+P2;Face da AT no box;4.3;205.5;471.0;155.0;155.0;True
+P2;Face da AT no box;4.4;362.5;471.0;155.0;155.0;True
+P2;Face da AT no box;4.5;519.5;471.0;155.0;155.0;True
+P2;Face da AT no box;4.6;676.5;471.0;155.0;155.0;True
+P2;Face da AT no box;4.7;833.5;471.0;66.5;155.0;False
+P2;Face da AT no box;5.1;0.0;628.0;46.5;155.0;False
+P2;Face da AT no box;5.2;48.5;628.0;155.0;155.0;True
+P2;Face da AT no box;5.3;205.5;628.0;155.0;155.0;True
+P2;Face da AT no box;5.4;362.5;628.0;155.0;155.0;True
+P2;Face da AT no box;5.5;519.5;628.0;155.0;155.0;True
+P2;Face da AT no box;5.6;676.5;628.0;155.0;155.0;True
+P2;Face da AT no box;5.7;833.5;628.0;66.5;155.0;False
+P2;Face da AT no box;6.1;0.0;785.0;46.5;155.0;False
+P2;Face da AT no box;6.2;48.5;785.0;155.0;155.0;True
+P2;Face da AT no box;6.3;205.5;785.0;155.0;155.0;True
+P2;Face da AT no box;6.4;362.5;785.0;155.0;155.0;True
+P2;Face da AT no box;6.5;519.5;785.0;155.0;155.0;True
+P2;Face da AT no box;6.6;676.5;785.0;155.0;155.0;True
+P2;Face da AT no box;6.7;833.5;785.0;66.5;155.0;False
+P2;Face da AT no box;7.1;0.0;942.0;46.5;155.0;False
+P2;Face da AT no box;7.2;48.5;942.0;155.0;155.0;True
+P2;Face da AT no box;7.3;205.5;942.0;155.0;155.0;True
+P2;Face da AT no box;7.4;362.5;942.0;155.0;155.0;True
+P2;Face da AT no box;7.5;519.5;942.0;155.0;155.0;True
+P2;Face da AT no box;7.6;676.5;942.0;155.0;155.0;True
+P2;Face da AT no box;7.7;833.5;942.0;66.5;155.0;False
+P2;Face da AT no box;8.1;0.0;1099.0;46.5;155.0;False
+P2;Face da AT no box;8.2;48.5;1099.0;155.0;155.0;True
+P2;Face da AT no box;8.3;205.5;1099.0;155.0;155.0;True
+P2;Face da AT no box;8.4;362.5;1099.0;155.0;155.0;True
+P2;Face da AT no box;8.5;519.5;1099.0;155.0;155.0;True
+P2;Face da AT no box;8.6;676.5;1099.0;155.0;155.0;True
+P2;Face da AT no box;8.7;833.5;1099.0;66.5;155.0;False
+P2;Face da AT no box;9.1;0.0;1256.0;46.5;155.0;False
+P2;Face da AT no box;9.2;48.5;1256.0;155.0;155.0;True
+P2;Face da AT no box;9.3;205.5;1256.0;155.0;155.0;True
+P2;Face da AT no box;9.4;362.5;1256.0;155.0;155.0;True
+P2;Face da AT no box;9.5;519.5;1256.0;155.0;155.0;True
+P2;Face da AT no box;9.6;676.5;1256.0;155.0;155.0;True
+P2;Face da AT no box;9.7;833.5;1256.0;66.5;155.0;False
+P2;Face da AT no box;10.1;0.0;1413.0;46.5;155.0;False
+P2;Face da AT no box;10.2;48.5;1413.0;155.0;155.0;True
+P2;Face da AT no box;10.3;205.5;1413.0;155.0;155.0;True
+P2;Face da AT no box;10.4;362.5;1413.0;155.0;155.0;True
+P2;Face da AT no box;10.5;519.5;1413.0;155.0;155.0;True
+P2;Face da AT no box;10.6;676.5;1413.0;155.0;155.0;True
+P2;Face da AT no box;10.7;833.5;1413.0;66.5;155.0;False
+P2;Face da AT no box;11.1;0.0;1570.0;46.5;155.0;False
+P2;Face da AT no box;11.2;48.5;1570.0;155.0;155.0;True
+P2;Face da AT no box;11.3;205.5;1570.0;155.0;155.0;True
+P2;Face da AT no box;11.4;362.5;1570.0;155.0;155.0;True
+P2;Face da AT no box;11.5;519.5;1570.0;155.0;155.0;True
+P2;Face da AT no box;11.6;676.5;1570.0;155.0;155.0;True
+P2;Face da AT no box;11.7;833.5;1570.0;66.5;155.0;False
+P2;Face da AT no box;12.1;0.0;1727.0;46.5;155.0;False
+P2;Face da AT no box;12.2;48.5;1727.0;155.0;155.0;True
+P2;Face da AT no box;12.3;205.5;1727.0;155.0;155.0;True
+P2;Face da AT no box;12.4;362.5;1727.0;155.0;155.0;True
+P2;Face da AT no box;12.5;519.5;1727.0;155.0;155.0;True
+P2;Face da AT no box;12.6;676.5;1727.0;155.0;155.0;True
+P2;Face da AT no box;12.7;833.5;1727.0;66.5;155.0;False
+P2;Face da AT no box;13.1;0.0;1884.0;46.5;155.0;False
+P2;Face da AT no box;13.2;48.5;1884.0;155.0;155.0;True
+P2;Face da AT no box;13.3;205.5;1884.0;155.0;155.0;True
+P2;Face da AT no box;13.4;362.5;1884.0;155.0;155.0;True
+P2;Face da AT no box;13.5;519.5;1884.0;155.0;155.0;True
+P2;Face da AT no box;13.6;676.5;1884.0;155.0;155.0;True
+P2;Face da AT no box;13.7;833.5;1884.0;66.5;155.0;False
+P2;Face da AT no box;14.1;0.0;2041.0;46.5;155.0;False
+P2;Face da AT no box;14.2;48.5;2041.0;155.0;155.0;True
+P2;Face da AT no box;14.3;205.5;2041.0;155.0;155.0;True
+P2;Face da AT no box;14.4;362.5;2041.0;155.0;155.0;True
+P2;Face da AT no box;14.5;519.5;2041.0;155.0;155.0;True
+P2;Face da AT no box;14.6;676.5;2041.0;155.0;155.0;True
+P2;Face da AT no box;14.7;833.5;2041.0;66.5;155.0;False
+P2;Face da AT no box;15.1;0.0;2198.0;46.5;155.0;False
+P2;Face da AT no box;15.2;48.5;2198.0;155.0;155.0;True
+P2;Face da AT no box;15.3;205.5;2198.0;155.0;155.0;True
+P2;Face da AT no box;15.4;362.5;2198.0;155.0;155.0;True
+P2;Face da AT no box;15.5;519.5;2198.0;155.0;155.0;True
+P2;Face da AT no box;15.6;676.5;2198.0;155.0;155.0;True
+P2;Face da AT no box;15.7;833.5;2198.0;66.5;155.0;False
+P2;Face da AT no box;16.1;0.0;2355.0;46.5;143.0;False
+P2;Face da AT no box;16.2;48.5;2355.0;155.0;143.0;False
+P2;Face da AT no box;16.3;205.5;2355.0;155.0;143.0;False
+P2;Face da AT no box;16.4;362.5;2355.0;155.0;143.0;False
+P2;Face da AT no box;16.5;519.5;2355.0;155.0;143.0;False
+P2;Face da AT no box;16.6;676.5;2355.0;155.0;143.0;False
+P2;Face da AT no box;16.7;833.5;2355.0;66.5;143.0;False
+P3;Parede da bancada e espelho;1.1;0.0;0.0;45.5;155.0;False
+P3;Parede da bancada e espelho;1.2;47.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.3;204.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.4;361.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.5;518.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.6;675.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.7;832.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.8;989.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.9;1146.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.10;1303.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.11;1460.5;0.0;155.0;155.0;True
+P3;Parede da bancada e espelho;1.12;1617.5;0.0;42.5;155.0;False
+P3;Parede da bancada e espelho;2.1;0.0;157.0;45.5;155.0;False
+P3;Parede da bancada e espelho;2.2;47.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.3;204.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.4;361.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.5;518.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.6;675.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.7;832.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.8;989.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.9;1146.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.10;1303.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.11;1460.5;157.0;155.0;155.0;True
+P3;Parede da bancada e espelho;2.12;1617.5;157.0;42.5;155.0;False
+P3;Parede da bancada e espelho;3.1;0.0;314.0;45.5;155.0;False
+P3;Parede da bancada e espelho;3.2;47.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.3;204.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.4;361.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.5;518.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.6;675.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.7;832.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.8;989.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.9;1146.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.10;1303.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.11;1460.5;314.0;155.0;155.0;True
+P3;Parede da bancada e espelho;3.12;1617.5;314.0;42.5;155.0;False
+P3;Parede da bancada e espelho;4.1;0.0;471.0;45.5;155.0;False
+P3;Parede da bancada e espelho;4.2;47.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.3;204.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.4;361.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.5;518.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.6;675.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.7;832.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.8;989.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.9;1146.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.10;1303.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.11;1460.5;471.0;155.0;155.0;True
+P3;Parede da bancada e espelho;4.12;1617.5;471.0;42.5;155.0;False
+P3;Parede da bancada e espelho;5.1;0.0;628.0;45.5;155.0;False
+P3;Parede da bancada e espelho;5.2;47.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.3;204.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.4;361.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.5;518.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.6;675.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.7;832.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.8;989.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.9;1146.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.10;1303.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.11;1460.5;628.0;155.0;155.0;True
+P3;Parede da bancada e espelho;5.12;1617.5;628.0;42.5;155.0;False
+P3;Parede da bancada e espelho;6.1;0.0;785.0;45.5;155.0;False
+P3;Parede da bancada e espelho;6.2;47.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.3;204.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.4;361.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.5;518.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.6;675.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.7;832.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.8;989.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.9;1146.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.10;1303.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.11;1460.5;785.0;155.0;155.0;True
+P3;Parede da bancada e espelho;6.12;1617.5;785.0;42.5;155.0;False
+P3;Parede da bancada e espelho;7.1;0.0;942.0;45.5;155.0;False
+P3;Parede da bancada e espelho;7.2;47.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.3;204.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.4;361.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.5;518.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.6;675.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.7;832.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.8;989.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.9;1146.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.10;1303.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.11;1460.5;942.0;155.0;155.0;True
+P3;Parede da bancada e espelho;7.12;1617.5;942.0;42.5;155.0;False
+P3;Parede da bancada e espelho;8.1;0.0;1099.0;45.5;155.0;False
+P3;Parede da bancada e espelho;8.2;47.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.3;204.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.4;361.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.5;518.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.6;675.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.7;832.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.8;989.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.9;1146.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.10;1303.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.11;1460.5;1099.0;155.0;155.0;True
+P3;Parede da bancada e espelho;8.12;1617.5;1099.0;42.5;155.0;False
+P3;Parede da bancada e espelho;9.1;0.0;1256.0;45.5;155.0;False
+P3;Parede da bancada e espelho;9.…2398 tokens truncated….0;15.5;155.0;False
+P4;Parede da porta;11.2;17.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.3;174.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.4;331.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.5;488.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.6;645.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.7;802.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.8;959.5;1570.0;147.3;155.0;False
+P4;Parede da porta;11.14;1906.8;1570.0;149.7;155.0;False
+P4;Parede da porta;11.15;2058.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.16;2215.5;1570.0;155.0;155.0;True
+P4;Parede da porta;11.17;2372.5;1570.0;187.5;155.0;False
+P4;Parede da porta;12.1;0.0;1727.0;15.5;155.0;False
+P4;Parede da porta;12.2;17.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.3;174.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.4;331.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.5;488.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.6;645.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.7;802.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.8;959.5;1727.0;147.3;155.0;False
+P4;Parede da porta;12.14;1906.8;1727.0;149.7;155.0;False
+P4;Parede da porta;12.15;2058.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.16;2215.5;1727.0;155.0;155.0;True
+P4;Parede da porta;12.17;2372.5;1727.0;187.5;155.0;False
+P4;Parede da porta;13.1;0.0;1884.0;15.5;155.0;False
+P4;Parede da porta;13.2;17.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.3;174.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.4;331.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.5;488.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.6;645.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.7;802.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.8;959.5;1884.0;147.3;155.0;False
+P4;Parede da porta;13.14;1906.8;1884.0;149.7;155.0;False
+P4;Parede da porta;13.15;2058.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.16;2215.5;1884.0;155.0;155.0;True
+P4;Parede da porta;13.17;2372.5;1884.0;187.5;155.0;False
+P4;Parede da porta;14.1;0.0;2041.0;15.5;155.0;False
+P4;Parede da porta;14.2;17.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.3;174.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.4;331.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.5;488.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.6;645.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.7;802.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.8;959.5;2148;155.0;48.0;False
+P4;Parede da porta;14.8;959.5;2041.0;147.3;107.0;False
+P4;Parede da porta;14.9;1116.5;2148;155.0;48.0;False
+P4;Parede da porta;14.10;1273.5;2148;155.0;48.0;False
+P4;Parede da porta;14.11;1430.5;2148;155.0;48.0;False
+P4;Parede da porta;14.12;1587.5;2148;155.0;48.0;False
+P4;Parede da porta;14.13;1744.5;2148;155.0;48.0;False
+P4;Parede da porta;14.14;1901.5;2148;155.0;48.0;False
+P4;Parede da porta;14.14;1906.8;2041.0;149.7;107.0;False
+P4;Parede da porta;14.15;2058.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.16;2215.5;2041.0;155.0;155.0;True
+P4;Parede da porta;14.17;2372.5;2041.0;187.5;155.0;False
+P4;Parede da porta;15.1;0.0;2198.0;15.5;155.0;False
+P4;Parede da porta;15.2;17.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.3;174.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.4;331.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.5;488.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.6;645.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.7;802.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.8;959.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.9;1116.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.10;1273.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.11;1430.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.12;1587.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.13;1744.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.14;1901.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.15;2058.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.16;2215.5;2198.0;155.0;155.0;True
+P4;Parede da porta;15.17;2372.5;2198.0;187.5;155.0;False
+P4;Parede da porta;16.1;0.0;2355.0;15.5;143.0;False
+P4;Parede da porta;16.2;17.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.3;174.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.4;331.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.5;488.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.6;645.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.7;802.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.8;959.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.9;1116.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.10;1273.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.11;1430.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.12;1587.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.13;1744.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.14;1901.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.15;2058.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.16;2215.5;2355.0;155.0;143.0;False
+P4;Parede da porta;16.17;2372.5;2355.0;187.5;143.0;False
+P5;Parede do vaso;1.1;0.0;0.0;81.5;155.0;False
+P5;Parede do vaso;1.2;83.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.3;240.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.4;397.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.5;554.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.6;711.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.7;868.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.8;1025.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.9;1182.5;0.0;155.0;155.0;True
+P5;Parede do vaso;1.10;1339.5;0.0;80.5;155.0;False
+P5;Parede do vaso;2.1;0.0;157.0;81.5;155.0;False
+P5;Parede do vaso;2.2;83.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.3;240.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.4;397.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.5;554.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.6;711.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.7;868.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.8;1025.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.9;1182.5;157.0;155.0;155.0;True
+P5;Parede do vaso;2.10;1339.5;157.0;80.5;155.0;False
+P5;Parede do vaso;3.1;0.0;314.0;81.5;155.0;False
+P5;Parede do vaso;3.2;83.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.3;240.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.4;397.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.5;554.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.6;711.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.7;868.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.8;1025.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.9;1182.5;314.0;155.0;155.0;True
+P5;Parede do vaso;3.10;1339.5;314.0;80.5;155.0;False
+P5;Parede do vaso;4.1;0.0;471.0;81.5;155.0;False
+P5;Parede do vaso;4.2;83.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.3;240.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.4;397.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.5;554.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.6;711.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.7;868.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.8;1025.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.9;1182.5;471.0;155.0;155.0;True
+P5;Parede do vaso;4.10;1339.5;471.0;80.5;155.0;False
+P5;Parede do vaso;5.1;0.0;628.0;81.5;155.0;False
+P5;Parede do vaso;5.2;83.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.3;240.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.4;397.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.5;554.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.6;711.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.7;868.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.8;1025.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.9;1182.5;628.0;155.0;155.0;True
+P5;Parede do vaso;5.10;1339.5;628.0;80.5;155.0;False
+P5;Parede do vaso;6.1;0.0;785.0;81.5;155.0;False
+P5;Parede do vaso;6.2;83.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.3;240.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.4;397.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.5;554.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.6;711.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.7;868.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.8;1025.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.9;1182.5;785.0;155.0;155.0;True
+P5;Parede do vaso;6.10;1339.5;785.0;80.5;155.0;False
+P5;Parede do vaso;7.1;0.0;942.0;81.5;155.0;False
+P5;Parede do vaso;7.2;83.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.3;240.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.4;397.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.5;554.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.6;711.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.7;868.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.8;1025.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.9;1182.5;942.0;155.0;155.0;True
+P5;Parede do vaso;7.10;1339.5;942.0;80.5;155.0;False
+P5;Parede do vaso;8.1;0.0;1099.0;81.5;155.0;False
+P5;Parede do vaso;8.2;83.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.3;240.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.4;397.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.5;554.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.6;711.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.7;868.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.8;1025.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.9;1182.5;1099.0;155.0;155.0;True
+P5;Parede do vaso;8.10;1339.5;1099.0;80.5;155.0;False
+P5;Parede do vaso;9.1;0.0;1256.0;81.5;155.0;False
+P5;Parede do vaso;9.2;83.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.3;240.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.4;397.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.5;554.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.6;711.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.7;868.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.8;1025.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.9;1182.5;1256.0;155.0;155.0;True
+P5;Parede do vaso;9.10;1339.5;1256.0;80.5;155.0;False
+P5;Parede do vaso;10.1;0.0;1413.0;81.5;155.0;False
+P5;Parede do vaso;10.2;83.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.3;240.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.4;397.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.5;554.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.6;711.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.7;868.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.8;1025.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.9;1182.5;1413.0;155.0;155.0;True
+P5;Parede do vaso;10.10;1339.5;1413.0;80.5;155.0;False
+P5;Parede do vaso;11.1;0.0;1570.0;81.5;155.0;False
+P5;Parede do vaso;11.2;83.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.3;240.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.4;397.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.5;554.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.6;711.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.7;868.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.8;1025.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.9;1182.5;1570.0;155.0;155.0;True
+P5;Parede do vaso;11.10;1339.5;1570.0;80.5;155.0;False
+P5;Parede do vaso;12.1;0.0;1727.0;81.5;155.0;False
+P5;Parede do vaso;12.2;83.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.3;240.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.4;397.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.5;554.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.6;711.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.7;868.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.8;1025.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.9;1182.5;1727.0;155.0;155.0;True
+P5;Parede do vaso;12.10;1339.5;1727.0;80.5;155.0;False
+P5;Parede do vaso;13.1;0.0;1884.0;81.5;155.0;False
+P5;Parede do vaso;13.2;83.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.3;240.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.4;397.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.5;554.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.6;711.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.7;868.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.8;1025.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.9;1182.5;1884.0;155.0;155.0;True
+P5;Parede do vaso;13.10;1339.5;1884.0;80.5;155.0;False
+P5;Parede do vaso;14.1;0.0;2041.0;81.5;155.0;False
+P5;Parede do vaso;14.2;83.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.3;240.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.4;397.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.5;554.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.6;711.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.7;868.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.8;1025.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.9;1182.5;2041.0;155.0;155.0;True
+P5;Parede do vaso;14.10;1339.5;2041.0;80.5;155.0;False
+P5;Parede do vaso;15.1;0.0;2198.0;81.5;155.0;False
+P5;Parede do vaso;15.2;83.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.3;240.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.4;397.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.5;554.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.6;711.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.7;868.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.8;1025.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.9;1182.5;2198.0;155.0;155.0;True
+P5;Parede do vaso;15.10;1339.5;2198.0;80.5;155.0;False
+P5;Parede do vaso;16.1;0.0;2355.0;81.5;143.0;False
+P5;Parede do vaso;16.2;83.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.3;240.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.4;397.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.5;554.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.6;711.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.7;868.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.8;1025.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.9;1182.5;2355.0;155.0;143.0;False
+P5;Parede do vaso;16.10;1339.5;2355.0;80.5;143.0;False
+P6;Retorno da AT;1.1;0.0;0.0;40.5;155.0;False
+P6;Retorno da AT;1.2;42.5;0.0;155.0;155.0;True
+P6;Retorno da AT;1.3;199.5;0.0;50.5;155.0;False
+P6;Retorno da AT;2.1;0.0;157.0;40.5;155.0;False
+P6;Retorno da AT;2.2;42.5;157.0;155.0;155.0;True
+P6;Retorno da AT;2.3;199.5;157.0;50.5;155.0;False
+P6;Retorno da AT;3.1;0.0;314.0;40.5;155.0;False
+P6;Retorno da AT;3.2;42.5;314.0;155.0;155.0;True
+P6;Retorno da AT;3.3;199.5;314.0;50.5;155.0;False
+P6;Retorno da AT;4.1;0.0;471.0;40.5;155.0;False
+P6;Retorno da AT;4.2;42.5;471.0;155.0;155.0;True
+P6;Retorno da AT;4.3;199.5;471.0;50.5;155.0;False
+P6;Retorno da AT;5.1;0.0;628.0;40.5;155.0;False
+P6;Retorno da AT;5.2;42.5;628.0;155.0;155.0;True
+P6;Retorno da AT;5.3;199.5;628.0;50.5;155.0;False
+P6;Retorno da AT;6.1;0.0;785.0;40.5;155.0;False
+P6;Retorno da AT;6.2;42.5;785.0;155.0;155.0;True
+P6;Retorno da AT;6.3;199.5;785.0;50.5;155.0;False
+P6;Retorno da AT;7.1;0.0;942.0;40.5;155.0;False
+P6;Retorno da AT;7.2;42.5;942.0;155.0;155.0;True
+P6;Retorno da AT;7.3;199.5;942.0;50.5;155.0;False
+P6;Retorno da AT;8.1;0.0;1099.0;40.5;155.0;False
+P6;Retorno da AT;8.2;42.5;1099.0;155.0;155.0;True
+P6;Retorno da AT;8.3;199.5;1099.0;50.5;155.0;False
+P6;Retorno da AT;9.1;0.0;1256.0;40.5;155.0;False
+P6;Retorno da AT;9.2;42.5;1256.0;155.0;155.0;True
+P6;Retorno da AT;9.3;199.5;1256.0;50.5;155.0;False
+P6;Retorno da AT;10.1;0.0;1413.0;40.5;155.0;False
+P6;Retorno da AT;10.2;42.5;1413.0;155.0;155.0;True
+P6;Retorno da AT;10.3;199.5;1413.0;50.5;155.0;False
+P6;Retorno da AT;11.1;0.0;1570.0;40.5;155.0;False
+P6;Retorno da AT;11.2;42.5;1570.0;155.0;155.0;True
+P6;Retorno da AT;11.3;199.5;1570.0;50.5;155.0;False
+P6;Retorno da AT;12.1;0.0;1727.0;40.5;155.0;False
+P6;Retorno da AT;12.2;42.5;1727.0;155.0;155.0;True
+P6;Retorno da AT;12.3;199.5;1727.0;50.5;155.0;False
+P6;Retorno da AT;13.1;0.0;1884.0;40.5;155.0;False
+P6;Retorno da AT;13.2;42.5;1884.0;155.0;155.0;True
+P6;Retorno da AT;13.3;199.5;1884.0;50.5;155.0;False
+P6;Retorno da AT;14.1;0.0;2041.0;40.5;155.0;False
+P6;Retorno da AT;14.2;42.5;2041.0;155.0;155.0;True
+P6;Retorno da AT;14.3;199.5;2041.0;50.5;155.0;False
+P6;Retorno da AT;15.1;0.0;2198.0;40.5;155.0;False
+P6;Retorno da AT;15.2;42.5;2198.0;155.0;155.0;True
+P6;Retorno da AT;15.3;199.5;2198.0;50.5;155.0;False
+P6;Retorno da AT;16.1;0.0;2355.0;40.5;143.0;False
+P6;Retorno da AT;16.2;42.5;2355.0;155.0;143.0;False
+P6;Retorno da AT;16.3;199.5;2355.0;50.5;143.0;False
+N1;Nicho / fundo;1.1;0.0;0.0;143.0;35.0;False
+N1;Nicho / fundo;1.2;145.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.3;302.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.4;459.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.5;616.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.6;773.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.7;930.0;0.0;155.0;35.0;False
+N1;Nicho / fundo;1.8;1087.0;0.0;83.0;35.0;False
+N1;Nicho / fundo;2.1;0.0;37.0;143.0;155.0;False
+N1;Nicho / fundo;2.2;145.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.3;302.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.4;459.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.5;616.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.6;773.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.7;930.0;37.0;155.0;155.0;True
+N1;Nicho / fundo;2.8;1087.0;37.0;83.0;155.0;False
+N1;Nicho / fundo;3.1;0.0;194.0;143.0;155.0;False
+N1;Nicho / fundo;3.2;145.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.3;302.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.4;459.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.5;616.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.6;773.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.7;930.0;194.0;155.0;155.0;True
+N1;Nicho / fundo;3.8;1087.0;194.0;83.0;155.0;False
+N1;Nicho / fundo;4.1;0.0;351.0;143.0;49.0;False
+N1;Nicho / fundo;4.2;145.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.3;302.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.4;459.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.5;616.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.6;773.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.7;930.0;351.0;155.0;49.0;False
+N1;Nicho / fundo;4.8;1087.0;351.0;83.0;49.0;False
+N2;Nicho / lateral esquerda;1.1;0.0;0.0;102.0;35.0;False
+N2;Nicho / lateral esquerda;1.2;104.0;0.0;14.0;35.0;False
+N2;Nicho / lateral esquerda;2.1;0.0;37.0;102.0;155.0;False
+N2;Nicho / lateral esquerda;2.2;104.0;37.0;14.0;155.0;False
+N2;Nicho / lateral esquerda;3.1;0.0;194.0;102.0;155.0;False
+N2;Nicho / lateral esquerda;3.2;104.0;194.0;14.0;155.0;False
+N2;Nicho / lateral esquerda;4.1;0.0;351.0;102.0;49.0;False
+N2;Nicho / lateral esquerda;4.2;104.0;351.0;14.0;49.0;False
+N3;Nicho / lateral direita;1.1;0.0;0.0;102.0;35.0;False
+N3;Nicho / lateral direita;1.2;104.0;0.0;14.0;35.0;False
+N3;Nicho / lateral direita;2.1;0.0;37.0;102.0;155.0;False
+N3;Nicho / lateral direita;2.2;104.0;37.0;14.0;155.0;False
+N3;Nicho / lateral direita;3.1;0.0;194.0;102.0;155.0;False
+N3;Nicho / lateral direita;3.2;104.0;194.0;14.0;155.0;False
+N3;Nicho / lateral direita;4.1;0.0;351.0;102.0;49.0;False
+N3;Nicho / lateral direita;4.2;104.0;351.0;14.0;49.0;False
+N4;Nicho / base;1.1;0.0;0.0;143.0;102.0;False
+N4;Nicho / base;1.2;145.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.3;302.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.4;459.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.5;616.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.6;773.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.7;930.0;0.0;155.0;102.0;False
+N4;Nicho / base;1.8;1087.0;0.0;83.0;102.0;False
+N4;Nicho / base;2.1;0.0;104.0;143.0;14.0;False
+N4;Nicho / base;2.2;145.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.3;302.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.4;459.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.5;616.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.6;773.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.7;930.0;104.0;155.0;14.0;False
+N4;Nicho / base;2.8;1087.0;104.0;83.0;14.0;False
+N5;Nicho / teto;1.1;0.0;0.0;143.0;102.0;False
+N5;Nicho / teto;1.2;145.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.3;302.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.4;459.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.5;616.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.6;773.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.7;930.0;0.0;155.0;102.0;False
+N5;Nicho / teto;1.8;1087.0;0.0;83.0;102.0;False
+N5;Nicho / teto;2.1;0.0;104.0;143.0;14.0;False
+N5;Nicho / teto;2.2;145.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.3;302.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.4;459.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.5;616.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.6;773.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.7;930.0;104.0;155.0;14.0;False
+N5;Nicho / teto;2.8;1087.0;104.0;83.0;14.0;False
