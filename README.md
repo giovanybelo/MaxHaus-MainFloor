@@ -1,9 +1,18 @@
 # MaxHaus — MainFloor
 
-Acervo integrado do living e banheiro térreo, baseado no MaxHaus_R100.skp.
+Base conjunta: **MaxHaus_R100.skp**. Documentação consolidada do living e banheiro térreo.
 
-## Estado da publicação
+- [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
+- [Banheiro térreo: seção dedicada](banheiro-terreo/README.md)
+- [Memorial do banheiro](banheiro-terreo/MEMORIAL_FINAL.md)
+- [Situação dos executivos](executivo/STATUS.md)
+- [Interfaces cozinha/closet](integracao/INTERFACES.md)
+- [Histórico compartilhado](integracao/CONTEXTO_COMPARTILHADO.md)
 
-Publicação em andamento. O pacote local consolidado contém 92 arquivos inventariados, com modelos, referências, especificações e documentos técnicos. Os arquivos binários ainda não estão disponíveis neste repositório.
+## Estado da publicação — 30/11/2026
 
-A seção `banheiro-terreo` será dedicada ao banheiro térreo. Os executivos anteriores serão identificados como pendentes de compatibilização com a R100, sem serem apresentados como executivos finais aprovados.
+Documentação Markdown publicada. **Transferência dos modelos, PDFs, DWGs, imagens e demais arquivos ainda pendente.** Links para esses arquivos poderão permanecer indisponíveis até concluir o envio.
+
+O pacote local contém 92 arquivos inventariados. O SKP de aproximadamente 400 MiB será transferido com Git LFS.
+
+Os executivos anteriores estão identificados como pendentes de compatibilização com a R100; não constituem um executivo final completamente compatibilizado. Escolhas recentes prevalecem sobre o histórico.
