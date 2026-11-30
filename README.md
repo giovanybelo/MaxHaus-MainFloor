@@ -1,18 +1,19 @@
 # MaxHaus — MainFloor
 
-Base conjunta: **MaxHaus_R100.skp**. Documentação consolidada do living e banheiro térreo.
+Acervo integrado do living e banheiro térreo, consolidado em 30/11/2026. Base conjunta: **MaxHaus_R100.skp**, com atualização dos metais do banheiro em 28/11.
 
 - [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
 - [Banheiro térreo: seção dedicada](banheiro-terreo/README.md)
-- [Memorial do banheiro](banheiro-terreo/MEMORIAL_FINAL.md)
+- [Modelo R100](modelo/R100/MaxHaus_R100.skp)
 - [Situação dos executivos](executivo/STATUS.md)
 - [Interfaces cozinha/closet](integracao/INTERFACES.md)
 - [Histórico compartilhado](integracao/CONTEXTO_COMPARTILHADO.md)
+- [Inventário de arquivos e hashes](inventario/arquivos.csv)
 
-## Estado da publicação — 30/11/2026
+## Arquivos e compatibilidade
 
-Documentação Markdown publicada. **Transferência dos modelos, PDFs, DWGs, imagens e demais arquivos ainda pendente.** Links para esses arquivos poderão permanecer indisponíveis até concluir o envio.
+Modelos SKP, BLEND e GLB são armazenados com Git LFS. Para baixar pelo Git, instale Git LFS e execute `git lfs pull` após clonar. O modelo R100 tem aproximadamente 400 MiB.
 
-O pacote local contém 92 arquivos inventariados. O SKP de aproximadamente 400 MiB será transferido com Git LFS.
+Os executivos existentes estão identificados como **pendentes de compatibilização com a R100**. Este acervo não constitui um executivo final completamente compatibilizado. Escolhas recentes prevalecem sobre o histórico.
 
-Os executivos anteriores estão identificados como pendentes de compatibilização com a R100; não constituem um executivo final completamente compatibilizado. Escolhas recentes prevalecem sobre o histórico.
+As imagens em Referencias_Estudo são renders de estudos, não prints da R100 reaberta. Os HTML originais podem conter caminhos locais; use os índices Markdown para navegar pelo acervo.

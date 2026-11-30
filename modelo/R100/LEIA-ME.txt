@@ -1,0 +1,11 @@
+R100 — Banheiro Gouache Bleu Nuit e bancada Linho
+
+Base: 2026-11-26_R95/Integrado/MaxHaus_R95.skp.
+Substituído somente o conjunto importado Highlands pelo estudo 02_Linho de 24/11.
+Paredes: Gouache Bleu Nuit 15,5 x 15,5 cm. Bancada: monolítico Linho Protécnica.
+Prateleira Tauari e metais em níquel escovado conforme estudo. Bica Heritage 21 cm.
+Porta, piso, box e demais componentes nativos preservados da base integrada.
+Quatro cadeiras Analu Caramelo preservadas.
+
+Referencias_Estudo contém renders existentes do estudo Blender, não capturas novas do SKP integrado.
+Verificacao.json registra a reabertura via SDK SketchUp 2024 e comparações das posições e dimensões dos grupos/componentes preservados. Não houve validação interativa na interface do SketchUp.

@@ -1,6 +1,3 @@
-Warning: truncated output (original token count: 12398)
-Total output lines: 880
-
 Face;Superficie;Fiada.Coluna;u0_mm;v0_mm;Largura_mm;Altura_mm;Inteira
 P1;Fundo do box / nicho;1.1;0.0;0.0;31.0;155.0;False
 P1;Fundo do box / nicho;1.2;33.0;0.0;155.0;155.0;True
@@ -337,7 +334,174 @@ P3;Parede da bancada e espelho;8.10;1303.5;1099.0;155.0;155.0;True
 P3;Parede da bancada e espelho;8.11;1460.5;1099.0;155.0;155.0;True
 P3;Parede da bancada e espelho;8.12;1617.5;1099.0;42.5;155.0;False
 P3;Parede da bancada e espelho;9.1;0.0;1256.0;45.5;155.0;False
-P3;Parede da bancada e espelho;9.…2398 tokens truncated….0;15.5;155.0;False
+P3;Parede da bancada e espelho;9.2;47.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.2;47.5;1338;12.5;73.0;False
+P3;Parede da bancada e espelho;9.3;204.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.4;361.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.5;518.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.6;675.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.7;832.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.8;989.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.9;1146.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.10;1303.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.11;1460.5;1256.0;155.0;82.0;False
+P3;Parede da bancada e espelho;9.12;1617.5;1256.0;42.5;82.0;False
+P3;Parede da bancada e espelho;10.1;0.0;1413.0;45.5;155.0;False
+P3;Parede da bancada e espelho;10.2;47.5;1413.0;12.5;155.0;False
+P3;Parede da bancada e espelho;11.1;0.0;1570.0;45.5;155.0;False
+P3;Parede da bancada e espelho;11.2;47.5;1570.0;12.5;155.0;False
+P3;Parede da bancada e espelho;12.1;0.0;1727.0;45.5;155.0;False
+P3;Parede da bancada e espelho;12.2;47.5;1727.0;12.5;155.0;False
+P3;Parede da bancada e espelho;13.1;0.0;1884.0;45.5;155.0;False
+P3;Parede da bancada e espelho;13.2;47.5;1884.0;12.5;155.0;False
+P3;Parede da bancada e espelho;14.1;0.0;2041.0;45.5;155.0;False
+P3;Parede da bancada e espelho;14.2;47.5;2041.0;12.5;155.0;False
+P3;Parede da bancada e espelho;15.1;0.0;2198.0;45.5;155.0;False
+P3;Parede da bancada e espelho;15.2;47.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.2;47.5;2198.0;12.5;40.0;False
+P3;Parede da bancada e espelho;15.3;204.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.4;361.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.5;518.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.6;675.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.7;832.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.8;989.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.9;1146.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.10;1303.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.11;1460.5;2238;155.0;115.0;False
+P3;Parede da bancada e espelho;15.12;1617.5;2238;42.5;115.0;False
+P3;Parede da bancada e espelho;16.1;0.0;2355.0;45.5;143.0;False
+P3;Parede da bancada e espelho;16.2;47.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.3;204.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.4;361.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.5;518.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.6;675.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.7;832.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.8;989.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.9;1146.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.10;1303.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.11;1460.5;2355.0;155.0;143.0;False
+P3;Parede da bancada e espelho;16.12;1617.5;2355.0;42.5;143.0;False
+P4;Parede da porta;1.1;0.0;0.0;15.5;155.0;False
+P4;Parede da porta;1.2;17.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.3;174.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.4;331.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.5;488.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.6;645.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.7;802.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.8;959.5;0.0;147.3;155.0;False
+P4;Parede da porta;1.14;1906.8;0.0;149.7;155.0;False
+P4;Parede da porta;1.15;2058.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.16;2215.5;0.0;155.0;155.0;True
+P4;Parede da porta;1.17;2372.5;0.0;187.5;155.0;False
+P4;Parede da porta;2.1;0.0;157.0;15.5;155.0;False
+P4;Parede da porta;2.2;17.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.3;174.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.4;331.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.5;488.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.6;645.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.7;802.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.8;959.5;157.0;147.3;155.0;False
+P4;Parede da porta;2.14;1906.8;157.0;149.7;155.0;False
+P4;Parede da porta;2.15;2058.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.16;2215.5;157.0;155.0;155.0;True
+P4;Parede da porta;2.17;2372.5;157.0;187.5;155.0;False
+P4;Parede da porta;3.1;0.0;314.0;15.5;155.0;False
+P4;Parede da porta;3.2;17.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.3;174.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.4;331.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.5;488.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.6;645.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.7;802.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.8;959.5;314.0;147.3;155.0;False
+P4;Parede da porta;3.14;1906.8;314.0;149.7;155.0;False
+P4;Parede da porta;3.15;2058.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.16;2215.5;314.0;155.0;155.0;True
+P4;Parede da porta;3.17;2372.5;314.0;187.5;155.0;False
+P4;Parede da porta;4.1;0.0;471.0;15.5;155.0;False
+P4;Parede da porta;4.2;17.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.3;174.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.4;331.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.5;488.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.6;645.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.7;802.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.8;959.5;471.0;147.3;155.0;False
+P4;Parede da porta;4.14;1906.8;471.0;149.7;155.0;False
+P4;Parede da porta;4.15;2058.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.16;2215.5;471.0;155.0;155.0;True
+P4;Parede da porta;4.17;2372.5;471.0;187.5;155.0;False
+P4;Parede da porta;5.1;0.0;628.0;15.5;155.0;False
+P4;Parede da porta;5.2;17.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.3;174.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.4;331.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.5;488.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.6;645.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.7;802.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.8;959.5;628.0;147.3;155.0;False
+P4;Parede da porta;5.14;1906.8;628.0;149.7;155.0;False
+P4;Parede da porta;5.15;2058.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.16;2215.5;628.0;155.0;155.0;True
+P4;Parede da porta;5.17;2372.5;628.0;187.5;155.0;False
+P4;Parede da porta;6.1;0.0;785.0;15.5;155.0;False
+P4;Parede da porta;6.2;17.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.3;174.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.4;331.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.5;488.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.6;645.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.7;802.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.8;959.5;785.0;147.3;155.0;False
+P4;Parede da porta;6.14;1906.8;785.0;149.7;155.0;False
+P4;Parede da porta;6.15;2058.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.16;2215.5;785.0;155.0;155.0;True
+P4;Parede da porta;6.17;2372.5;785.0;187.5;155.0;False
+P4;Parede da porta;7.1;0.0;942.0;15.5;155.0;False
+P4;Parede da porta;7.2;17.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.3;174.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.4;331.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.5;488.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.6;645.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.7;802.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.8;959.5;942.0;147.3;155.0;False
+P4;Parede da porta;7.14;1906.8;942.0;149.7;155.0;False
+P4;Parede da porta;7.15;2058.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.16;2215.5;942.0;155.0;155.0;True
+P4;Parede da porta;7.17;2372.5;942.0;187.5;155.0;False
+P4;Parede da porta;8.1;0.0;1099.0;15.5;155.0;False
+P4;Parede da porta;8.2;17.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.3;174.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.4;331.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.5;488.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.6;645.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.7;802.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.8;959.5;1099.0;147.3;155.0;False
+P4;Parede da porta;8.14;1906.8;1099.0;149.7;155.0;False
+P4;Parede da porta;8.15;2058.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.16;2215.5;1099.0;155.0;155.0;True
+P4;Parede da porta;8.17;2372.5;1099.0;187.5;155.0;False
+P4;Parede da porta;9.1;0.0;1256.0;15.5;155.0;False
+P4;Parede da porta;9.2;17.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.3;174.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.4;331.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.5;488.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.6;645.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.7;802.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.8;959.5;1256.0;147.3;155.0;False
+P4;Parede da porta;9.14;1906.8;1256.0;149.7;155.0;False
+P4;Parede da porta;9.15;2058.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.16;2215.5;1256.0;155.0;155.0;True
+P4;Parede da porta;9.17;2372.5;1256.0;187.5;155.0;False
+P4;Parede da porta;10.1;0.0;1413.0;15.5;155.0;False
+P4;Parede da porta;10.2;17.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.3;174.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.4;331.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.5;488.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.6;645.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.7;802.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.8;959.5;1413.0;147.3;155.0;False
+P4;Parede da porta;10.14;1906.8;1413.0;149.7;155.0;False
+P4;Parede da porta;10.15;2058.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.16;2215.5;1413.0;155.0;155.0;True
+P4;Parede da porta;10.17;2372.5;1413.0;187.5;155.0;False
+P4;Parede da porta;11.1;0.0;1570.0;15.5;155.0;False
 P4;Parede da porta;11.2;17.5;1570.0;155.0;155.0;True
 P4;Parede da porta;11.3;174.5;1570.0;155.0;155.0;True
 P4;Parede da porta;11.4;331.5;1570.0;155.0;155.0;True

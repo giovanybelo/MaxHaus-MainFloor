@@ -1,0 +1,29 @@
+{
+  "chairs_verified": [
+    "R95 | Cadeira Analu Caramelo | 1",
+    "R95 | Cadeira Analu Caramelo | 2",
+    "R95 | Cadeira Analu Caramelo | 3",
+    "R95 | Cadeira Analu Caramelo | 4"
+  ],
+  "materials_imported": [
+    "Rejunte EP Cobalto | amostra usuario RGB106 112 122",
+    "Metais preto fosco",
+    "Heritage | Aco escovado",
+    "Linho Protecnica | referencia oficial",
+    "Gouache Bleu Nuit 15.5x15.5",
+    "Tauari prateleira"
+  ],
+  "base": "/Users/giovanybelo/Library/CloudStorage/GoogleDrive-giovanybelo@gmail.com/My Drive/10. MaxHaus/02.1. Mainfloor/2026-11-26_R95/Integrado/MaxHaus_R95.skp",
+  "output": "/Users/giovanybelo/Library/CloudStorage/GoogleDrive-giovanybelo@gmail.com/My Drive/10. MaxHaus/02.1. Mainfloor/2026-11-27_R100/MaxHaus_R100.skp",
+  "reopened_sdk": "SketchUp 2024",
+  "removed_root_ids": [
+    18179788
+  ],
+  "modified_bath_root_ids": [],
+  "unmodified_roots_verified": 333,
+  "imported_objects": 823,
+  "limitations": [
+    "Renders provenientes do estudo Blender aprovado; nao capturas do SketchUp reaberto.",
+    "Biblioteca nativa 2024 reabriu o arquivo; validacao interativa no aplicativo nao realizada."
+  ]
+}

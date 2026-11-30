@@ -1,0 +1,10 @@
+{
+  "tile_face_areas_m2": {
+    "Bleu Nuit": 14.709752999999964,
+    "Nuage": 0.5391749999999997
+  },
+  "fixed_glass_front_y": -1.4290000000000003,
+  "box_depth_from_finished_south_mm": 919.9999999999999,
+  "validation": "Face geometry after reopening final saved SKP, no cached bounding boxes",
+  "sketchup_api": "2024"
+}

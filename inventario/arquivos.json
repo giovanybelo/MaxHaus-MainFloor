@@ -1,0 +1,738 @@
+[
+  {
+    "arquivo": "modelo/R100/Metais_Niquel_SKP_Verificacao.json",
+    "origem": "2026-11-27_R100/Metais_Niquel_SKP_Verificacao.json",
+    "bytes": 396,
+    "sha256": "0295aa0c9f5507269a08bde2ee83aecf24ad26f87a2b4c813c6fc6cb3e0c61ea",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/BANHEIRO_FINAL_ESCOLHIDO.txt",
+    "origem": "2026-11-27_R100/BANHEIRO_FINAL_ESCOLHIDO.txt",
+    "bytes": 878,
+    "sha256": "adcc74ae9a12adad0d39c969d886a2548a151170afd83d4d45de49dd629981b0",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/LEIA-ME.txt",
+    "origem": "2026-11-27_R100/LEIA-ME.txt",
+    "bytes": 778,
+    "sha256": "883eeb017cffa931e1c84e0c264fcfcd39bd315acfe5526c2a00bb78f0577c76",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/MaxHaus_R100.skp",
+    "origem": "2026-11-27_R100/MaxHaus_R100.skp",
+    "bytes": 419694987,
+    "sha256": "8ed677b4178246c424f1c9e3b873b31b1df275bde7ae2244eb3fb1899274aaeb",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/Verificacao.json",
+    "origem": "2026-11-27_R100/Verificacao.json",
+    "bytes": 1149,
+    "sha256": "cd23040a78c31cbdbe14810fdb37fea9dd8851c7dfe478ae2a96e95569b0dc07",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/Referencias_Estudo/01_Bancada.png",
+    "origem": "2026-11-27_R100/Referencias_Estudo/01_Bancada.png",
+    "bytes": 2868948,
+    "sha256": "6b3197f7f554b9258b81731183920237113c7acaade707981cc03165ce088d02",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/Referencias_Estudo/02_Perspectiva_Geral.png",
+    "origem": "2026-11-27_R100/Referencias_Estudo/02_Perspectiva_Geral.png",
+    "bytes": 3145535,
+    "sha256": "52242866b3080a4b2736d5ff8aab67d5a4489528560da94f410ca1331631201c",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/Referencias_Estudo/Metais_Niquel.json",
+    "origem": "2026-11-27_R100/Referencias_Estudo/Metais_Niquel.json",
+    "bytes": 4787,
+    "sha256": "1ae84614e70770bf0958f305399a2f1eb30bee201ba0a6c06560ba7c06212a60",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/geometry.json",
+    "origem": "2026-11-27_R100/_fontes/geometry.json",
+    "bytes": 2071025,
+    "sha256": "796bf0794761d1496547988e97abb259dc1329498f4b8fa9de8f9656a9fd5e8d",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/export.py",
+    "origem": "2026-11-27_R100/_fontes/export.py",
+    "bytes": 1748,
+    "sha256": "655fb600b9ee7a37104c74370f391d000753372b1b1ea24477c1080e7866ffe4",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/Atualizar_Metais_Niquel.py",
+    "origem": "2026-11-27_R100/_fontes/Atualizar_Metais_Niquel.py",
+    "bytes": 3035,
+    "sha256": "6cb8124a7c5aa9bfa73a935c999cbab0fa86097a5aaebc8aa4ed7273e5afa78b",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/integrate.py",
+    "origem": "2026-11-27_R100/_fontes/integrate.py",
+    "bytes": 4646,
+    "sha256": "114f7a351434607c31ef3b142aade9cbe8f552c6507552928f5704f0d035afc8",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/Texturas/4.png",
+    "origem": "2026-11-27_R100/_fontes/Texturas/4.png",
+    "bytes": 18902177,
+    "sha256": "6ad82ae34c7ed436c464c661711364fa8de5455514a39b690773d95f193552d9",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/Texturas/5.png",
+    "origem": "2026-11-27_R100/_fontes/Texturas/5.png",
+    "bytes": 2429302,
+    "sha256": "3fd6c3aa76deb15548b08964b1ee673b651ca9ef3f15c893186c094e5073c27d",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/Texturas/2.png",
+    "origem": "2026-11-27_R100/_fontes/Texturas/2.png",
+    "bytes": 36912,
+    "sha256": "0909cad7b65bbbddbbf37fade7780898733f1cedb6a54df9f896c90fc6c99cc4",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "modelo/R100/_fontes/Texturas/3.png",
+    "origem": "2026-11-27_R100/_fontes/Texturas/3.png",
+    "bytes": 36912,
+    "sha256": "0909cad7b65bbbddbbf37fade7780898733f1cedb6a54df9f896c90fc6c99cc4",
+    "status": "BASE_CONJUNTA_ESCOLHIDA",
+    "publicado": true
+  },
+  {
+    "arquivo": "integracao/CONTEXTO_COMPARTILHADO.md",
+    "origem": "CONTEXTO_COMPARTILHADO.md",
+    "bytes": 19412,
+    "sha256": "534ae9b5c1be548fd47d0b57e54fbbd0d801bda11114cafe7605e50ca54f8203",
+    "status": "HISTORICO_COM_DECISOES_SUPERADAS",
+    "publicado": true
+  },
+  {
+    "arquivo": "integracao/fontes/ARQUITETURA_MASTER.md",
+    "origem": "ARQUITETURA_MASTER.md",
+    "bytes": 14206,
+    "sha256": "f8fb6f2858daaa32a0353634f561811770cae3a7d493e8b8cc9a12fcb6f41237",
+    "status": "FONTE_HISTORICA_PRIORIZAR_R100_E_DECISOES_RECENTES",
+    "publicado": true
+  },
+  {
+    "arquivo": "integracao/fontes/diretor-visualizacao-arquitetonica.md",
+    "origem": "diretor-visualizacao-arquitetonica.md",
+    "bytes": 5015,
+    "sha256": "4e33a9818a5f5bc82cd3eb527c3eff34b49772209d9957998604a2684c48678d",
+    "status": "FONTE_HISTORICA_PRIORIZAR_R100_E_DECISOES_RECENTES",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/selecao-final/LEIA-ME.txt",
+    "origem": "3.1. Bath/00_BANHEIRO_FINAL_GOUACHE_NIQUEL/LEIA-ME.txt",
+    "bytes": 878,
+    "sha256": "adcc74ae9a12adad0d39c969d886a2548a151170afd83d4d45de49dd629981b0",
+    "status": "SELECAO_FINAL_28NOV",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/selecao-final/Abrir_Banheiro_Final.html",
+    "origem": "3.1. Bath/00_BANHEIRO_FINAL_GOUACHE_NIQUEL/Abrir_Banheiro_Final.html",
+    "bytes": 1815,
+    "sha256": "80855a6f7d8abce2ab8aa03ca762160eab82692aa4b3e3c916213d986dc9c4f1",
+    "status": "SELECAO_FINAL_28NOV",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/selecao-final/Selecao_Final.json",
+    "origem": "3.1. Bath/00_BANHEIRO_FINAL_GOUACHE_NIQUEL/Selecao_Final.json",
+    "bytes": 752,
+    "sha256": "56da72feabb818c1036074a632182931361e8ee8bf4e6ae72297afa335545a82",
+    "status": "SELECAO_FINAL_28NOV",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/selecao-final/Referencias_Iluminacao/FAS_Halo_Tiny_Detalhes.png",
+    "origem": "3.1. Bath/00_BANHEIRO_FINAL_GOUACHE_NIQUEL/Referencias_Iluminacao/FAS_Halo_Tiny_Detalhes.png",
+    "bytes": 69948,
+    "sha256": "91f1e20f7ddb56c8955986b0b8072b96eb196098e961580bc855dcb6eda3b388",
+    "status": "SELECAO_FINAL_28NOV",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dxf",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dxf",
+    "bytes": 3123545,
+    "sha256": "ce98bfc5b270215403242673bbdf775cc8654395be0a553c2d73e846b96ce5b5",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/LEIA-ME.md",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/LEIA-ME.md",
+    "bytes": 2779,
+    "sha256": "3c7ed341bc5140ebcad7ffa96613a4586aa28e3e16aa85505ea2bc7d7fceb210",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/Cortes_Proposta_B_R1.csv",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/Cortes_Proposta_B_R1.csv",
+    "bytes": 48549,
+    "sha256": "dbf2d3f22a963dd342d0d3bededf3c70a81ea58ad412ee993b52203e9d14be31",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.pdf",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.pdf",
+    "bytes": 1135656,
+    "sha256": "d2c77d7e63273185762602662d6b247830188751430155de7334e3390af2e8d4",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/Cortes_Proposta_B_Bleu_Nuit.csv",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/Cortes_Proposta_B_Bleu_Nuit.csv",
+    "bytes": 49590,
+    "sha256": "afde00023fe701ea3d57fb0857d886668801b9f17fe30e9f66c95528484204b0",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo-a-compatibilizar/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dwg",
+    "origem": "3.1. Bath/2026-11-27_Executivos_Revestimento_A_B/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dwg",
+    "bytes": 402688,
+    "sha256": "372b2ab5fa49804761c6b004d6ffc1a534efa79a1bb31c9d13d524f2ca9bbfe6",
+    "status": "EXECUTIVO_ANTERIOR_NAO_LIBERADO_R100",
+    "publicado": true
+  },
+  {
+    "arquivo": "executivo/anteriores-a-compatibilizar/MaxHaus81_Caderno_Alternativo_A_REV-X.dxf",
+    "origem": "7.1 AutoCAD/2026-11-17_CADERNOS-R00/MaxHaus81_Caderno_Alternativo_A_REV-X.dxf",
+    "bytes": 2249758,
+    "sha256": "2fc182841f20e8d9cd3a9e4d0352df11cb758f33c3fe73f2ccbc93bb19b67381",
+    "status": "ANTERIOR_R100_NAO_LIBERADO",
+    "publicado": true
+  },
+  {
+    "arquivo": "executivo/anteriores-a-compatibilizar/LEIA-ME_CADERNOS-R00.md",
+    "origem": "7.1 AutoCAD/2026-11-17_CADERNOS-R00/LEIA-ME_CADERNOS-R00.md",
+    "bytes": 3330,
+    "sha256": "481101e3d23a9d89540df2676f3a2f9adef499269928ceee1f532dc19ac2df85",
+    "status": "ANTERIOR_R100_NAO_LIBERADO",
+    "publicado": true
+  },
+  {
+    "arquivo": "executivo/anteriores-a-compatibilizar/MaxHaus81_Caderno_Alternativo_A_REV-XY.pdf",
+    "origem": "7.1 AutoCAD/2026-11-17_CADERNOS-R00/MaxHaus81_Caderno_Alternativo_A_REV-XY.pdf",
+    "bytes": 1345585,
+    "sha256": "18272f1ecd5c4b3b2262f10aee7b16cdca392c678d61fa851fcaa88456561ddd",
+    "status": "ANTERIOR_R100_NAO_LIBERADO",
+    "publicado": true
+  },
+  {
+    "arquivo": "executivo/anteriores-a-compatibilizar/MaxHaus81_Caderno_Alternativo_A_REV-X.dwg",
+    "origem": "7.1 AutoCAD/2026-11-17_CADERNOS-R00/MaxHaus81_Caderno_Alternativo_A_REV-X.dwg",
+    "bytes": 410312,
+    "sha256": "0453dfb0e34c03b0e2efb5b1b80a75289dd633b583aa47feec3a4dd02b1eb750",
+    "status": "ANTERIOR_R100_NAO_LIBERADO",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/iluminacao/FAS/F01-EX-R00-APTO.GB-FAS.pdf",
+    "origem": "4.1. Kitchen/2026-11-28_Estudo_01_Bancada_Forro/Fontes/F01-EX-R00-APTO.GB-FAS.pdf",
+    "bytes": 375489,
+    "sha256": "113fc2bcb0786eb8f00ad9bc14832c2637537e3714d4f63d3e18727ec4371d06",
+    "status": "REFERENCIA_FAS_COMPATIBILIZACAO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/iluminacao/FAS/F02-EX-R00-DETALHES-APTO.GB-FAS.pdf",
+    "origem": "4.1. Kitchen/2026-11-28_Estudo_01_Bancada_Forro/Fontes/F02-EX-R00-DETALHES-APTO.GB-FAS.pdf",
+    "bytes": 443783,
+    "sha256": "c277dc76a317e21d4375462196159d45d7af50821033be809bd6040f5ed66e6f",
+    "status": "REFERENCIA_FAS_COMPATIBILIZACAO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-texturas/20244.pbl_catalogo_PBSHOP_CICLO_2_2021_DIGITAL_GOUACHE.pdf",
+    "origem": "0.2. Assets/Portobello/20244.pbl_catalogo_PBSHOP_CICLO_2_2021_DIGITAL_GOUACHE.pdf",
+    "bytes": 4401184,
+    "sha256": "62a3aebe15dedb732b65180cf6c023f9c93bda803482d68ccf198d993cf25ccd",
+    "status": "REFERENCIA_FABRICANTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-texturas/PORTOBELLO - GOUACHE BLEU NUIT 15,5X15,5 BR BOLD - BASE COLOR.png",
+    "origem": "0.2. Assets/Portobello/Gouache - Portobello/PORTOBELLO - Texturas/PORTOBELLO - GOUACHE BLEU NUIT 15,5X15,5 BR BOLD - BASE COLOR.png",
+    "bytes": 8615832,
+    "sha256": "e59cabfd55aaa444f7553ca12ba3c447321036f1ea28460efbcae13a5bd8b0ef",
+    "status": "REFERENCIA_FABRICANTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-texturas/PORTOBELLO - GOUACHE BLEU NUIT 15,5X15,5 BR BOLD MIX - BASE COLOR.png",
+    "origem": "0.2. Assets/Portobello/Gouache - Portobello/PORTOBELLO - Texturas/PORTOBELLO - GOUACHE BLEU NUIT 15,5X15,5 BR BOLD MIX - BASE COLOR.png",
+    "bytes": 8680455,
+    "sha256": "8387790c6389cbda0c4887cc16316e65bf381c4e76803be817de1d572ad5a09c",
+    "status": "REFERENCIA_FABRICANTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/ARRANJO+VASOS+05.skp",
+    "origem": "0.2. Assets/_News/ARRANJO+VASOS+05.skp",
+    "bytes": 13733880,
+    "sha256": "77779b648e65e6a9bef18520947f8af2b198c9d62f375bba9296a566aac2724c",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/PERSIANA+DE+MADEIRA+IMBUIA+50MM.skp",
+    "origem": "0.2. Assets/_News/PERSIANA+DE+MADEIRA+IMBUIA+50MM.skp",
+    "bytes": 782139,
+    "sha256": "c271f6c88761ff12f1648a7ef8f05bb47e65023eef1737913cb455fb0d73306d",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/ficus+lyrata.skp",
+    "origem": "0.2. Assets/_News/ficus+lyrata.skp",
+    "bytes": 8579974,
+    "sha256": "f8001041ac82faf231d4af9da4c9c872a23beb8cd3669c450022898104fef6f2",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/Mesa Saarinen Redonda Espirito Santo Westwing.skp",
+    "origem": "0.2. Assets/_News/Mesa Saarinen Redonda Espirito Santo Westwing.skp",
+    "bytes": 2544463,
+    "sha256": "55def0ae867bd3d82a5e63f4a0f829dd806a07f30a60634e1762667a140d3290",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/20. Cadeira Analu Caramelo.glb",
+    "origem": "0.2. Assets/_News/HomeNow/20. Cadeira Analu Caramelo.glb",
+    "bytes": 1023852,
+    "sha256": "77da472d8590842cd6da74bc62a14eaf35c6b12697f7a6049e994120bce89710",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/blocos-referencia/37612_Tapete Kurk Blue - Hariz Tapetes.skp",
+    "origem": "0.2. Assets/Tapete/37612_Tapete Kurk Blue - Hariz Tapetes.skp",
+    "bytes": 2623115,
+    "sha256": "eb2c676add943548a17a31d6dedcf1b14cab7a9a0def9709f58d715863dfd21b",
+    "status": "BLOCO_FONTE_MODELO_APLICADO_PREVALECE",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/acabamentos/Finensses/799804_1_177750619120141897.jpeg.webp",
+    "origem": "0.2. Assets/Finensses/799804_1_177750619120141897.jpeg.webp",
+    "bytes": 20980,
+    "sha256": "9dcdd0b71b7e20780626b564a6be76db2e28ca71ce7112ea3e3674ccb3302472",
+    "status": "AMOSTRA_VISUAL_CONFERIR_COR_LINHO",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/acabamentos/Finensses/799804_1_177748302306495155.jpeg.webp",
+    "origem": "0.2. Assets/Finensses/799804_1_177748302306495155.jpeg.webp",
+    "bytes": 18850,
+    "sha256": "c55245b53e7f9ea57d262b1f8e455559dcb772220797f3e9a4be629e53705280",
+    "status": "AMOSTRA_VISUAL_CONFERIR_COR_LINHO",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/acabamentos/Finensses/799804_1_177746783615497535.jpeg.webp",
+    "origem": "0.2. Assets/Finensses/799804_1_177746783615497535.jpeg.webp",
+    "bytes": 11074,
+    "sha256": "760a1e10b606ab0580460dec9ae69cc51359196c2dc94b5b9e73a51d2f44e093",
+    "status": "AMOSTRA_VISUAL_CONFERIR_COR_LINHO",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/README.md",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/README.md",
+    "bytes": 1345,
+    "sha256": "2d58ec9155ae615bad7b7b69dfacf35f3a7c03bf2ac7f8730be55c2da180dd36",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/MEMORIAL_FINAL.md",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/MEMORIAL_FINAL.md",
+    "bytes": 3085,
+    "sha256": "9b12aae01160eb0856dc23db21f50845d2ae62141998e97ed90d376f71bf6ad7",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-referencias/README.md",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fichas-e-referencias/README.md",
+    "bytes": 437,
+    "sha256": "40d0e1e14ca0070ca2b0ee4826e3d576a8db881e1aa494311b3dcae929300801",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-referencias/iluminacao/F01-EX-R00-APTO.GB-FAS.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fichas-e-referencias/iluminacao/F01-EX-R00-APTO.GB-FAS.pdf",
+    "bytes": 375489,
+    "sha256": "113fc2bcb0786eb8f00ad9bc14832c2637537e3714d4f63d3e18727ec4371d06",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-referencias/iluminacao/F02-EX-R00-DETALHES-APTO.GB-FAS.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fichas-e-referencias/iluminacao/F02-EX-R00-DETALHES-APTO.GB-FAS.pdf",
+    "bytes": 443783,
+    "sha256": "c277dc76a317e21d4375462196159d45d7af50821033be809bd6040f5ed66e6f",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fichas-e-referencias/revestimento/20244.pbl_catalogo_PBSHOP_CICLO_2_2021_DIGITAL_GOUACHE.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fichas-e-referencias/revestimento/20244.pbl_catalogo_PBSHOP_CICLO_2_2021_DIGITAL_GOUACHE.pdf",
+    "bytes": 4401184,
+    "sha256": "62a3aebe15dedb732b65180cf6c023f9c93bda803482d68ccf198d993cf25ccd",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/modelos/Banheiro_Gouache_Linho_Niquel.blend",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/modelos/Banheiro_Gouache_Linho_Niquel.blend",
+    "bytes": 60477160,
+    "sha256": "5804c91ca12d66abec566c53c5816234a1966c6df1fb167423bfc4cd3504d66a",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/geometry.json",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/geometry.json",
+    "bytes": 2071025,
+    "sha256": "796bf0794761d1496547988e97abb259dc1329498f4b8fa9de8f9656a9fd5e8d",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/export.py",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/export.py",
+    "bytes": 1748,
+    "sha256": "655fb600b9ee7a37104c74370f391d000753372b1b1ea24477c1080e7866ffe4",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/Atualizar_Metais_Niquel.py",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/Atualizar_Metais_Niquel.py",
+    "bytes": 3035,
+    "sha256": "6cb8124a7c5aa9bfa73a935c999cbab0fa86097a5aaebc8aa4ed7273e5afa78b",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/integrate.py",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/integrate.py",
+    "bytes": 4646,
+    "sha256": "114f7a351434607c31ef3b142aade9cbe8f552c6507552928f5704f0d035afc8",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/Texturas/4.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/Texturas/4.png",
+    "bytes": 18902177,
+    "sha256": "6ad82ae34c7ed436c464c661711364fa8de5455514a39b690773d95f193552d9",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/Texturas/5.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/Texturas/5.png",
+    "bytes": 2429302,
+    "sha256": "3fd6c3aa76deb15548b08964b1ee673b651ca9ef3f15c893186c094e5073c27d",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/Texturas/2.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/Texturas/2.png",
+    "bytes": 36912,
+    "sha256": "0909cad7b65bbbddbbf37fade7780898733f1cedb6a54df9f896c90fc6c99cc4",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/fontes-modelo/Texturas/3.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/fontes-modelo/Texturas/3.png",
+    "bytes": 36912,
+    "sha256": "0909cad7b65bbbddbbf37fade7780898733f1cedb6a54df9f896c90fc6c99cc4",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/verificacoes/Metais_Niquel_SKP_Verificacao.json",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/verificacoes/Metais_Niquel_SKP_Verificacao.json",
+    "bytes": 396,
+    "sha256": "0295aa0c9f5507269a08bde2ee83aecf24ad26f87a2b4c813c6fc6cb3e0c61ea",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/verificacoes/Verificacao.json",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/verificacoes/Verificacao.json",
+    "bytes": 1149,
+    "sha256": "cd23040a78c31cbdbe14810fdb37fea9dd8851c7dfe478ae2a96e95569b0dc07",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/README.md",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/README.md",
+    "bytes": 823,
+    "sha256": "ecde42bd7eae71a119d251de57ca7d3526952bad453dff4d460e5b5ab044c9d7",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Paginacao_Bath04.json",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Paginacao_Bath04.json",
+    "bytes": 187189,
+    "sha256": "39aa47b4839fbb3f3c39d6a1e772634ee5c4aaa1deed1ecd1791f7eb1266f20a",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Banheiro_Paginacao_Atual_A3.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Banheiro_Paginacao_Atual_A3.pdf",
+    "bytes": 33944,
+    "sha256": "2df67a26092c160bd671eae2d42b4a51505c7a5cc7ada046d62cc3312c0d9749",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Quantitativos_Ceramica_por_Parede.csv",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Quantitativos_Ceramica_por_Parede.csv",
+    "bytes": 1188,
+    "sha256": "b1ce7745e525dacf8b9a9bf9471d416f1ffcf206429b5a108ed12d697ee85cee",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Mapa_Cortes.csv",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Mapa_Cortes.csv",
+    "bytes": 54902,
+    "sha256": "f869d58f98fb96f13a117dbc5d972a9d267f9ddfbdf679134b4cd5626ae5d0e1",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Verificacao_Final_Faces.json",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/paginacao-17nov/Verificacao_Final_Faces.json",
+    "bytes": 322,
+    "sha256": "4905de38aa4467e35c567dfa930f29f578324649beba49d2898d60cfd9a3e450",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.pdf",
+    "bytes": 1072574,
+    "sha256": "93dea0fc06c23980e22552575a916165a48aa37fca6c39bfa8422f46076548fb",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.dwg",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.dwg",
+    "bytes": 415216,
+    "sha256": "13698ee25c42f901b441e4da8b3f7365bddb3210fba1c9d43e12871746964602",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dxf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dxf",
+    "bytes": 3123545,
+    "sha256": "ce98bfc5b270215403242673bbdf775cc8654395be0a553c2d73e846b96ce5b5",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/LEIA-ME.md",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/LEIA-ME.md",
+    "bytes": 2779,
+    "sha256": "3c7ed341bc5140ebcad7ffa96613a4586aa28e3e16aa85505ea2bc7d7fceb210",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/Cortes_Proposta_B_R1.csv",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/Cortes_Proposta_B_R1.csv",
+    "bytes": 48549,
+    "sha256": "dbf2d3f22a963dd342d0d3bededf3c70a81ea58ad412ee993b52203e9d14be31",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.pdf",
+    "bytes": 1135656,
+    "sha256": "d2c77d7e63273185762602662d6b247830188751430155de7334e3390af2e8d4",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/Cortes_Proposta_B_Bleu_Nuit.csv",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/Cortes_Proposta_B_Bleu_Nuit.csv",
+    "bytes": 49590,
+    "sha256": "afde00023fe701ea3d57fb0857d886668801b9f17fe30e9f66c95528484204b0",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.dxf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B.dxf",
+    "bytes": 3289988,
+    "sha256": "88ed7233c0a7cddfeb6d33964a77e29fb26c494703f23c9c9156cda23f6d4ede",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dwg",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/revestimento/MaxHaus81_Banheiro_Revestimento_Proposta_B_R1.dwg",
+    "bytes": 402688,
+    "sha256": "372b2ab5fa49804761c6b004d6ffc1a534efa79a1bb31c9d13d524f2ca9bbfe6",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/porta/Orientacoes_P02_R04_A3.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/porta/Orientacoes_P02_R04_A3.pdf",
+    "bytes": 2418,
+    "sha256": "bfaba9728ecfb7137807ffc15525c8bbf385ce92632816ee2f0a650ffe3e2f8b",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/porta/Pranchas_P02_R04_A3.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/porta/Pranchas_P02_R04_A3.pdf",
+    "bytes": 6811,
+    "sha256": "40d4297025e579440884ca7b9176683376d1858f06759d6c9ed8eb707dabd325",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/base-E5/Banheiro_Caderno_Executivo_E5_A3.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/base-E5/Banheiro_Caderno_Executivo_E5_A3.pdf",
+    "bytes": 99832,
+    "sha256": "4b9aad3057c77bcace523e241176b8202e91eff9685c3421f48b85ab586d6876",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/executivo/compatibilizacao-pendente/base-E5/Banheiro_Caderno_Tecnico_E5_A3.pdf",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/executivo/compatibilizacao-pendente/base-E5/Banheiro_Caderno_Tecnico_E5_A3.pdf",
+    "bytes": 25864,
+    "sha256": "d7aa325d353b13f2da5bcfca79bb0a5c19981a27fef157c9f9e362a6017616f8",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/imagens/01_Bancada.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/imagens/01_Bancada.png",
+    "bytes": 2868948,
+    "sha256": "6b3197f7f554b9258b81731183920237113c7acaade707981cc03165ce088d02",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "banheiro-terreo/imagens/02_Perspectiva_Geral.png",
+    "origem": "_Publicacao_GitHub/banheiro-terreo/imagens/02_Perspectiva_Geral.png",
+    "bytes": 3145535,
+    "sha256": "52242866b3080a4b2736d5ff8aab67d5a4489528560da94f410ca1331631201c",
+    "status": "BANHEIRO_FINAL_OU_EXECUTIVO_IDENTIFICADO_PENDENTE",
+    "publicado": true
+  },
+  {
+    "arquivo": "README.md",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 1230,
+    "sha256": "d9be0e9758c27802d37e141697aeafeb65abb48cfc2371dcf4205c518bd7f632",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": ".gitignore",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 48,
+    "sha256": "9045a5c94d32f8a94f20d7d13668423e485ad1b2a5629d2099c1b6076ab27e7f",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": ".gitattributes",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 170,
+    "sha256": "0b43457f4430f3a6125d0db3493745e6a850868d917f12134733c30e0fa26f55",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": "PUBLICACAO.md",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 551,
+    "sha256": "2b274e0767fefb45a4d96cc54abe2332fdc478a977aabfe6b081e5faa7902aff",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": "living/DEFINICOES_FINAIS.md",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 3151,
+    "sha256": "826308493a1efb0b306c971986911b9302644f9fef30537056fa584280cb1cfb",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": "executivo/STATUS.md",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 879,
+    "sha256": "756544e5eb8562a42878081ebff4b7067e31c0ed4eda9ccefc6cde3fbdb000e9",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  },
+  {
+    "arquivo": "integracao/INTERFACES.md",
+    "origem": "Consolidacao do historico em29/11/2026",
+    "bytes": 868,
+    "sha256": "1294a05c73f5b852ff951998b405521a2e2463e47efcad3a4ae1f389dafc6eaf",
+    "status": "DOCUMENTACAO_CONSOLIDADA",
+    "publicado": true
+  }
+]
