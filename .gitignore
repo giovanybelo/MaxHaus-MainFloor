@@ -1,0 +1,5 @@
+.DS_Store
+*.partial.skp
+*.tmp
+__pycache__/
+.env
