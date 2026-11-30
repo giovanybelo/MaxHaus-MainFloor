@@ -1,0 +1,23 @@
+Parede,Descricao,Material,Area_liquida_m2,Posicoes_pecas
+P1,Fundo do box / nicho,Bleu Nuit,2.2967620000000015,126
+P1,Fundo do box / nicho,Nuage,0.09299999999999994,8
+P2,Lateral do box / área técnica,Bleu Nuit,2.108039000000003,112
+P2,Lateral do box / área técnica,Nuage,0.08137500000000006,7
+P3,Parede da bancada e espelho,Bleu Nuit,1.198468000000001,87
+P3,Parede da bancada e espelho,Nuage,0.035699999999999996,5
+P4,Parede da porta,Bleu Nuit,4.379311000000004,223
+P4,Parede da porta,Nuage,0.1779750000000001,16
+P5,Parede do vaso sanitário,Bleu Nuit,3.328851000000002,160
+P5,Parede do vaso sanitário,Nuage,0.12787499999999993,11
+P6,Retorno da área técnica,Bleu Nuit,0.6071280000000002,48
+P6,Retorno da área técnica,Nuage,0,0
+N1,Nicho / fundo,Bleu Nuit,0.431594,32
+N1,Nicho / fundo,Nuage,0.02324999999999999,2
+N2,Nicho / lateral esquerda,Bleu Nuit,0.045704000000000036,8
+N2,Nicho / lateral esquerda,Nuage,0,0
+N3,Nicho / lateral direita,Bleu Nuit,0.045704000000000036,8
+N3,Nicho / lateral direita,Nuage,0,0
+N4,Nicho / base,Bleu Nuit,0.13409600000000013,16
+N4,Nicho / base,Nuage,0,0
+N5,Nicho / teto,Bleu Nuit,0.13409600000000013,16
+N5,Nicho / teto,Nuage,0,0
