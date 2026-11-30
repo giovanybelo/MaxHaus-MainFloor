@@ -3,7 +3,7 @@
 Acervo integrado do living e banheiro térreo, consolidado em 30/11/2026. Base conjunta: **MaxHaus_R100.skp**, com atualização dos metais do banheiro em 28/11.
 
 - [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
-- [Banheiro térreo: seção dedicada](banheiro-terreo/README.md)
+- [Bath MainFloor: banheiro do térreo](Bath%20MainFloor/README.md)
 - [Modelo R100](modelo/R100/MaxHaus_R100.skp)
 - [Situação dos executivos](executivo/STATUS.md)
 - [Interfaces cozinha/closet](integracao/INTERFACES.md)

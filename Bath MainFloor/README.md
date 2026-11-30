@@ -1,4 +1,4 @@
-# Banheiro do térreo — final escolhido
+# Bath MainFloor — banheiro do térreo
 
 **Gouache Bleu Nuit + bancada Linho + metais níquel escovado.** Escolha confirmada em28/11/2026. Consolidação para publicação em29/11/2026.
 
