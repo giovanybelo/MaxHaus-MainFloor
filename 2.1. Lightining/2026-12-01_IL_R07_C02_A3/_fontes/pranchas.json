@@ -1,0 +1,82 @@
+[
+  {
+    "id": "IL-01",
+    "titulo": "ILUMINACAO | CADERNO INTEGRADO"
+  },
+  {
+    "id": "IL-02",
+    "titulo": "PLANTA GERAL | PONTOS E FACHOS"
+  },
+  {
+    "id": "IL-03",
+    "titulo": "QUARTO 2 | TETO, S1 / S2 E FITA DOS NICHOS"
+  },
+  {
+    "id": "IL-04",
+    "titulo": "BANHEIRO | QUATRO SPOTS E ESPELHO"
+  },
+  {
+    "id": "IL-05",
+    "titulo": "CORTES | ESTAR E HALL"
+  },
+  {
+    "id": "IL-06",
+    "titulo": "CORTES | SALA DE TV"
+  },
+  {
+    "id": "IL-07",
+    "titulo": "CORTES | QUARTO PRINCIPAL"
+  },
+  {
+    "id": "IL-08",
+    "titulo": "CORTES | QUARTO 2 | LONGITUDINAL"
+  },
+  {
+    "id": "IL-09",
+    "titulo": "CORTES | QUARTO 2 E BANHO | TRANSVERSAIS"
+  },
+  {
+    "id": "IL-10",
+    "titulo": "AXONOMETRIA | FACHOS DE REFERENCIA"
+  },
+  {
+    "id": "IL-11",
+    "titulo": "MEMORIAL | 0 · O que mudou com a planta base"
+  },
+  {
+    "id": "IL-12",
+    "titulo": "MEMORIAL | 1 · Decisoes registradas na IL-R07 (ver interfaces C02)"
+  },
+  {
+    "id": "IL-13",
+    "titulo": "MEMORIAL | 2 · Dimerização: interruptor tradicional hoje, Crestron se quiser depois"
+  },
+  {
+    "id": "IL-14",
+    "titulo": "MEMORIAL | 6 · Focos"
+  },
+  {
+    "id": "IL-15",
+    "titulo": "MEMORIAL | 7 · Compra (preços de 30/11 e 01/12/2026, à vista/Pix, sem frete)"
+  },
+  {
+    "id": "IL-16",
+    "titulo": "MEMORIAL | 8 · Pontos de laje"
+  },
+  {
+    "id": "IL-17",
+    "titulo": "MEMORIAL | 9 · Ainda em aberto"
+  },
+  {
+    "id": "IL-18",
+    "titulo": "INTERFACES | KITCHEN"
+  },
+  {
+    "id": "IL-19",
+    "titulo": "INTERFACES | BATH"
+  },
+  {
+    "id": "IL-20",
+    "titulo": "INTERFACES | LIVING"
+  }
+]

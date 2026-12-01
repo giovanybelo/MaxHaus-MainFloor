@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">INTERFACES | LIVING</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="45" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Living — interfaces com Lighting IL-R07 C01</text>
+<text x="18" y="52.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Data: 01/12/2026. Conferência documental; sem alteração do SKP, sem nova simulação luminotécnica e sem</text>
+<text x="18" y="57.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">inspeção do CADCraft ou verificação geométrica da R100.</text>
+<text x="18" y="64.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Fontes e base</text>
+<text x="18" y="72.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">- CONTEXTO_COMPARTILHADO.md, consultado em 01/12/2026.</text>
+<text x="18" y="79.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">- LEIA-ME_IL-R06.md e LEIA-ME_IL-R07.md em 2.1. Lightining.</text>
+<text x="18" y="87.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">- Comunicação do chat 2.1 Lighting e caderno consolidado C01.</text>
+<text x="18" y="94.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">- Base comum informada pelo contexto: R100 com porta P02 R06 integrada, publicação aa89329. A entrega de</text>
+<text x="18" y="99.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">30/11 não deve ser usada como versão mais recente.</text>
+<text x="18" y="106.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Divergências e interfaces</text>
+<text x="18" y="114.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Tema | Diretriz documental atual | Pendência / encaminhamento |</text>
+<text x="18" y="121.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Painel sala TV | Ipê/Tauari em tom noz, substituindo Nova Imbuia | Contexto informa material ainda não</text>
+<text x="18" y="126.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">aplicado na R100. Atualizar em revisão coordenada e conferir material/fachos. |</text>
+<text x="18" y="133.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Persianas | Ipê/Tauari em tom noz | Substitui Imbuia 50 mm como acabamento; alteração no modelo ainda</text>
+<text x="18" y="138.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">pendente segundo o contexto. |</text>
+<text x="18" y="145.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Quarto principal | Cabeceira na divisória pintada; parede sul da TV só com tijolos; sem painel de madeira</text>
+<text x="18" y="150.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">nem painel baixo R77 | R100 não recebeu essa revisão segundo o contexto. Remover painéis apenas na revisão</text>
+<text x="18" y="154.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">coordenada; P-Q2 e arandelas pertencem à parede pintada, não à marcenaria removida. |</text>
+<text x="18" y="162.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Sala TV TR-T | Trilho Stella preto, 2 × 1,5 m, quatro Flow; confirmado em 30/11 | Preservar escolha;</text>
+<text x="18" y="166.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">implantação e focos ainda precisam ser conferidos no modelo atualizado. |</text>
+<text x="18" y="174.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Alimentação TR-T | IL-R07 sugere EB-08 em substituição a PN-T se o ponto existir na laje | Não eliminar</text>
+<text x="18" y="178.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">PN-T por hipótese. Levantamento do ponto e rota antecedem detalhamento executivo. |</text>
+<text x="18" y="186.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Claraboia | Preservar abertura e compatibilizar trilho, pendente e forros | Não foi medida nesta revisão.</text>
+<text x="18" y="190.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Conferir interferências e fixações fora do vidro, moldura e áreas técnicas. |</text>
+<text x="18" y="198.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Hall / novo Quarto 2 | Caderno usa Kitchen Estudo 04 rev.4; Lighting informa executivo Q4 R04 posterior |</text>
+<text x="18" y="202.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Verificar porta de serralheria, percurso de abertura, alturas e continuidade dos forros com a revisão</text>
+<text x="18" y="207.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Kitchen atual, sem transplantar automaticamente o antigo contorno cozinha/closet. |</text>
+<text x="18" y="214.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Hall / buffet | IL-R06 ainda cita foco de buffet; último pedido direto no Living removeu os dois buffets |</text>
+<text x="18" y="219.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Confirmar se outro chat reintroduziu o móvel. Até essa confirmação, não tratar buffet como elemento final</text>
+<text x="18" y="223.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">nem fechar mira dependente dele. |</text>
+<text x="18" y="231.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Zettelz sobre mesa | Ø80, base +1,65 conforme estudo IL-R06 | Conferir modelo, altura real do corpo,</text>
+<text x="18" y="235.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">posição da mesa e circulação antes da execução; não é liberação de compra. |</text>
+<text x="18" y="243.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Dimmers e automação | Referências Pial Plus+ e teste com duas lâmpadas; infraestrutura independente do</text>
+<text x="18" y="247.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Crestron | Resultado do teste e visita Hometree não verificados nesta conferência. Não assumir</text>
+<text x="18" y="252.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">compatibilidade confirmada. |</text>
+<text x="216" y="45" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Estado</text>
+<text x="216" y="52.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Living/hall/quarto principal seguem o conteúdo da IL-R06 dentro da IL-R07. C01 é consolidação editorial, não</text>
+<text x="216" y="57.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">nova aprovação executiva. As mudanças de materiais/layout registradas em 30/11 prevalecem sobre</text>
+<text x="216" y="61.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">especificações antigas, mas sua integração ao SKP permanece pendente conforme as fontes.</text>
+<text x="216" y="69.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Nenhuma alteração realizada na R100 ou no repositório nesta conferência. Este registro é próprio do Living</text>
+<text x="216" y="73.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">para orientar a próxima compatibilização entre os chats.</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-20 / 20</text>
+</svg>

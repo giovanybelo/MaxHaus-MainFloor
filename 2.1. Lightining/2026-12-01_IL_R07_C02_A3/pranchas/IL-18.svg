@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">INTERFACES | KITCHEN</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="45" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Interface Lighting C01 × Kitchen Q4 R04 · 01/12/2026</text>
+<text x="18" y="52.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Referências: caderno consolidado IL-R07 C01 e pranchas Q4-02, Q4-03, Q4-06 e Q4-07 da R04. Cotas em mm na</text>
+<text x="18" y="57.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">origem COMPAT-PB. A R04 detalha o novo escritório/quarto e preserva a distribuição de teto da IL-R07.</text>
+<text x="18" y="64.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Interface | Conferência e atualização para Lighting |</text>
+<text x="18" y="72.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Spots | Coincidem na C01 e na R04: X 820/1420, Y 4615/3747/2879/2010/1142. K1D: três pares a Z +2460. K2D:</text>
+<text x="18" y="76.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">dois pares a Z +2320. STH8915PTO e GU10 LED 36° dimerizável 2700 K continuam como referência de estudo.</text>
+<text x="18" y="81.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Conferir recorte, folgas e mira após o 3D. |</text>
+<text x="18" y="88.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Alimentação | EB-02 (1184,3908) e EB-01 (1184,1579) são pontos existentes estimados na laje. Conferir em</text>
+<text x="18" y="93.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">campo antes de fixar os percursos. |</text>
+<text x="18" y="100.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Comandos | Incluir S1 (2085,4960), na entrada, para K1D, K2D e L2. Incluir S2 (2085,1780), junto ao sofá-</text>
+<text x="18" y="105.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">cama, como segundo comando de K2D. Ambos a +1100 no CAD. Conferir compatibilidade do comando de dois pontos</text>
+<text x="18" y="109.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">com o dimmer LED e manter acesso à placa nas duas opções de porta. |</text>
+<text x="18" y="117.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Fita dos nichos | Incluir L2 de Kitchen com comando próprio em S1 e driver acessível. Traçado de</text>
+<text x="18" y="121.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">referência sob os nichos da bancada: X 380, Y 2320–5040 e Z ~1240, tonalidade 2700 K de estudo. Comprimento</text>
+<text x="18" y="126.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">útil e segmentos dependem da fabricação. Identificar como Q4-L2 na próxima prancha para distinguir dos</text>
+<text x="18" y="130.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">circuitos L2/L2D de outras áreas. |</text>
+<text x="18" y="138.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Climatização | Considerar reserva AC-Q4 na parede oeste, sobre o último nicho, entre Z +2000 e +2300.</text>
+<text x="18" y="142.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Nesse trecho o nicho termina a +1900. Cruzamentos com eletrodutos, luminárias, driver e dutos dependem do</text>
+<text x="18" y="147.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">aparelho, do dreno e da rota até a condensadora. Rever mira dos spots e acesso de manutenção na</text>
+<text x="18" y="151.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">compatibilização. |</text>
+<text x="18" y="159.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| AT-A | Torre 600 × 600 mm, canto R420, topo +2320, com acesso de manutenção. Preservar acesso e</text>
+<text x="18" y="163.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">afastamentos na distribuição de eletrodutos e drivers. O uso como dormitório e a fabricação da torre</text>
+<text x="18" y="168.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">dependem da validação do aquecedor e da exaustão. |</text>
+<text x="18" y="175.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">| Porta e hall | A alternativa camarão recolhe para a esquerda do observador no hall e projeta um pacote no</text>
+<text x="18" y="180.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">hall. A de correr recolhe inteira sobre a fixa junto ao pilar. Confirmar folga de trilho e fixações no</text>
+<text x="18" y="184.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">encontro com o forro, acesso ao S1 e interferências com a iluminação do hall após a escolha. |</text>
+<text x="18" y="192.0" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Arquivos de trabalho: Locacao_SketchUp_R04.csv, MaxHaus_Quarto2_Executivo_R04.dxf e Pranchas_Q4_R04.pdf.</text>
+<text x="18" y="196.5" font-size="3.05" fill="#222" text-anchor="start" dominant-baseline="auto">Registro de interface para a próxima revisão de Lighting.</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-18 / 20</text>
+</svg>

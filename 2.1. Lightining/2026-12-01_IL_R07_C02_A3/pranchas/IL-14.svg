@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">MEMORIAL | 6 · Focos</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">ID | Circ. | Função | Lâmpada | Inclin. | Superfície no centro | E centro</text>
+<text x="18" y="53.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">E1a | L1D | quadro vertical (parede oeste) | IRC 90 · 36° | 33° | quadro vertical R17 | 352 lx</text>
+<text x="18" y="61.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">E1b | L1D | estante · metade oeste | IRC 90 · 36° | 35° | estante 3 prateleiras | 272 lx</text>
+<text x="18" y="68.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">E2a | L1D | estante · metade leste | IRC 90 · 36° | 29° | estante 3 prateleiras | 422 lx</text>
+<text x="18" y="76.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">E2b | L1D | Ficus lyrata | IRC 90 · 36° | 15° | Ficus lyrata | 1186 lx</text>
+<text x="18" y="84.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">H1a | H1D | buffet Tauari + parede de concreto | IRC 90 · 36° | 36° | parede concreto 22 cm (buffet) | 225 lx</text>
+<text x="18" y="91.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">H1b | H1D | piso da entrada (P01) · circulação | econômica · 36° | 26° | piso | 109 lx</text>
+<text x="18" y="99.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">T1a | T1D | painel Ipê/Tauari · lado oeste da TV | IRC 90 · 36° | 31° | painel sala Ipê/Tauari tom noz | 256 lx</text>
+<text x="18" y="106.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">T1b | T1D | assento do sofá · oeste (leitura) | econômica · 36° | 24° | sofá Ilha Taj (assento) | 178 lx</text>
+<text x="18" y="114.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">T2a | T1D | painel Ipê/Tauari · lado leste da TV | IRC 90 · 36° | 32° | painel sala Ipê/Tauari tom noz | 246 lx</text>
+<text x="18" y="122.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">T2b | T1D | assento do sofá · leste (leitura) | econômica · 36° | 24° | sofá Ilha Taj (assento) | 178 lx</text>
+<text x="18" y="129.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q1a | Q1D | mesa office · oeste | econômica · 36° | 21° | mesa office (HIPÓTESE) | 249 lx</text>
+<text x="18" y="137.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q1b | Q1D | mesa office · leste | econômica · 36° | 21° | mesa office (HIPÓTESE) | 249 lx</text>
+<text x="18" y="144.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q2a | Q2D | parede da cabeceira (divisória pintada) · oeste | econômica · 36° | 38° | divisória sala|quarto REV</text>
+<text x="18" y="149.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">W | 266 lx</text>
+<text x="18" y="157.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q2b | Q2D | parede da cabeceira (divisória pintada) · leste | econômica · 36° | 38° | divisória sala|quarto REV</text>
+<text x="18" y="161.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">W | 266 lx</text>
+<text x="18" y="169.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">AQ-E | Q3 | arandela na parede da cabeceira · esquerda | LED integrado 3 W | 49° | cama Mochi queen (cabeceira</text>
+<text x="18" y="173.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">na divisória) | 259 lx</text>
+<text x="18" y="181.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">AQ-D | Q3 | arandela na parede da cabeceira · direita | LED integrado 3 W | 49° | cama Mochi queen (cabeceira na</text>
+<text x="18" y="186.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">divisória) | 259 lx</text>
+<text x="18" y="193.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K1a | K1D | bancada · linha oeste | IRC 90 · 36° | 9° | bancada 0,60 × 2,77 | 330 lx</text>
+<text x="18" y="201.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K1b | K1D | nichos de livros · linha leste | IRC 90 · 36° | 27° | nichos de livros leste 0,25 | 395 lx</text>
+<text x="18" y="208.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K2a | K1D | bancada · linha oeste | IRC 90 · 36° | 9° | bancada 0,60 × 2,77 | 330 lx</text>
+<text x="18" y="216.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K2b | K1D | nichos de livros · linha leste | IRC 90 · 36° | 27° | nichos de livros leste 0,25 | 395 lx</text>
+<text x="18" y="224.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K3a | K1D | bancada · linha oeste | IRC 90 · 36° | 9° | bancada 0,60 × 2,77 | 330 lx</text>
+<text x="18" y="231.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K3b | K1D | nichos de livros · linha leste | IRC 90 · 36° | 27° | nichos de livros leste 0,25 | 395 lx</text>
+<text x="18" y="239.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K4a | K2D | passagem junto à torre do aquecedor | econômica · 36° | 0° | piso | 184 lx</text>
+<text x="18" y="246.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K4b | K2D | MaxQuintal · piso | econômica · 36° | 0° | piso | 184 lx</text>
+<text x="216" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K5a | K2D | centro do MaxQuintal · sofá-cama | econômica · 36° | 0° | sofá-cama aberto 2,00 × 1,40 | 285 lx</text>
+<text x="216" y="53.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K5b | K2D | nicho +1,10 (desvia do rosto de quem deita) | econômica · 36° | 27° | nicho +1,10 | 284 lx</text>
+<text x="216" y="61.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B1a | B1 | box · versão IP65 (Tiny) | LED integrado · 4000K IRC 90 · IP65 | 0° | piso | 165 lx</text>
+<text x="216" y="68.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B1b | B1 | frente da bancada · sul | LED integrado · 4000K IRC 90 | 0° | piso | 183 lx</text>
+<text x="216" y="76.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B1c | B1 | frente da bancada · norte | LED integrado · 4000K IRC 90 | 0° | piso | 183 lx</text>
+<text x="216" y="84.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B1d | B1 | bacia e porta P02 | LED integrado · 4000K IRC 90 | 0° | piso | 183 lx</text>
+<text x="216" y="91.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">O problema do facho de 24° está resolvido. O ângulo de facho é a abertura do cone de luz:</text>
+<text x="216" y="99.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Com 36°, a 1,4 m de distância o círculo de luz tem ~0,9 m de diâmetro.</text>
+<text x="216" y="106.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Com 24°, tem ~0,6 m.</text>
+<text x="216" y="114.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">O 24° servia para o foco ao lado da TV não “vazar” para a tela. Mas não existe no mercado dicroica MR16 GU10 de</text>
+<text x="216" y="119.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">24° com IRC 90: a única com IRC 95 é AR70, de 70 mm, que não cabe no Square Out nem no spot Flow. Refiz o</text>
+<text x="216" y="123.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">cálculo com 36°:</text>
+<text x="216" y="131.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">o foco oeste da TV já fica livre;</text>
+<text x="216" y="138.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">o leste fica livre mirando 10 cm mais para leste (x 7480);</text>
+<text x="216" y="146.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">o do quadro funciona.</text>
+<text x="216" y="154.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Agora todos os focos usam a mesma lâmpada de 36°.</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-14 / 20</text>
+</svg>

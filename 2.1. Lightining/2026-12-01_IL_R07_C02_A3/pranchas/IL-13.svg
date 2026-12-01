@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">MEMORIAL | 2 · Dimerização: interruptor tradicional hoje, Crestron se quiser depois</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">O que é um dimmer</text>
+<text x="18" y="53.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">É um interruptor que, em vez de só ligar e desligar, regula a intensidade da luz. Ele “recorta” um pedaço de</text>
+<text x="18" y="58.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">cada ciclo da corrente alternada (120 vezes por segundo): quanto maior o recorte, menos energia chega à lâmpada</text>
+<text x="18" y="62.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">e mais fraca fica a luz. Há duas formas de recortar:</text>
+<text x="18" y="70.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Corte direto (leading edge, “TRIAC”): o tipo antigo, feito para lâmpada incandescente e halógena. Com LED</text>
+<text x="18" y="75.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">costuma zumbir, piscar no mínimo ou não apagar de vez.</text>
+<text x="18" y="82.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Corte reverso (trailing edge, “MOSFET”): recorta o final do ciclo. É o mais indicado para LED, mais suave e</text>
+<text x="18" y="87.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">silencioso.</text>
+<text x="18" y="94.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Os dimmers universais detectam a carga e escolhem o modo sozinhos. Três dados importam na compra:</text>
+<text x="18" y="102.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Carga mínima (W ou VA): abaixo dela a luz pisca. Aqui cada circuito tem só 14–28 W.</text>
+<text x="18" y="110.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Carga máxima para LED: bem menor que a de incandescente, em geral 1/5 a 1/10.</text>
+<text x="18" y="117.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Compatibilidade com a lâmpada.</text>
+<text x="18" y="125.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Opções pesquisadas</text>
+<text x="18" y="132.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Uso | Modelo | O que importa</text>
+<text x="18" y="140.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Interruptor de parede, circuitos de 2 lâmpadas (agora) | Legrand Pial Plus+ 611037: variador rotativo LED/FLC, 1</text>
+<text x="18" y="145.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">módulo, bivolt | No catálogo oficial da Legrand é de 50 VA. Atende os circuitos de 2 lâmpadas (14 W, ~20–28 VA):</text>
+<text x="18" y="149.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">hall, office, cabeceira e Zettelz. A carga mínima não aparece no catálogo (um revendedor cita 3 VA). Testar</text>
+<text x="18" y="154.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">antes.</text>
+<text x="18" y="161.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Interruptor de parede, circuitos de 4 lâmpadas | Legrand Pial Plus+ 611039: variador digital rotativo universal,</text>
+<text x="18" y="166.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">2 módulos | Para estar/jantar (4 focos), sala de TV (4 spots) e os dois circuitos do Quarto 2 (6 e 4 embutidos,</text>
+<text x="18" y="171.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">até ~42 W), cargas que passam do limite do 611037. É universal (todas as cargas). A potência máxima não aparece</text>
+<text x="18" y="175.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">no texto do catálogo: confirmar na embalagem ou com a Legrand.</text>
+<text x="18" y="183.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Crestron (futuro) | Crestron DIN-1DIMU4: 4 canais universais (fase direta e reversa), 5 A por canal, 120–240 V,</text>
+<text x="18" y="187.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">trilho DIN | Fica no quadro, ligado ao processador por rede Cresnet, com teclados na parede. Seriam 2 módulos</text>
+<text x="18" y="192.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">para os 6 circuitos. A carga mínima não aparece na ficha pública: testar a lâmpada antes.</text>
+<text x="18" y="200.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Vídeos:</text>
+<text x="18" y="207.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Review do dimmer Pial Plus+ 611037 (1:41)</text>
+<text x="18" y="215.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Linha Pial Plus+, Loja Elétrica (5:11)</text>
+<text x="18" y="222.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Como dimerizar lâmpadas LED (3:53)</text>
+<text x="18" y="230.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">O que é dimmer e como instalar com LED (13:28)</text>
+<text x="18" y="238.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Trocar interruptor por dimmer (6:44)</text>
+<text x="18" y="245.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Catálogo oficial: Pial Plus+ (PDF), p. 11 e 22. A página dos dimmers está em _referencias/.</text>
+<text x="18" y="253.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Para que o dimmer de parede de hoje possa dar lugar ao Crestron depois sem quebrar nada, três cuidados de obra</text>
+<text x="216" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">resolvem agora:</text>
+<text x="216" y="53.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Um circuito por cena. Cada circuito da tabela abaixo tem retorno próprio, sem compartilhar fio com outro.</text>
+<text x="216" y="61.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Neutro em todas as caixas de interruptor. Dimmers eletrônicos e teclados precisam dele.</text>
+<text x="216" y="68.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Eletroduto contínuo luminária → caixa do interruptor → quadro, com folga.</text>
+<text x="216" y="76.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Hoje: o dimmer de parede fica na caixa do interruptor.</text>
+<text x="216" y="84.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Com Crestron: o eletricista leva o retorno de cada circuito até um módulo dimmer de trilho DIN no quadro, troca</text>
+<text x="216" y="88.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">os dimmers de parede por teclados e passa o cabo de controle pelo mesmo eletroduto. Não é preciso quebrar parede</text>
+<text x="216" y="93.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">nem laje.</text>
+<text x="216" y="100.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Atenção à carga mínima do dimmer. Cada circuito tem pouca carga: um par de lâmpadas dá só ~14 W. Muitos dimmers</text>
+<text x="216" y="105.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">comuns pedem carga mínima de 20 a 40 W e, abaixo disso, a luz pisca ou não apaga totalmente. Especifique:</text>
+<text x="216" y="113.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">dimmer de corte reverso (trailing edge), próprio para LED, com carga mínima de até ~5–10 W, ou o acessório de</text>
+<text x="216" y="117.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">carga mínima do fabricante;</text>
+<text x="216" y="125.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">lâmpadas da lista de compatibilidade do dimmer escolhido.</text>
+<text x="216" y="132.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Antes de comprar tudo, vale testar uma lâmpada com o dimmer.</text>
+<text x="216" y="140.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Circuito | Função | Carga | Comando</text>
+<text x="216" y="148.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">L1D | Sala de estar · pares P-E1/P-E2 (estante, quadro, Ficus) | 28 W | dimmer</text>
+<text x="216" y="155.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">L2D | Jantar · pendente Zettelz sobre a mesa | 14 W | dimmer</text>
+<text x="216" y="163.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">H1D | Hall · par P-H1 (buffet + entrada) | 14 W | dimmer</text>
+<text x="216" y="170.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">T1D | Sala de TV · trilho único TR-T (painel + sofá) | 28 W | dimmer</text>
+<text x="216" y="178.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q1D | Quarto · office P-Q1 | 14 W | dimmer</text>
+<text x="216" y="186.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q2D | Quarto · cabeceira P-Q2 (luz geral indireta na parede) | 14 W | dimmer</text>
+<text x="216" y="193.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Q3 | Quarto · arandelas na parede da cabeceira (interruptor na peça) | 6 W | liga/desliga na peça</text>
+<text x="216" y="201.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K1D | Quarto 2 · duas linhas sobre a bancada e os nichos (3 pares) | 42 W | dimmer</text>
+<text x="216" y="208.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">K2D | Quarto 2 · duas linhas no MaxQuintal / sofá-cama (2 pares) | 28 W | dimmer</text>
+<text x="216" y="216.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B1 | Banheiro · 4 spots de teto, luz branca 4000K | 27 W | liga/desliga na peça</text>
+<text x="216" y="224.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">B2 | Banheiro · fitas LED do espelho, em cima e embaixo, 2700K | 32 W | liga/desliga na peça</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-13 / 20</text>
+</svg>

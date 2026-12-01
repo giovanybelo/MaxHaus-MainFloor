@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">CORTES | QUARTO 2 | LONGITUDINAL</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | ESCALA GRAFICA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<polygon points="41.0,195.0 347.6,195.0 347.6,37.8 41.0,37.8" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<polygon points="41.0,195.0 347.6,195.0 347.6,37.8 41.0,37.8" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<polygon points="341.6,195.0 347.6,195.0 347.6,37.8 341.6,37.8" fill="#3a3a3a" stroke="#222" stroke-width="0.18"/>
+<polygon points="209.6,195.0 245.6,195.0 245.6,55.8 209.6,55.8" fill="none" stroke="#8a8a8a" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="round"/>
+<polygon points="43.7,195.0 209.6,195.0 209.6,150.0 43.7,150.0" fill="none" stroke="#8a8a8a" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="round"/>
+<polygon points="43.7,120.0 209.6,120.0 209.6,60.0 43.7,60.0" fill="none" stroke="#8a8a8a" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="round"/>
+<polygon points="255.8,195.0 339.8,195.0 339.8,168.0 255.8,168.0" fill="none" stroke="#8a8a8a" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="round"/>
+<polygon points="327.8,195.0 339.8,195.0 339.8,144.0 327.8,144.0" fill="none" stroke="#8a8a8a" stroke-width="0.18" stroke-dasharray="2 1" stroke-linecap="round"/>
+<polygon points="41.6,178.21 42.52,195.0 114.33,195.0 104.04,150.0 86.7,114.99 83.53,110.19 80.67,106.63 78.01,104.06 75.5,102.32 73.08,101.32 70.7,100.99 68.32,101.32 65.9,102.32 63.39,104.06 60.73,106.63 57.87,110.19 54.7,114.99 41.6,137.12" fill="#966428" fill-opacity="0.18" stroke="#966428" stroke-width="0.15"/>
+<line x1="70.7" y1="48.6" x2="41.6" y2="137.12" stroke="#966428" stroke-width="0.18"/>
+<line x1="70.7" y1="48.6" x2="104.04" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<line x1="70.7" y1="48.6" x2="70.7" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<circle cx="70.7" cy="48.6" r="2.7" fill="none" stroke="#966428" stroke-width="0.18"/>
+<text x="74.3" y="55.8" font-size="3.79" fill="#966428" text-anchor="start" dominant-baseline="auto">K1a · 330 lx</text>
+<polygon points="79.15,195.0 166.41,195.0 156.12,150.0 138.78,114.99 135.61,110.19 132.75,106.63 130.09,104.06 127.58,102.32 125.16,101.32 122.78,100.99 120.4,101.32 117.98,102.32 115.47,104.06 112.81,106.63 109.95,110.19 106.78,114.99 89.44,150.0" fill="#966428" fill-opacity="0.18" stroke="#966428" stroke-width="0.15"/>
+<line x1="122.78" y1="48.6" x2="89.44" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<line x1="122.78" y1="48.6" x2="156.12" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<line x1="122.78" y1="48.6" x2="122.78" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<circle cx="122.78" cy="48.6" r="2.7" fill="none" stroke="#966428" stroke-width="0.18"/>
+<text x="126.38" y="60.3" font-size="3.79" fill="#966428" text-anchor="start" dominant-baseline="auto">K2a · 330 lx</text>
+<polygon points="131.23,195.0 218.49,195.0 208.2,150.0 190.86,114.99 187.69,110.19 184.83,106.63 182.17,104.06 179.66,102.32 177.24,101.32 174.86,100.99 172.48,101.32 170.06,102.32 167.55,104.06 164.89,106.63 162.03,110.19 158.86,114.99 141.52,150.0" fill="#966428" fill-opacity="0.18" stroke="#966428" stroke-width="0.15"/>
+<line x1="174.86" y1="48.6" x2="141.52" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<line x1="174.86" y1="48.6" x2="208.2" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<line x1="174.86" y1="48.6" x2="174.86" y2="150.0" stroke="#966428" stroke-width="0.18"/>
+<circle cx="174.86" cy="48.6" r="2.7" fill="none" stroke="#966428" stroke-width="0.18"/>
+<text x="178.46" y="64.8" font-size="3.79" fill="#966428" text-anchor="start" dominant-baseline="auto">K3a · 330 lx</text>
+<polygon points="182.16,195.0 254.29,195.0 263.07,168.0 244.38,114.91 239.47,101.32 236.38,93.4 234.2,88.34 232.53,84.93 231.16,82.59 229.98,80.99 228.93,79.94 227.95,79.35 227.0,79.16 226.05,79.35 225.07,79.94 224.02,80.99 222.84,82.59 221.47,84.93 219.8,88.34 217.62,93.4 214.53,101.32 209.62,114.91" fill="#963caa" fill-opacity="0.18" stroke="#963caa" stroke-width="0.15"/>
+<line x1="227.0" y1="57.0" x2="182.16" y2="195.0" stroke="#963caa" stroke-width="0.18"/>
+<line x1="227.0" y1="57.0" x2="263.07" y2="168.0" stroke="#963caa" stroke-width="0.18"/>
+<line x1="227.0" y1="57.0" x2="227.0" y2="195.0" stroke="#963caa" stroke-width="0.18"/>
+<circle cx="227.0" cy="57.0" r="2.7" fill="none" stroke="#963caa" stroke-width="0.18"/>
+<text x="230.6" y="77.7" font-size="3.79" fill="#963caa" text-anchor="start" dominant-baseline="auto">K4a · 184 lx</text>
+<polygon points="234.24,195.0 247.38,195.0 315.15,168.0 245.6,163.67" fill="#963caa" fill-opacity="0.18" stroke="#963caa" stroke-width="0.15"/>
+<line x1="279.08" y1="57.0" x2="234.24" y2="195.0" stroke="#963caa" stroke-width="0.18"/>
+<line x1="279.08" y1="57.0" x2="315.15" y2="168.0" stroke="#963caa" stroke-width="0.18"/>
+<line x1="279.08" y1="57.0" x2="279.08" y2="168.0" stroke="#963caa" stroke-width="0.18"/>
+<circle cx="279.08" cy="57.0" r="2.7" fill="none" stroke="#963caa" stroke-width="0.18"/>
+<text x="282.68" y="82.2" font-size="3.79" fill="#963caa" text-anchor="start" dominant-baseline="auto">K5a · 285 lx</text>
+<line x1="216.56" y1="55.8" x2="341.6" y2="55.8" stroke="#e67814" stroke-width="0.18" stroke-dasharray="2 1"/>
+<text x="220.16" y="54.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">forro +2,32 (MaxQuintal)</text>
+<line x1="43.7" y1="47.4" x2="216.56" y2="47.4" stroke="#e67814" stroke-width="0.18" stroke-dasharray="2 1"/>
+<text x="47.3" y="45.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">forro +2,46</text>
+<text x="20" y="232" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Cortes e fachos herdados da IL-R07. Valores de iluminancia sao estimativas do estudo original, sem nova simulacao. Conferir niveis e detalhes com Kitchen Q4 R04 e Bath. A fita Q4-L2 e o AC ainda nao aparecem nestes cortes.</text>
+<text x="22" y="45" font-size="3.79" fill="#222" text-anchor="start" dominant-baseline="auto">QUARTO 2 | LONGITUDINAL | geometria de referencia</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-08 / 20</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">MEMORIAL | 8 · Pontos de laje</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">ID | x · y (mm, C2) | Uso | Fonte / infra</text>
+<text x="18" y="53.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-01 | 5090 · 8816 | sala de estar · par Square Out P-E1 | IMG_4778</text>
+<text x="18" y="61.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-02 | 6110 · 8434 | sala de estar · alimenta a Zettelz (gancho desviador) | IMG_4778</text>
+<text x="18" y="68.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-03 | 6975 · 8743 | sala de estar · par Square Out P-E2 | IMG_4778</text>
+<text x="18" y="76.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-04 | 3000 · 6085 | hall · par Square Out P-H1 | IMG_4779 (cota 1,02)</text>
+<text x="18" y="84.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-05 | 2919 · 1086 | quarto oeste · alimenta P-Q1 (office) | IMG_4780</text>
+<text x="18" y="91.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-06 | 5986 · 1051 | quarto · sem uso na R05 (tampa cega) ou reserva | IMG_4780</text>
+<text x="18" y="99.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-07 | 5899 · 1403 | quarto (marcado com X) · tampa cega | IMG_4780</text>
+<text x="18" y="106.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-08 | 5470 · 160 | parede sul · agora lado da TV (tomada/reserva) | IMG_4780</text>
+<text x="18" y="114.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PE-09 | 7093 · 160 | parede sul · agora lado da TV (tomada/reserva) | IMG_4780</text>
+<text x="18" y="122.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">EB-01 | 1184 · 1579 | Quarto 2 · MaxQuintal · alimenta a linha K2D | planta base EL-006 rev.09 (±10 cm)</text>
+<text x="18" y="129.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">EB-02 | 1184 · 3908 | Quarto 2 · bancada · alimenta a linha K1D | planta base EL-006 rev.09 (±10 cm)</text>
+<text x="18" y="137.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">EB-04 | 2942 · 3652 | banheiro · teto · alimenta os 4 spots B1 | planta base EL-006 rev.09 (±10 cm)</text>
+<text x="18" y="144.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">EB-05 | 2464 · 3862 | banheiro · parede do espelho · fitas LED B2 (ponto que já existe) | planta base EL-006</text>
+<text x="18" y="149.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">rev.09 (±10 cm)</text>
+<text x="18" y="157.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">EB-08 | 5901 · 3908 | sala de TV · cai sobre a linha do trilho TR-T: se existir na laje, substitui o PN-T |</text>
+<text x="18" y="161.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">planta base EL-006 rev.09 (±10 cm)</text>
+<text x="18" y="169.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PN-T | 4300 · 3900 | sala TV · alimentação do trilho TR-T | descida pela divisória drywall + 0,74 m aparente</text>
+<text x="18" y="176.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PN-Q1 | 3800 · 950 | quarto · par Square Out P-Q1 (office) | derivação de PE-05 · 1,0 m aparente</text>
+<text x="18" y="184.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">PN-Q2 | 6075 · 2450 | quarto · par Square Out P-Q2 (cabeceira) | descida pela divisória drywall + 0,61 m</text>
+<text x="18" y="189.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">aparente</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-16 / 20</text>
+</svg>

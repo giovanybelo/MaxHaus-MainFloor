@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<polygon points="10,287 410,287 410,10 10,10" fill="none" stroke="#222" stroke-width="0.18" stroke-linecap="round"/>
+<line x1="10" y1="27" x2="410" y2="27" stroke="#222" stroke-width="0.18"/>
+<line x1="10" y1="269" x2="410" y2="269" stroke="#222" stroke-width="0.18"/>
+<text x="16" y="19" font-size="5.75" fill="#222" text-anchor="start" dominant-baseline="auto">MEMORIAL | 0 · O que mudou com a planta base</text>
+<text x="16" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">MAXHAUS 81 | MAINFLOOR | IL-R07 / C02 | 01.12.2026</text>
+<text x="230" y="279" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">A3 420 x 297 mm | SEM ESCALA</text>
+<text x="16" y="285" font-size="2.53" fill="#222" text-anchor="start" dominant-baseline="auto">EM COMPATIBILIZACAO - NAO LIBERADO PARA OBRA</text>
+<text x="18" y="46" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Quarto 2 (antiga cozinha + MaxQuintal, Kitchen Estudo 04 rev.4): duas linhas de 5 embutidos, da porta de</text>
+<text x="18" y="50.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">serralheria do hall até o centro do MaxQuintal, onde fica o sofá-cama.</text>
+<text x="18" y="58.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">As linhas ficam a 30 cm de cada lado do eixo entre paredes (x 820 e x 1420), como na diretriz das fileiras</text>
+<text x="18" y="62.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">centrais. Os pares estão a cada ~0,87 m: o primeiro a 0,45 m da porta e o último no centro do MaxQuintal.</text>
+<text x="18" y="70.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Luminária: Stella Spot Square MR16, embutido recuado e direcionável, preto (STH8915PTO). É quadrado como os</text>
+<text x="18" y="75.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Square Out e usa a mesma GU10 de 36° e 2700K da casa toda.</text>
+<text x="18" y="82.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Mira: a linha oeste ilumina a bancada (~330 lx no tampo) e a linha leste lava os nichos de livros (~395 lx),</text>
+<text x="18" y="87.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">inclinada 27°. No MaxQuintal, um foco desce no sofá-cama e o outro mira o nicho +1,10, para não bater no rosto</text>
+<text x="18" y="91.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">de quem deita.</text>
+<text x="18" y="99.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Dois circuitos dimerizáveis: K1D (bancada, 3 pares) e K2D (MaxQuintal, 2 pares). Dá para dormir com a bancada</text>
+<text x="18" y="104.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">apagada, ou trabalhar com o sofá-cama escuro.</text>
+<text x="18" y="111.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Alimentação: pelos pontos de laje da base, EB-02 (bancada) e EB-01 (MaxQuintal), com eletroduto no forro (+2,46</text>
+<text x="18" y="116.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">e +2,32).</text>
+<text x="18" y="123.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Banheiro (forro +2,33 da base): 4 spots de teto no mesmo modelo de antes, agora com luz branca de 4000K.</text>
+<text x="18" y="131.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">1 Tiny IP65 no centro do box.</text>
+<text x="18" y="139.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">2 Halo na frente da bancada, flanqueando o espelho.</text>
+<text x="18" y="146.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">1 Halo entre a bacia e a porta P02.</text>
+<text x="18" y="154.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Ligam juntos (B1), alimentados pelo ponto de teto EB-04 da base.</text>
+<text x="18" y="161.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Espelho: fitas LED quentes, de 2700K, em cima (+2,24) e embaixo (+1,34), com 1,60 m cada, no ponto que já existe</text>
+<text x="18" y="166.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">na parede (EB-05). Circuito próprio, B2. A fonte de 24 V fica no forro, com acesso.</text>
+<text x="18" y="174.0" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Sala de TV: o ponto EB-08 da planta base cai exatamente sobre a linha do trilho TR-T. Se ele existir na laje, o</text>
+<text x="18" y="178.6" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">trilho é alimentado direto dele e o ponto novo PN-T (descida pela divisória + 0,74 m aparente) sai.</text>
+<text x="18" y="186.2" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Living, hall e quarto: sem mudança em relação à IL-R06.</text>
+<text x="18" y="193.8" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">Quarto 2 e banheiro. Quadrado = embutido Stella. Círculo = spot do banheiro. Cruz verde = ponto de luz da planta</text>
+<text x="18" y="198.4" font-size="3.1" fill="#222" text-anchor="start" dominant-baseline="auto">base (EB). Traços laranja = fitas do espelho. Tracejado cinza = eletroduto no forro.</text>
+<text x="357" y="285" font-size="2.88" fill="#222" text-anchor="start" dominant-baseline="auto">IL-11 / 20</text>
+</svg>
