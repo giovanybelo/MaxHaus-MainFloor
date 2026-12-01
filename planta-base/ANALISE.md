@@ -40,7 +40,7 @@ PLANTA BASE x NOSSO
 - **Unidade:** a cota “Final 1 e 2 = 3,28” da sala de estar bate com os nossos 3,26 → somos **final 1 ou 2** (confirmado: final 1, 81 I).
 - **Pilar de concreto aparente** na face norte do banheiro (memorial: “pilar central”). É estrutura: não demolir. O E5 já preserva a área técnica AT-B, que é o shaft da base.
 - **D1, terraço de serviço.** Na base, o canto sudoeste (onde está o nosso closet) é terraço de serviço: abertura permanente com parapeito, forro de gesso, tanque, máquina de lavar e aquecedor a gás de passagem. No nosso, ele é o closet de 5,30 m², com a J06 do piso ao teto.
-- **D2, parede sala/quarto.** Base: drywall de 4,00 m com porta de abrir de ~0,70 m junto ao banheiro. Nossa: cerca de 0,55 m mais ao sul (eixo do scan), com porta de correr de 1,00 m. → nova execução.
+- **D2, parede sala/quarto.** Base: drywall de 4,00 m com porta de abrir de ~0,70 m junto ao banheiro. Nossa: cerca de 0,13 m mais ao sul no modelo R100 (a primeira leitura sobre o scan dava 0,55 m; corrigido em 01/12), com porta de correr de 1,00 m. → nova execução.
 - **D3, porta do banheiro.** Base abre para dentro; nossa P02 abre para fora. → nova execução.
 - **D4, escada.** A base é unidade simples, sem escada. → nova execução (abertura de laje é estrutura e condomínio).
 - **D5, closet x cozinha.** A base separa cozinha e terraço com painéis de vidro de correr; a parede entre terraço e quarto tem 0,60 + vão 0,63 + 0,90. Nosso: parede em L do closet e passagem de ~1,30 para o quarto. → nova execução.
@@ -71,8 +71,8 @@ PLANTA BASE x NOSSO
 
 ## Pendências
 
+0. ~~Forro do banheiro~~: decidido em 01/12/2026, **segue a base (2,33)**.
 1. Aquecedor a gás dentro da zona do closet: garantir ventilação permanente e exaustão conforme NBR 13103 e acesso para manutenção; a marcenaria do closet não pode fechá-lo.
-2. Forro do banheiro: a base dá PD 2,33 m no banho (forro de gesso); o E5 prevê forro novo a +2,50 m. Confirmar se fica como a base ou se vira nova execução.
 
 ## Pé-direito (decidido 01/12/2026: vale a planta base)
 

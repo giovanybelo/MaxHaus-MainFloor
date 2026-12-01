@@ -3,6 +3,7 @@
 Acervo integrado do living e banheiro térreo, consolidado em 30/11/2026. Base conjunta: **MaxHaus_R100.skp**, com atualização dos metais do banheiro em 28/11.
 
 - [Planta base da incorporadora (prevalece) e novas execuções](planta-base/README.md)
+- [Plantas compatibilizadas com a base (COMPAT-PB R00, 01/12/2026)](executivo/compat-planta-base/README.md): mestre, hidráulica, elétrica/iluminação, banheiro, cozinha/closet
 - [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
 - [Bath MainFloor: banheiro do térreo](Bath%20MainFloor/README.md)
 - [Modelo R100](modelo/R100/MaxHaus_R100.skp)
