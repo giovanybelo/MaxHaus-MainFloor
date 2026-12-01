@@ -1,0 +1,280 @@
+{
+  "revestimento": {
+    "bold": {
+      "escuro": [
+        0,
+        24,
+        50
+      ],
+      "nucleo": [
+        0,
+        34,
+        58
+      ],
+      "claro": [
+        12,
+        48,
+        71
+      ]
+    },
+    "bold_mix": {
+      "escuro": [
+        0,
+        24,
+        50
+      ],
+      "nucleo": [
+        0,
+        35,
+        59
+      ],
+      "claro": [
+        18,
+        51,
+        74
+      ]
+    }
+  },
+  "propostas": [
+    {
+      "id": "P1",
+      "marca": "Suvinil",
+      "nome": "Estrela Intensa",
+      "cod": "R671",
+      "url": "https://www.suvinil.com.br/cores/estrela-intensa-r671",
+      "rgb": [
+        15,
+        63,
+        98
+      ],
+      "ncs": "5932-R89B",
+      "leitura": "A mais próxima encontrada nas duas marcas. Mesmo matiz azul-petróleo do Bleu Nuit e quase a mesma saturação; só um pouco mais clara que o tom central.",
+      "rec": true,
+      "hex": "#0F3F62",
+      "L": 25,
+      "de_nucleo": 9.5,
+      "de_claro": 5.9
+    },
+    {
+      "id": "P2",
+      "marca": "Suvinil",
+      "nome": "Oceano Profundo",
+      "cod": "R672",
+      "url": "https://www.suvinil.com.br/cores/oceano-profundo-r672",
+      "rgb": [
+        28,
+        72,
+        104
+      ],
+      "ncs": "5833-R93B",
+      "leitura": "Vizinha da P1, um degrau mais clara. Tom sobre tom: a porta se destaca sem sair da família do revestimento.",
+      "hex": "#1C4868",
+      "L": 29,
+      "de_nucleo": 12.2,
+      "de_claro": 8.0
+    },
+    {
+      "id": "P3",
+      "marca": "Coral",
+      "nome": "Noite Ártica",
+      "cod": "ID 1982093",
+      "url": "https://www.coral.com.br/pt/paletas-de-cor/noite-artica-1982093",
+      "rgb": [
+        37,
+        72,
+        92
+      ],
+      "ncs": "",
+      "leitura": "A melhor da Coral. Marinho levemente acinzentado e esverdeado; mais sóbria que a P1.",
+      "hex": "#25485C",
+      "L": 29,
+      "de_nucleo": 12.7,
+      "de_claro": 8.0
+    },
+    {
+      "id": "P4",
+      "marca": "Coral",
+      "nome": "Azul Mediterrâneo",
+      "cod": "ID 1982187",
+      "url": "https://www.coral.com.br/pt/paletas-de-cor/azul-mediterraneo-1982187",
+      "rgb": [
+        39,
+        76,
+        104
+      ],
+      "ncs": "",
+      "leitura": "Coral, mais azul e um pouco mais clara que a Noite Ártica. Equivale à P2 da Suvinil.",
+      "hex": "#274C68",
+      "L": 31,
+      "de_nucleo": 13.4,
+      "de_claro": 9.0
+    },
+    {
+      "id": "P5",
+      "marca": "Suvinil",
+      "nome": "Sombra da Noite",
+      "cod": "R679",
+      "url": "https://www.suvinil.com.br/cores/sombra-da-noite-r679",
+      "rgb": [
+        45,
+        50,
+        94
+      ],
+      "ncs": "6031-R69B",
+      "leitura": "Mais escura (L* 22), mas puxa para o índigo/violeta ao lado do Bleu Nuit esverdeado.",
+      "hex": "#2D325E",
+      "L": 22,
+      "de_nucleo": 11.4,
+      "de_claro": 11.4
+    }
+  ],
+  "apoio": [
+    {
+      "papel": "Bancada (referência)",
+      "nome": "Linho Protécnica",
+      "cod": "—",
+      "rgb": [
+        247,
+        244,
+        231
+      ],
+      "ncs": "",
+      "url": "",
+      "hex": "#F7F4E7"
+    },
+    {
+      "papel": "Batentes / forro (opção clara)",
+      "nome": "Branco Neve",
+      "cod": "Suvinil RM181",
+      "rgb": [
+        253,
+        255,
+        248
+      ],
+      "ncs": "",
+      "url": "https://www.suvinil.com.br/cores/branco-neve-rm181",
+      "hex": "#FDFFF8"
+    },
+    {
+      "papel": "Batentes / forro (off-white)",
+      "nome": "Lençol de Linho",
+      "cod": "Suvinil D502",
+      "rgb": [
+        240,
+        234,
+        231
+      ],
+      "ncs": "",
+      "url": "https://www.suvinil.com.br/cores/lencol-de-linho-d502",
+      "hex": "#F0EAE7"
+    },
+    {
+      "papel": "Rejunte (referência)",
+      "nome": "Rejunte Cobalto (amostra)",
+      "cod": "—",
+      "rgb": [
+        106,
+        112,
+        122
+      ],
+      "ncs": "",
+      "url": "",
+      "hex": "#6A707A"
+    },
+    {
+      "papel": "Azul-acinzentado de apoio",
+      "nome": "Batalha Naval",
+      "cod": "Suvinil N783",
+      "rgb": [
+        90,
+        115,
+        129
+      ],
+      "ncs": "5020-B10G",
+      "url": "https://www.suvinil.com.br/cores/batalha-naval-n783",
+      "hex": "#5A7381"
+    }
+  ],
+  "descartadas": [
+    {
+      "nome": "Suvinil Noite Intensa",
+      "cod": "R678",
+      "rgb": [
+        52,
+        46,
+        75
+      ],
+      "motivo": "violeta"
+    },
+    {
+      "nome": "Suvinil Azul-marinho",
+      "cod": "R076",
+      "rgb": [
+        60,
+        72,
+        92
+      ],
+      "motivo": "acinzentada, pouco saturada"
+    },
+    {
+      "nome": "Suvinil Índigo Blue",
+      "cod": "R085",
+      "rgb": [
+        61,
+        65,
+        95
+      ],
+      "motivo": "fundo violeta"
+    },
+    {
+      "nome": "Suvinil Meia-noite",
+      "cod": "R399",
+      "rgb": [
+        65,
+        69,
+        85
+      ],
+      "motivo": "cinza-azulado neutro"
+    },
+    {
+      "nome": "Suvinil Aventura do Oceano",
+      "cod": "R668",
+      "rgb": [
+        0,
+        78,
+        98
+      ],
+      "motivo": "esverdeada (petróleo)"
+    },
+    {
+      "nome": "Coral Escrita Antiga",
+      "cod": "1982153",
+      "rgb": [
+        49,
+        70,
+        85
+      ],
+      "motivo": "grafite-azulado"
+    },
+    {
+      "nome": "Coral Azul Imponente",
+      "cod": "1982400",
+      "rgb": [
+        54,
+        74,
+        85
+      ],
+      "motivo": "acinzentada"
+    },
+    {
+      "nome": "Coral Noite de Festa",
+      "cod": "1982321",
+      "rgb": [
+        59,
+        73,
+        102
+      ],
+      "motivo": "lilás acinzentado"
+    }
+  ]
+}

@@ -1,3 +1,7 @@
+# Atualização de01/12/2026
+
+COMPAT-PB R00 e portaP02 R06 publicadas em Bath MainFloor. PortaR06 incorporada ao SKP. IL-R07 é estudo ainda pendente de aprovação. Forro2,33m e paginação complementar não estão integralmente refletidos no3D/executivo. Consulte [alterações da planta base](../Bath%20MainFloor/ATUALIZACAO_PLANTA_BASE_2026-12-01.md).
+
 # Situação dos projetos executivos
 
 Não foi localizado um executivo do living totalmente atualizado para a R100 e Analu, nem um executivo de banheiro totalmente compatibilizado com níquel, prateleira e espelho atuais.

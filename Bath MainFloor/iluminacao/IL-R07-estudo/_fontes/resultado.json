@@ -1,0 +1,10014 @@
+{
+ "spots": [
+  {
+   "id": "E1a",
+   "circ": "L1D",
+   "src": [
+    5015,
+    8816,
+    2540
+   ],
+   "tgt": [
+    4713,
+    8400,
+    1750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "quadro vertical (parede oeste)",
+   "center": [
+    4713.0,
+    8400.0,
+    1750.0
+   ],
+   "center_surf": "quadro vertical R17",
+   "dist": 943,
+   "lux": 352,
+   "cd": 976,
+   "surfs": [
+    "cortina veludo R17",
+    "piso",
+    "quadro vertical R17"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     4709.9,
+     8685.0,
+     2101.6
+    ],
+    [
+     4686.4,
+     8685.0,
+     2034.8
+    ],
+    [
+     4652.0,
+     8679.8,
+     1937.9
+    ],
+    [
+     4652.0,
+     8685.4,
+     1885.0
+    ],
+    [
+     4652.0,
+     8687.4,
+     1821.4
+    ],
+    [
+     4652.0,
+     8685.0,
+     1744.4
+    ],
+    [
+     4652.0,
+     8677.0,
+     1650.5
+    ],
+    [
+     4706.9,
+     8685.0,
+     1687.0
+    ],
+    [
+     4713.0,
+     8666.5,
+     1584.2
+    ],
+    [
+     4713.0,
+     8633.9,
+     1432.6
+    ],
+    [
+     4713.0,
+     8584.8,
+     1236.9
+    ],
+    [
+     4652.0,
+     8449.6,
+     663.3
+    ],
+    [
+     4652.0,
+     8316.0,
+     242.4
+    ],
+    [
+     4695.7,
+     8195.2,
+     0.0
+    ],
+    [
+     4768.8,
+     8116.7,
+     0.0
+    ],
+    [
+     4832.5,
+     8028.1,
+     0.0
+    ],
+    [
+     4885.9,
+     7929.9,
+     0.0
+    ],
+    [
+     4928.3,
+     7822.8,
+     0.0
+    ],
+    [
+     4958.7,
+     7707.4,
+     0.0
+    ],
+    [
+     4976.3,
+     7584.6,
+     0.0
+    ],
+    [
+     4980.2,
+     7455.3,
+     0.0
+    ],
+    [
+     4969.4,
+     7320.6,
+     0.0
+    ],
+    [
+     4943.1,
+     7182.0,
+     0.0
+    ],
+    [
+     4900.5,
+     7041.1,
+     0.0
+    ],
+    [
+     4840.8,
+     6900.0,
+     0.0
+    ],
+    [
+     4763.8,
+     6761.1,
+     0.0
+    ],
+    [
+     4669.3,
+     6627.1,
+     0.0
+    ],
+    [
+     4557.6,
+     6501.2,
+     0.0
+    ],
+    [
+     4429.8,
+     6386.8,
+     0.0
+    ],
+    [
+     4652.0,
+     7554.6,
+     1272.9
+    ],
+    [
+     4652.0,
+     7742.7,
+     1495.0
+    ],
+    [
+     4713.0,
+     8046.1,
+     1806.7
+    ],
+    [
+     4713.0,
+     8145.0,
+     1908.6
+    ],
+    [
+     4713.0,
+     8226.1,
+     1985.9
+    ],
+    [
+     4713.0,
+     8293.8,
+     2045.0
+    ],
+    [
+     4713.0,
+     8351.0,
+     2090.1
+    ],
+    [
+     4713.0,
+     8400.0,
+     2124.5
+    ],
+    [
+     4713.0,
+     8442.5,
+     2150.3
+    ],
+    [
+     4713.0,
+     8479.6,
+     2169.0
+    ],
+    [
+     4713.0,
+     8512.4,
+     2181.9
+    ],
+    [
+     4713.0,
+     8541.4,
+     2189.8
+    ],
+    [
+     4713.0,
+     8567.4,
+     2193.2
+    ],
+    [
+     4713.0,
+     8590.7,
+     2192.5
+    ],
+    [
+     4713.0,
+     8611.5,
+     2187.9
+    ],
+    [
+     4713.0,
+     8630.3,
+     2179.6
+    ],
+    [
+     4713.0,
+     8647.1,
+     2167.5
+    ],
+    [
+     4713.0,
+     8662.0,
+     2151.4
+    ],
+    [
+     4713.0,
+     8675.1,
+     2131.1
+    ]
+   ],
+   "ray_surf": [
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "cortina veludo R17",
+    "cortina veludo R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17",
+    "quadro vertical R17"
+   ]
+  },
+  {
+   "id": "E1b",
+   "circ": "L1D",
+   "src": [
+    5165,
+    8816,
+    2540
+   ],
+   "tgt": [
+    5650,
+    9062,
+    1750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "estante · metade oeste",
+   "center": [
+    5650.0,
+    9062.0,
+    1750.0
+   ],
+   "center_surf": "estante 3 prateleiras",
+   "dist": 959,
+   "lux": 272,
+   "cd": 976,
+   "surfs": [
+    "Ficus lyrata",
+    "estante 3 prateleiras",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     6940.0,
+     8725.5,
+     299.9
+    ],
+    [
+     6940.0,
+     8682.6,
+     114.0
+    ],
+    [
+     6872.8,
+     8656.4,
+     0.0
+    ],
+    [
+     6727.7,
+     8652.5,
+     0.0
+    ],
+    [
+     6589.5,
+     8663.5,
+     0.0
+    ],
+    [
+     6459.6,
+     8688.2,
+     0.0
+    ],
+    [
+     6338.8,
+     8725.4,
+     0.0
+    ],
+    [
+     6227.8,
+     8774.2,
+     0.0
+    ],
+    [
+     6127.2,
+     8833.5,
+     0.0
+    ],
+    [
+     6037.5,
+     8902.3,
+     0.0
+    ],
+    [
+     5959.1,
+     8979.7,
+     0.0
+    ],
+    [
+     5892.5,
+     9065.0,
+     0.0
+    ],
+    [
+     5837.8,
+     9157.3,
+     0.0
+    ],
+    [
+     5517.7,
+     9062.0,
+     1119.6
+    ],
+    [
+     5436.8,
+     9062.0,
+     1391.5
+    ],
+    [
+     5385.4,
+     9062.0,
+     1583.2
+    ],
+    [
+     5352.1,
+     9062.0,
+     1724.3
+    ],
+    [
+     5330.7,
+     9062.0,
+     1831.7
+    ],
+    [
+     5317.5,
+     9062.0,
+     1915.5
+    ],
+    [
+     5310.3,
+     9062.0,
+     1982.1
+    ],
+    [
+     5307.6,
+     9062.0,
+     2035.9
+    ],
+    [
+     5308.4,
+     9062.0,
+     2079.7
+    ],
+    [
+     5312.1,
+     9062.0,
+     2115.6
+    ],
+    [
+     5318.2,
+     9062.0,
+     2145.0
+    ],
+    [
+     5326.5,
+     9062.0,
+     2169.1
+    ],
+    [
+     5336.9,
+     9062.0,
+     2188.5
+    ],
+    [
+     5349.4,
+     9062.0,
+     2203.7
+    ],
+    [
+     5363.9,
+     9062.0,
+     2215.2
+    ],
+    [
+     5380.6,
+     9062.0,
+     2223.1
+    ],
+    [
+     5399.7,
+     9062.0,
+     2227.5
+    ],
+    [
+     5421.6,
+     9062.0,
+     2228.2
+    ],
+    [
+     5446.6,
+     9062.0,
+     2224.9
+    ],
+    [
+     5475.5,
+     9062.0,
+     2217.3
+    ],
+    [
+     5508.9,
+     9062.0,
+     2204.6
+    ],
+    [
+     5548.0,
+     9062.0,
+     2185.8
+    ],
+    [
+     5594.3,
+     9062.0,
+     2159.4
+    ],
+    [
+     5650.0,
+     9062.0,
+     2123.4
+    ],
+    [
+     5718.1,
+     9062.0,
+     2074.4
+    ],
+    [
+     5803.2,
+     9062.0,
+     2007.7
+    ],
+    [
+     5912.6,
+     9062.0,
+     1915.6
+    ],
+    [
+     6058.2,
+     9062.0,
+     1785.2
+    ],
+    [
+     6260.7,
+     9062.0,
+     1593.7
+    ],
+    [
+     6560.7,
+     9062.0,
+     1296.7
+    ],
+    [
+     6940.0,
+     9047.9,
+     894.6
+    ],
+    [
+     6940.0,
+     8971.9,
+     813.9
+    ],
+    [
+     6940.0,
+     8901.0,
+     715.7
+    ],
+    [
+     6940.0,
+     8835.8,
+     598.4
+    ],
+    [
+     6940.0,
+     8777.0,
+     460.5
+    ]
+   ],
+   "ray_surf": [
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata"
+   ]
+  },
+  {
+   "id": "E2a",
+   "circ": "L1D",
+   "src": [
+    6900,
+    8743,
+    2540
+   ],
+   "tgt": [
+    6600,
+    9062,
+    1750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "estante · metade leste",
+   "center": [
+    6600.0,
+    9062.0,
+    1750.0
+   ],
+   "center_surf": "estante 3 prateleiras",
+   "dist": 903,
+   "lux": 422,
+   "cd": 976,
+   "surfs": [
+    "estante 3 prateleiras",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     6847.1,
+     9062.0,
+     2055.4
+    ],
+    [
+     6858.0,
+     9062.0,
+     2017.8
+    ],
+    [
+     6867.1,
+     9062.0,
+     1972.6
+    ],
+    [
+     6874.1,
+     9062.0,
+     1918.2
+    ],
+    [
+     6878.5,
+     9062.0,
+     1852.6
+    ],
+    [
+     6879.6,
+     9062.0,
+     1773.2
+    ],
+    [
+     6876.3,
+     9062.0,
+     1676.3
+    ],
+    [
+     6867.0,
+     9062.0,
+     1557.2
+    ],
+    [
+     6849.5,
+     9062.0,
+     1409.1
+    ],
+    [
+     6820.4,
+     9062.0,
+     1223.0
+    ],
+    [
+     6695.1,
+     9264.5,
+     0.0
+    ],
+    [
+     6633.3,
+     9179.1,
+     0.0
+    ],
+    [
+     6561.8,
+     9102.7,
+     0.0
+    ],
+    [
+     6481.1,
+     9035.9,
+     0.0
+    ],
+    [
+     6392.0,
+     8979.5,
+     0.0
+    ],
+    [
+     6295.4,
+     8934.0,
+     0.0
+    ],
+    [
+     6191.8,
+     8900.2,
+     0.0
+    ],
+    [
+     6082.4,
+     8878.8,
+     0.0
+    ],
+    [
+     5967.9,
+     8870.2,
+     0.0
+    ],
+    [
+     5849.5,
+     8875.3,
+     0.0
+    ],
+    [
+     5728.4,
+     8894.6,
+     0.0
+    ],
+    [
+     5605.9,
+     8928.5,
+     0.0
+    ],
+    [
+     5483.8,
+     8977.7,
+     0.0
+    ],
+    [
+     5363.8,
+     9042.2,
+     0.0
+    ],
+    [
+     5248.1,
+     9122.2,
+     0.0
+    ],
+    [
+     5138.7,
+     9217.4,
+     0.0
+    ],
+    [
+     5883.2,
+     9062.0,
+     1152.7
+    ],
+    [
+     6020.2,
+     9062.0,
+     1394.3
+    ],
+    [
+     6133.1,
+     9062.0,
+     1578.0
+    ],
+    [
+     6227.0,
+     9062.0,
+     1719.1
+    ],
+    [
+     6306.0,
+     9062.0,
+     1828.4
+    ],
+    [
+     6373.2,
+     9062.0,
+     1913.8
+    ],
+    [
+     6431.1,
+     9062.0,
+     1980.9
+    ],
+    [
+     6481.4,
+     9062.0,
+     2033.6
+    ],
+    [
+     6525.7,
+     9062.0,
+     2074.9
+    ],
+    [
+     6564.9,
+     9062.0,
+     2107.1
+    ],
+    [
+     6600.0,
+     9062.0,
+     2131.6
+    ],
+    [
+     6631.6,
+     9062.0,
+     2149.9
+    ],
+    [
+     6660.3,
+     9062.0,
+     2162.6
+    ],
+    [
+     6686.5,
+     9062.0,
+     2170.6
+    ],
+    [
+     6710.5,
+     9062.0,
+     2174.2
+    ],
+    [
+     6732.7,
+     9062.0,
+     2173.7
+    ],
+    [
+     6753.1,
+     9062.0,
+     2169.4
+    ],
+    [
+     6772.1,
+     9062.0,
+     2161.2
+    ],
+    [
+     6789.7,
+     9062.0,
+     2149.1
+    ],
+    [
+     6806.0,
+     9062.0,
+     2132.9
+    ],
+    [
+     6821.0,
+     9062.0,
+     2112.2
+    ],
+    [
+     6834.8,
+     9062.0,
+     2086.6
+    ]
+   ],
+   "ray_surf": [
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras",
+    "estante 3 prateleiras"
+   ]
+  },
+  {
+   "id": "E2b",
+   "circ": "L1D",
+   "src": [
+    7050,
+    8743,
+    2540
+   ],
+   "tgt": [
+    7380,
+    8950,
+    1100
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "Ficus lyrata",
+   "center": [
+    7247.083333333333,
+    8866.625,
+    1680.0
+   ],
+   "center_surf": "Ficus lyrata",
+   "dist": 891,
+   "lux": 1186,
+   "cd": 976,
+   "surfs": [
+    "Ficus lyrata",
+    "estante 3 prateleiras"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     7238.1,
+     8587.5,
+     1680.0
+    ],
+    [
+     7201.6,
+     8592.3,
+     1680.0
+    ],
+    [
+     7166.4,
+     8601.5,
+     1680.0
+    ],
+    [
+     7133.0,
+     8614.7,
+     1680.0
+    ],
+    [
+     7101.9,
+     8631.8,
+     1680.0
+    ],
+    [
+     7073.3,
+     8652.4,
+     1680.0
+    ],
+    [
+     7047.7,
+     8676.2,
+     1680.0
+    ],
+    [
+     7025.3,
+     8702.9,
+     1680.0
+    ],
+    [
+     7006.4,
+     8732.2,
+     1680.0
+    ],
+    [
+     6991.3,
+     8763.6,
+     1680.0
+    ],
+    [
+     6980.2,
+     8796.8,
+     1680.0
+    ],
+    [
+     6973.3,
+     8831.3,
+     1680.0
+    ],
+    [
+     6970.6,
+     8866.6,
+     1680.0
+    ],
+    [
+     6972.4,
+     8902.4,
+     1680.0
+    ],
+    [
+     6978.6,
+     8938.1,
+     1680.0
+    ],
+    [
+     6989.3,
+     8973.2,
+     1680.0
+    ],
+    [
+     7004.4,
+     9007.2,
+     1680.0
+    ],
+    [
+     7023.9,
+     9039.6,
+     1680.0
+    ],
+    [
+     7047.6,
+     9062.0,
+     1700.3
+    ],
+    [
+     7075.1,
+     9097.1,
+     1680.0
+    ],
+    [
+     7106.2,
+     9121.1,
+     1680.0
+    ],
+    [
+     7140.5,
+     9141.2,
+     1680.0
+    ],
+    [
+     7177.5,
+     9157.0,
+     1680.0
+    ],
+    [
+     7216.5,
+     9168.0,
+     1680.0
+    ],
+    [
+     7257.0,
+     9173.8,
+     1680.0
+    ],
+    [
+     7298.1,
+     9174.1,
+     1680.0
+    ],
+    [
+     7339.0,
+     9168.9,
+     1680.0
+    ],
+    [
+     7378.9,
+     9157.9,
+     1680.0
+    ],
+    [
+     7417.0,
+     9141.4,
+     1680.0
+    ],
+    [
+     7452.3,
+     9119.6,
+     1680.0
+    ],
+    [
+     7484.0,
+     9092.9,
+     1680.0
+    ],
+    [
+     7511.5,
+     9061.8,
+     1680.0
+    ],
+    [
+     7534.1,
+     9026.9,
+     1680.0
+    ],
+    [
+     7551.2,
+     8989.1,
+     1680.0
+    ],
+    [
+     7562.6,
+     8949.2,
+     1680.0
+    ],
+    [
+     7568.1,
+     8908.1,
+     1680.0
+    ],
+    [
+     7567.5,
+     8866.6,
+     1680.0
+    ],
+    [
+     7561.1,
+     8825.7,
+     1680.0
+    ],
+    [
+     7549.1,
+     8786.2,
+     1680.0
+    ],
+    [
+     7531.9,
+     8748.8,
+     1680.0
+    ],
+    [
+     7509.9,
+     8714.3,
+     1680.0
+    ],
+    [
+     7483.8,
+     8683.2,
+     1680.0
+    ],
+    [
+     7454.1,
+     8656.0,
+     1680.0
+    ],
+    [
+     7421.5,
+     8633.0,
+     1680.0
+    ],
+    [
+     7386.7,
+     8614.5,
+     1680.0
+    ],
+    [
+     7350.3,
+     8600.7,
+     1680.0
+    ],
+    [
+     7313.0,
+     8591.6,
+     1680.0
+    ],
+    [
+     7275.4,
+     8587.3,
+     1680.0
+    ]
+   ],
+   "ray_surf": [
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "estante 3 prateleiras",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata",
+    "Ficus lyrata"
+   ]
+  },
+  {
+   "id": "H1a",
+   "circ": "H1D",
+   "src": [
+    2925,
+    6085,
+    2540
+   ],
+   "tgt": [
+    3000,
+    5143,
+    1250
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "buffet Tauari + parede de concreto",
+   "center": [
+    3000.0,
+    5143.0,
+    1250.0
+   ],
+   "center_surf": "parede concreto 22 cm (buffet)",
+   "dist": 1599,
+   "lux": 225,
+   "cd": 976,
+   "surfs": [
+    "buffet Tauari (HIPÓTESE)",
+    "parede concreto 22 cm (buffet)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2500.6,
+     5143.0,
+     1304.1
+    ],
+    [
+     2475.6,
+     5143.0,
+     1190.4
+    ],
+    [
+     2457.2,
+     5143.0,
+     1063.5
+    ],
+    [
+     2446.9,
+     5143.0,
+     923.5
+    ],
+    [
+     2446.9,
+     5143.0,
+     771.3
+    ],
+    [
+     2493.3,
+     5211.9,
+     750.0
+    ],
+    [
+     2551.2,
+     5282.5,
+     750.0
+    ],
+    [
+     2613.7,
+     5343.1,
+     750.0
+    ],
+    [
+     2680.2,
+     5393.8,
+     750.0
+    ],
+    [
+     2749.9,
+     5434.6,
+     750.0
+    ],
+    [
+     2822.1,
+     5465.5,
+     750.0
+    ],
+    [
+     2896.3,
+     5486.5,
+     750.0
+    ],
+    [
+     2971.8,
+     5497.5,
+     750.0
+    ],
+    [
+     3048.1,
+     5498.6,
+     750.0
+    ],
+    [
+     3124.6,
+     5489.6,
+     750.0
+    ],
+    [
+     3200.8,
+     5470.5,
+     750.0
+    ],
+    [
+     3276.1,
+     5441.3,
+     750.0
+    ],
+    [
+     3349.8,
+     5401.7,
+     750.0
+    ],
+    [
+     3421.1,
+     5351.7,
+     750.0
+    ],
+    [
+     3489.4,
+     5291.2,
+     750.0
+    ],
+    [
+     3553.6,
+     5220.2,
+     750.0
+    ],
+    [
+     3609.7,
+     5143.0,
+     757.9
+    ],
+    [
+     3597.3,
+     5143.0,
+     915.3
+    ],
+    [
+     3575.0,
+     5143.0,
+     1060.0
+    ],
+    [
+     3545.1,
+     5143.0,
+     1190.9
+    ],
+    [
+     3509.4,
+     5143.0,
+     1307.9
+    ],
+    [
+     3469.4,
+     5143.0,
+     1411.3
+    ],
+    [
+     3426.4,
+     5143.0,
+     1501.7
+    ],
+    [
+     3381.3,
+     5143.0,
+     1580.0
+    ],
+    [
+     3334.7,
+     5143.0,
+     1647.0
+    ],
+    [
+     3287.3,
+     5143.0,
+     1703.6
+    ],
+    [
+     3239.4,
+     5143.0,
+     1750.4
+    ],
+    [
+     3191.3,
+     5143.0,
+     1788.2
+    ],
+    [
+     3143.2,
+     5143.0,
+     1817.6
+    ],
+    [
+     3095.2,
+     5143.0,
+     1839.0
+    ],
+    [
+     3047.4,
+     5143.0,
+     1852.7
+    ],
+    [
+     3000.0,
+     5143.0,
+     1859.1
+    ],
+    [
+     2952.9,
+     5143.0,
+     1858.2
+    ],
+    [
+     2906.3,
+     5143.0,
+     1850.0
+    ],
+    [
+     2860.2,
+     5143.0,
+     1834.6
+    ],
+    [
+     2814.6,
+     5143.0,
+     1811.6
+    ],
+    [
+     2769.8,
+     5143.0,
+     1780.9
+    ],
+    [
+     2725.9,
+     5143.0,
+     1742.1
+    ],
+    [
+     2683.1,
+     5143.0,
+     1694.6
+    ],
+    [
+     2641.7,
+     5143.0,
+     1637.8
+    ],
+    [
+     2602.1,
+     5143.0,
+     1571.1
+    ],
+    [
+     2564.9,
+     5143.0,
+     1493.8
+    ],
+    [
+     2530.8,
+     5143.0,
+     1405.0
+    ]
+   ],
+   "ray_surf": [
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "buffet Tauari (HIPÓTESE)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)"
+   ]
+  },
+  {
+   "id": "H1b",
+   "circ": "H1D",
+   "src": [
+    3075,
+    6085,
+    2540
+   ],
+   "tgt": [
+    1900,
+    6550,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "piso da entrada (P01) · circulação",
+   "center": [
+    1900.0,
+    6550.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2837,
+   "lux": 109,
+   "cd": 976,
+   "surfs": [
+    "parede entrada P01",
+    "parede norte escada",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2239.2,
+     7407.1,
+     0.0
+    ],
+    [
+     2351.7,
+     7333.8,
+     0.0
+    ],
+    [
+     2452.3,
+     7250.5,
+     0.0
+    ],
+    [
+     2540.1,
+     7159.2,
+     0.0
+    ],
+    [
+     2614.7,
+     7061.5,
+     0.0
+    ],
+    [
+     2675.6,
+     6959.1,
+     0.0
+    ],
+    [
+     2722.7,
+     6853.5,
+     0.0
+    ],
+    [
+     2756.2,
+     6746.1,
+     0.0
+    ],
+    [
+     2776.0,
+     6638.1,
+     0.0
+    ],
+    [
+     2782.5,
+     6530.8,
+     0.0
+    ],
+    [
+     2775.8,
+     6425.4,
+     0.0
+    ],
+    [
+     2756.2,
+     6322.7,
+     0.0
+    ],
+    [
+     2724.1,
+     6223.9,
+     0.0
+    ],
+    [
+     2679.9,
+     6129.8,
+     0.0
+    ],
+    [
+     2623.9,
+     6041.6,
+     0.0
+    ],
+    [
+     2556.6,
+     5960.1,
+     0.0
+    ],
+    [
+     2478.5,
+     5886.3,
+     0.0
+    ],
+    [
+     2390.1,
+     5821.1,
+     0.0
+    ],
+    [
+     2292.2,
+     5765.7,
+     0.0
+    ],
+    [
+     2185.6,
+     5721.0,
+     0.0
+    ],
+    [
+     2071.1,
+     5688.0,
+     0.0
+    ],
+    [
+     1949.9,
+     5667.7,
+     0.0
+    ],
+    [
+     1823.3,
+     5661.2,
+     0.0
+    ],
+    [
+     1693.0,
+     5669.4,
+     0.0
+    ],
+    [
+     1560.8,
+     5692.9,
+     0.0
+    ],
+    [
+     1428.8,
+     5732.4,
+     0.0
+    ],
+    [
+     1299.5,
+     5788.3,
+     0.0
+    ],
+    [
+     1175.4,
+     5860.5,
+     0.0
+    ],
+    [
+     1059.7,
+     5948.5,
+     0.0
+    ],
+    [
+     955.1,
+     6051.6,
+     0.0
+    ],
+    [
+     864.9,
+     6168.2,
+     0.0
+    ],
+    [
+     791.9,
+     6296.2,
+     0.0
+    ],
+    [
+     753.0,
+     6431.1,
+     15.5
+    ],
+    [
+     753.0,
+     6566.5,
+     48.6
+    ],
+    [
+     753.0,
+     6706.6,
+     56.5
+    ],
+    [
+     753.0,
+     6852.2,
+     38.8
+    ],
+    [
+     758.1,
+     7001.9,
+     0.0
+    ],
+    [
+     822.4,
+     7130.5,
+     0.0
+    ],
+    [
+     908.2,
+     7246.5,
+     0.0
+    ],
+    [
+     1012.9,
+     7347.1,
+     0.0
+    ],
+    [
+     1133.2,
+     7429.8,
+     0.0
+    ],
+    [
+     1282.8,
+     7480.0,
+     24.0
+    ],
+    [
+     1471.7,
+     7480.0,
+     99.3
+    ],
+    [
+     1634.7,
+     7480.0,
+     137.8
+    ],
+    [
+     1776.7,
+     7480.0,
+     143.7
+    ],
+    [
+     1901.3,
+     7480.0,
+     119.1
+    ],
+    [
+     2011.1,
+     7480.0,
+     64.6
+    ],
+    [
+     2115.9,
+     7468.6,
+     0.0
+    ]
+   ],
+   "ray_surf": [
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede entrada P01",
+    "parede entrada P01",
+    "parede entrada P01",
+    "parede entrada P01",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede norte escada",
+    "parede norte escada",
+    "parede norte escada",
+    "parede norte escada",
+    "parede norte escada",
+    "parede norte escada",
+    "piso"
+   ]
+  },
+  {
+   "id": "T1a",
+   "circ": "T1D",
+   "src": [
+    5050,
+    3900,
+    2500
+   ],
+   "tgt": [
+    5050,
+    3185,
+    1300
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "painel Ipê/Tauari · lado oeste da TV",
+   "center": [
+    5050.0,
+    3185.0,
+    1300.0
+   ],
+   "center_surf": "painel sala Ipê/Tauari tom noz",
+   "dist": 1397,
+   "lux": 256,
+   "cd": 976,
+   "surfs": [
+    "painel sala Ipê/Tauari tom noz",
+    "piso",
+    "rack sala"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     4596.1,
+     3185.0,
+     1300.0
+    ],
+    [
+     4565.5,
+     3185.0,
+     1175.4
+    ],
+    [
+     4539.6,
+     3185.0,
+     1032.8
+    ],
+    [
+     4520.1,
+     3185.0,
+     871.2
+    ],
+    [
+     4509.6,
+     3185.0,
+     690.4
+    ],
+    [
+     4511.0,
+     3185.0,
+     492.0
+    ],
+    [
+     4527.6,
+     3185.0,
+     279.5
+    ],
+    [
+     4563.0,
+     3185.0,
+     60.1
+    ],
+    [
+     4645.1,
+     3226.8,
+     0.0
+    ],
+    [
+     4743.1,
+     3273.0,
+     0.0
+    ],
+    [
+     4843.8,
+     3306.1,
+     0.0
+    ],
+    [
+     4946.5,
+     3326.0,
+     0.0
+    ],
+    [
+     5050.0,
+     3446.1,
+     500.0
+    ],
+    [
+     5132.8,
+     3440.8,
+     500.0
+    ],
+    [
+     5214.9,
+     3424.9,
+     500.0
+    ],
+    [
+     5295.6,
+     3398.4,
+     500.0
+    ],
+    [
+     5373.9,
+     3361.4,
+     500.0
+    ],
+    [
+     5449.2,
+     3313.9,
+     500.0
+    ],
+    [
+     5520.5,
+     3256.0,
+     500.0
+    ],
+    [
+     5586.9,
+     3187.9,
+     500.0
+    ],
+    [
+     5590.4,
+     3185.0,
+     690.4
+    ],
+    [
+     5579.9,
+     3185.0,
+     871.2
+    ],
+    [
+     5560.4,
+     3185.0,
+     1032.8
+    ],
+    [
+     5534.5,
+     3185.0,
+     1175.4
+    ],
+    [
+     5503.9,
+     3185.0,
+     1300.0
+    ],
+    [
+     5470.1,
+     3185.0,
+     1408.0
+    ],
+    [
+     5434.2,
+     3185.0,
+     1501.1
+    ],
+    [
+     5396.9,
+     3185.0,
+     1580.7
+    ],
+    [
+     5358.9,
+     3185.0,
+     1648.4
+    ],
+    [
+     5320.3,
+     3185.0,
+     1705.3
+    ],
+    [
+     5281.6,
+     3185.0,
+     1752.5
+    ],
+    [
+     5242.9,
+     3185.0,
+     1791.0
+    ],
+    [
+     5204.1,
+     3185.0,
+     1821.6
+    ],
+    [
+     5165.5,
+     3185.0,
+     1844.8
+    ],
+    [
+     5126.9,
+     3185.0,
+     1861.0
+    ],
+    [
+     5088.5,
+     3185.0,
+     1870.6
+    ],
+    [
+     5050.0,
+     3185.0,
+     1873.8
+    ],
+    [
+     5011.5,
+     3185.0,
+     1870.6
+    ],
+    [
+     4973.1,
+     3185.0,
+     1861.0
+    ],
+    [
+     4934.5,
+     3185.0,
+     1844.8
+    ],
+    [
+     4895.9,
+     3185.0,
+     1821.6
+    ],
+    [
+     4857.1,
+     3185.0,
+     1791.0
+    ],
+    [
+     4818.4,
+     3185.0,
+     1752.5
+    ],
+    [
+     4779.7,
+     3185.0,
+     1705.3
+    ],
+    [
+     4741.1,
+     3185.0,
+     1648.4
+    ],
+    [
+     4703.1,
+     3185.0,
+     1580.7
+    ],
+    [
+     4665.8,
+     3185.0,
+     1501.1
+    ],
+    [
+     4629.9,
+     3185.0,
+     1408.0
+    ]
+   ],
+   "ray_surf": [
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz"
+   ]
+  },
+  {
+   "id": "T1b",
+   "circ": "T1D",
+   "src": [
+    5350,
+    3900,
+    2500
+   ],
+   "tgt": [
+    5300,
+    4800,
+    450
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "assento do sofá · oeste (leitura)",
+   "center": [
+    5300.0,
+    4800.0,
+    450.0
+   ],
+   "center_surf": "sofá Ilha Taj (assento)",
+   "dist": 2239,
+   "lux": 178,
+   "cd": 976,
+   "surfs": [
+    "piso",
+    "sofá Ilha Taj (assento)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     6026.5,
+     4840.4,
+     450.0
+    ],
+    [
+     6012.8,
+     4737.6,
+     450.0
+    ],
+    [
+     5987.7,
+     4639.5,
+     450.0
+    ],
+    [
+     5952.4,
+     4547.4,
+     450.0
+    ],
+    [
+     5907.8,
+     4462.3,
+     450.0
+    ],
+    [
+     5855.0,
+     4385.0,
+     450.0
+    ],
+    [
+     5794.9,
+     4316.2,
+     450.0
+    ],
+    [
+     5739.8,
+     4267.0,
+     389.8
+    ],
+    [
+     5718.1,
+     4267.0,
+     43.9
+    ],
+    [
+     5632.4,
+     4224.3,
+     0.0
+    ],
+    [
+     5536.2,
+     4187.2,
+     0.0
+    ],
+    [
+     5437.0,
+     4162.7,
+     0.0
+    ],
+    [
+     5336.1,
+     4150.7,
+     0.0
+    ],
+    [
+     5234.4,
+     4151.4,
+     0.0
+    ],
+    [
+     5133.2,
+     4164.9,
+     0.0
+    ],
+    [
+     5033.4,
+     4191.0,
+     0.0
+    ],
+    [
+     4936.2,
+     4229.8,
+     0.0
+    ],
+    [
+     4842.9,
+     4281.0,
+     0.0
+    ],
+    [
+     4754.6,
+     4344.4,
+     0.0
+    ],
+    [
+     4672.5,
+     4419.6,
+     0.0
+    ],
+    [
+     4598.0,
+     4506.1,
+     0.0
+    ],
+    [
+     4532.4,
+     4603.3,
+     0.0
+    ],
+    [
+     4477.2,
+     4710.1,
+     0.0
+    ],
+    [
+     4433.6,
+     4825.6,
+     0.0
+    ],
+    [
+     4403.0,
+     4948.3,
+     0.0
+    ],
+    [
+     4386.8,
+     5076.6,
+     0.0
+    ],
+    [
+     4385.9,
+     5208.3,
+     0.0
+    ],
+    [
+     4401.4,
+     5341.3,
+     0.0
+    ],
+    [
+     4433.8,
+     5472.8,
+     0.0
+    ],
+    [
+     4483.3,
+     5600.1,
+     0.0
+    ],
+    [
+     4549.8,
+     5720.1,
+     0.0
+    ],
+    [
+     4632.6,
+     5829.8,
+     0.0
+    ],
+    [
+     4730.3,
+     5926.0,
+     0.0
+    ],
+    [
+     4932.8,
+     5626.9,
+     450.0
+    ],
+    [
+     5032.5,
+     5677.2,
+     450.0
+    ],
+    [
+     5138.6,
+     5710.6,
+     450.0
+    ],
+    [
+     5248.6,
+     5725.9,
+     450.0
+    ],
+    [
+     5359.5,
+     5722.8,
+     450.0
+    ],
+    [
+     5468.7,
+     5701.4,
+     450.0
+    ],
+    [
+     5573.4,
+     5662.5,
+     450.0
+    ],
+    [
+     5671.0,
+     5607.4,
+     450.0
+    ],
+    [
+     5759.4,
+     5537.8,
+     450.0
+    ],
+    [
+     5836.8,
+     5456.0,
+     450.0
+    ],
+    [
+     5901.9,
+     5364.2,
+     450.0
+    ],
+    [
+     5953.8,
+     5265.0,
+     450.0
+    ],
+    [
+     5992.2,
+     5160.7,
+     450.0
+    ],
+    [
+     6016.9,
+     5053.8,
+     450.0
+    ],
+    [
+     6028.1,
+     4946.3,
+     450.0
+    ]
+   ],
+   "ray_surf": [
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)"
+   ]
+  },
+  {
+   "id": "T2a",
+   "circ": "T1D",
+   "src": [
+    7250,
+    3900,
+    2500
+   ],
+   "tgt": [
+    7480,
+    3185,
+    1300
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "painel Ipê/Tauari · lado leste da TV",
+   "center": [
+    7480.0,
+    3185.0,
+    1299.9999999999998
+   ],
+   "center_surf": "painel sala Ipê/Tauari tom noz",
+   "dist": 1416,
+   "lux": 246,
+   "cd": 976,
+   "surfs": [
+    "painel sala Ipê/Tauari tom noz",
+    "parede leste (J01–J04)",
+    "rack sala"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     7076.3,
+     3185.0,
+     1497.5
+    ],
+    [
+     7055.1,
+     3185.0,
+     1407.5
+    ],
+    [
+     7038.0,
+     3185.0,
+     1303.7
+    ],
+    [
+     7026.0,
+     3185.0,
+     1184.7
+    ],
+    [
+     7020.7,
+     3185.0,
+     1048.9
+    ],
+    [
+     7023.8,
+     3185.0,
+     895.1
+    ],
+    [
+     7037.6,
+     3185.0,
+     722.6
+    ],
+    [
+     7064.6,
+     3185.0,
+     531.8
+    ],
+    [
+     7119.1,
+     3242.5,
+     500.0
+    ],
+    [
+     7182.8,
+     3302.3,
+     500.0
+    ],
+    [
+     7251.9,
+     3352.6,
+     500.0
+    ],
+    [
+     7325.5,
+     3393.2,
+     500.0
+    ],
+    [
+     7403.2,
+     3423.8,
+     500.0
+    ],
+    [
+     7484.1,
+     3444.2,
+     500.0
+    ],
+    [
+     7567.6,
+     3454.2,
+     500.0
+    ],
+    [
+     7653.0,
+     3453.6,
+     500.0
+    ],
+    [
+     7749.0,
+     3433.4,
+     461.8
+    ],
+    [
+     7749.0,
+     3484.3,
+     769.4
+    ],
+    [
+     7749.0,
+     3513.1,
+     995.4
+    ],
+    [
+     7749.0,
+     3527.0,
+     1166.7
+    ],
+    [
+     7749.0,
+     3530.0,
+     1299.5
+    ],
+    [
+     7749.0,
+     3524.8,
+     1404.0
+    ],
+    [
+     7749.0,
+     3512.6,
+     1486.7
+    ],
+    [
+     7749.0,
+     3494.6,
+     1552.2
+    ],
+    [
+     7749.0,
+     3471.0,
+     1603.4
+    ],
+    [
+     7749.0,
+     3442.1,
+     1642.4
+    ],
+    [
+     7749.0,
+     3407.5,
+     1670.5
+    ],
+    [
+     7749.0,
+     3366.8,
+     1688.2
+    ],
+    [
+     7749.0,
+     3319.2,
+     1695.8
+    ],
+    [
+     7749.0,
+     3263.5,
+     1692.9
+    ],
+    [
+     7749.0,
+     3198.1,
+     1678.5
+    ],
+    [
+     7707.7,
+     3185.0,
+     1721.0
+    ],
+    [
+     7658.8,
+     3185.0,
+     1768.2
+    ],
+    [
+     7611.7,
+     3185.0,
+     1806.0
+    ],
+    [
+     7566.2,
+     3185.0,
+     1835.2
+    ],
+    [
+     7522.4,
+     3185.0,
+     1856.6
+    ],
+    [
+     7480.0,
+     3185.0,
+     1870.7
+    ],
+    [
+     7439.1,
+     3185.0,
+     1878.1
+    ],
+    [
+     7399.4,
+     3185.0,
+     1878.9
+    ],
+    [
+     7361.1,
+     3185.0,
+     1873.3
+    ],
+    [
+     7323.9,
+     3185.0,
+     1861.4
+    ],
+    [
+     7288.0,
+     3185.0,
+     1843.0
+    ],
+    [
+     7253.2,
+     3185.0,
+     1817.9
+    ],
+    [
+     7219.6,
+     3185.0,
+     1785.9
+    ],
+    [
+     7187.4,
+     3185.0,
+     1746.3
+    ],
+    [
+     7156.7,
+     3185.0,
+     1698.5
+    ],
+    [
+     7127.7,
+     3185.0,
+     1641.8
+    ],
+    [
+     7100.7,
+     3185.0,
+     1575.2
+    ]
+   ],
+   "ray_surf": [
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "rack sala",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz",
+    "painel sala Ipê/Tauari tom noz"
+   ]
+  },
+  {
+   "id": "T2b",
+   "circ": "T1D",
+   "src": [
+    6950,
+    3900,
+    2500
+   ],
+   "tgt": [
+    7050,
+    4800,
+    450
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "assento do sofá · leste (leitura)",
+   "center": [
+    7050.0,
+    4800.0,
+    450.0
+   ],
+   "center_surf": "sofá Ilha Taj (assento)",
+   "dist": 2241,
+   "lux": 178,
+   "cd": 976,
+   "surfs": [
+    "parede leste (J01–J04)",
+    "piso",
+    "sofá Ilha Taj (assento)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     7749.0,
+     4695.0,
+     511.5
+    ],
+    [
+     7749.0,
+     4625.8,
+     434.7
+    ],
+    [
+     7749.0,
+     4566.8,
+     322.1
+    ],
+    [
+     7749.0,
+     4517.6,
+     166.5
+    ],
+    [
+     7735.1,
+     4468.2,
+     0.0
+    ],
+    [
+     7528.8,
+     4298.4,
+     450.0
+    ],
+    [
+     7497.8,
+     4267.0,
+     290.3
+    ],
+    [
+     7478.0,
+     4256.7,
+     0.0
+    ],
+    [
+     7381.9,
+     4210.7,
+     0.0
+    ],
+    [
+     7282.7,
+     4177.4,
+     0.0
+    ],
+    [
+     7181.6,
+     4156.8,
+     0.0
+    ],
+    [
+     7079.8,
+     4148.9,
+     0.0
+    ],
+    [
+     6978.2,
+     4153.8,
+     0.0
+    ],
+    [
+     6878.1,
+     4171.3,
+     0.0
+    ],
+    [
+     6780.4,
+     4201.3,
+     0.0
+    ],
+    [
+     6686.3,
+     4243.6,
+     0.0
+    ],
+    [
+     6624.3,
+     4267.0,
+     194.5
+    ],
+    [
+     6591.9,
+     4280.4,
+     450.0
+    ],
+    [
+     6529.0,
+     4343.7,
+     450.0
+    ],
+    [
+     6472.8,
+     4415.7,
+     450.0
+    ],
+    [
+     6424.2,
+     4495.9,
+     450.0
+    ],
+    [
+     6384.3,
+     4583.4,
+     450.0
+    ],
+    [
+     6354.0,
+     4677.5,
+     450.0
+    ],
+    [
+     6334.4,
+     4776.9,
+     450.0
+    ],
+    [
+     6326.3,
+     4880.4,
+     450.0
+    ],
+    [
+     6330.5,
+     4986.5,
+     450.0
+    ],
+    [
+     6347.6,
+     5093.3,
+     450.0
+    ],
+    [
+     6378.1,
+     5199.0,
+     450.0
+    ],
+    [
+     6422.1,
+     5301.2,
+     450.0
+    ],
+    [
+     6479.5,
+     5397.7,
+     450.0
+    ],
+    [
+     6549.6,
+     5485.9,
+     450.0
+    ],
+    [
+     6631.5,
+     5563.6,
+     450.0
+    ],
+    [
+     6723.7,
+     5628.4,
+     450.0
+    ],
+    [
+     6824.3,
+     5678.2,
+     450.0
+    ],
+    [
+     6931.1,
+     5711.4,
+     450.0
+    ],
+    [
+     7041.5,
+     5726.8,
+     450.0
+    ],
+    [
+     7152.6,
+     5723.8,
+     450.0
+    ],
+    [
+     7261.8,
+     5702.3,
+     450.0
+    ],
+    [
+     7366.0,
+     5663.1,
+     450.0
+    ],
+    [
+     7462.9,
+     5607.2,
+     450.0
+    ],
+    [
+     7681.9,
+     5895.8,
+     0.0
+    ],
+    [
+     7749.0,
+     5736.0,
+     76.6
+    ],
+    [
+     7749.0,
+     5478.4,
+     282.8
+    ],
+    [
+     7749.0,
+     5277.2,
+     420.8
+    ],
+    [
+     7749.0,
+     5115.3,
+     508.7
+    ],
+    [
+     7749.0,
+     4982.1,
+     557.2
+    ],
+    [
+     7749.0,
+     4870.5,
+     572.2
+    ],
+    [
+     7749.0,
+     4775.8,
+     556.8
+    ]
+   ],
+   "ray_surf": [
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "piso",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "sofá Ilha Taj (assento)",
+    "piso",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)",
+    "parede leste (J01–J04)"
+   ]
+  },
+  {
+   "id": "Q1a",
+   "circ": "Q1D",
+   "src": [
+    3725,
+    950,
+    2540
+   ],
+   "tgt": [
+    3300,
+    420,
+    750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "mesa office · oeste",
+   "center": [
+    3300.0,
+    420.0,
+    750.0
+   ],
+   "center_surf": "mesa office (HIPÓTESE)",
+   "dist": 1915,
+   "lux": 249,
+   "cd": 976,
+   "surfs": [
+    "mesa office (HIPÓTESE)",
+    "parede quarto2|quarto (base)",
+    "parede sul (J05)",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2433.3,
+     750.2,
+     0.0
+    ],
+    [
+     2525.8,
+     831.4,
+     0.0
+    ],
+    [
+     2625.4,
+     899.6,
+     0.0
+    ],
+    [
+     2730.2,
+     954.3,
+     0.0
+    ],
+    [
+     2838.3,
+     995.3,
+     0.0
+    ],
+    [
+     2948.2,
+     1022.6,
+     0.0
+    ],
+    [
+     3058.2,
+     1036.2,
+     0.0
+    ],
+    [
+     3166.9,
+     1036.5,
+     0.0
+    ],
+    [
+     3273.0,
+     1023.8,
+     0.0
+    ],
+    [
+     3375.2,
+     998.6,
+     0.0
+    ],
+    [
+     3472.5,
+     961.4,
+     0.0
+    ],
+    [
+     3563.6,
+     912.9,
+     0.0
+    ],
+    [
+     3647.8,
+     853.7,
+     0.0
+    ],
+    [
+     3723.8,
+     784.4,
+     0.0
+    ],
+    [
+     3791.0,
+     706.0,
+     0.0
+    ],
+    [
+     3822.0,
+     690.0,
+     544.0
+    ],
+    [
+     3845.0,
+     650.4,
+     750.0
+    ],
+    [
+     3869.9,
+     579.3,
+     750.0
+    ],
+    [
+     3886.4,
+     504.5,
+     750.0
+    ],
+    [
+     3893.9,
+     426.7,
+     750.0
+    ],
+    [
+     3891.9,
+     347.0,
+     750.0
+    ],
+    [
+     3880.3,
+     266.4,
+     750.0
+    ],
+    [
+     3858.7,
+     185.9,
+     750.0
+    ],
+    [
+     3827.9,
+     100.0,
+     735.2
+    ],
+    [
+     3780.8,
+     100.0,
+     884.7
+    ],
+    [
+     3732.6,
+     100.0,
+     1004.7
+    ],
+    [
+     3683.1,
+     100.0,
+     1100.7
+    ],
+    [
+     3632.4,
+     100.0,
+     1176.5
+    ],
+    [
+     3580.0,
+     100.0,
+     1234.9
+    ],
+    [
+     3525.7,
+     100.0,
+     1277.8
+    ],
+    [
+     3469.0,
+     100.0,
+     1306.6
+    ],
+    [
+     3409.5,
+     100.0,
+     1321.9
+    ],
+    [
+     3346.6,
+     100.0,
+     1323.9
+    ],
+    [
+     3279.6,
+     100.0,
+     1312.3
+    ],
+    [
+     3207.5,
+     100.0,
+     1286.2
+    ],
+    [
+     3129.2,
+     100.0,
+     1244.2
+    ],
+    [
+     3043.4,
+     100.0,
+     1184.1
+    ],
+    [
+     2948.2,
+     100.0,
+     1102.5
+    ],
+    [
+     2841.2,
+     100.0,
+     995.1
+    ],
+    [
+     2719.3,
+     100.0,
+     855.4
+    ],
+    [
+     2578.1,
+     100.0,
+     674.2
+    ],
+    [
+     2411.6,
+     100.0,
+     438.1
+    ],
+    [
+     2240.0,
+     116.4,
+     173.9
+    ],
+    [
+     2240.0,
+     233.8,
+     156.5
+    ],
+    [
+     2240.0,
+     343.1,
+     111.8
+    ],
+    [
+     2240.0,
+     445.4,
+     38.8
+    ],
+    [
+     2276.9,
+     552.0,
+     0.0
+    ],
+    [
+     2349.6,
+     656.7,
+     0.0
+    ]
+   ],
+   "ray_surf": [
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede quarto2|quarto (base)",
+    "parede quarto2|quarto (base)",
+    "parede quarto2|quarto (base)",
+    "parede quarto2|quarto (base)",
+    "piso",
+    "piso"
+   ]
+  },
+  {
+   "id": "Q1b",
+   "circ": "Q1D",
+   "src": [
+    3875,
+    950,
+    2540
+   ],
+   "tgt": [
+    4300,
+    420,
+    750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "mesa office · leste",
+   "center": [
+    4300.0,
+    420.0,
+    750.0
+   ],
+   "center_surf": "mesa office (HIPÓTESE)",
+   "dist": 1915,
+   "lux": 249,
+   "cd": 976,
+   "surfs": [
+    "cama Mochi queen (cabeceira na divisória)",
+    "mesa office (HIPÓTESE)",
+    "parede sul (J05)",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     3819.2,
+     100.0,
+     884.7
+    ],
+    [
+     3772.1,
+     100.0,
+     735.2
+    ],
+    [
+     3741.3,
+     185.9,
+     750.0
+    ],
+    [
+     3719.7,
+     266.4,
+     750.0
+    ],
+    [
+     3708.1,
+     347.0,
+     750.0
+    ],
+    [
+     3706.1,
+     426.7,
+     750.0
+    ],
+    [
+     3713.6,
+     504.5,
+     750.0
+    ],
+    [
+     3730.1,
+     579.3,
+     750.0
+    ],
+    [
+     3755.0,
+     650.4,
+     750.0
+    ],
+    [
+     3778.0,
+     690.0,
+     544.0
+    ],
+    [
+     3809.0,
+     706.0,
+     0.0
+    ],
+    [
+     3876.2,
+     784.4,
+     0.0
+    ],
+    [
+     3952.2,
+     853.7,
+     0.0
+    ],
+    [
+     4036.4,
+     912.9,
+     0.0
+    ],
+    [
+     4127.5,
+     961.4,
+     0.0
+    ],
+    [
+     4224.8,
+     998.6,
+     0.0
+    ],
+    [
+     4327.0,
+     1023.8,
+     0.0
+    ],
+    [
+     4433.1,
+     1036.5,
+     0.0
+    ],
+    [
+     4541.8,
+     1036.2,
+     0.0
+    ],
+    [
+     4651.8,
+     1022.6,
+     0.0
+    ],
+    [
+     4761.7,
+     995.3,
+     0.0
+    ],
+    [
+     4869.8,
+     954.3,
+     0.0
+    ],
+    [
+     4974.6,
+     899.6,
+     0.0
+    ],
+    [
+     5050.0,
+     833.8,
+     51.2
+    ],
+    [
+     5050.0,
+     768.2,
+     229.5
+    ],
+    [
+     5250.4,
+     656.7,
+     0.0
+    ],
+    [
+     5323.1,
+     552.0,
+     0.0
+    ],
+    [
+     5383.1,
+     437.6,
+     0.0
+    ],
+    [
+     5428.4,
+     315.1,
+     0.0
+    ],
+    [
+     5457.5,
+     186.8,
+     0.0
+    ],
+    [
+     5389.2,
+     100.0,
+     127.4
+    ],
+    [
+     5188.4,
+     100.0,
+     438.1
+    ],
+    [
+     5021.9,
+     100.0,
+     674.2
+    ],
+    [
+     4880.7,
+     100.0,
+     855.4
+    ],
+    [
+     4758.8,
+     100.0,
+     995.1
+    ],
+    [
+     4651.8,
+     100.0,
+     1102.5
+    ],
+    [
+     4556.6,
+     100.0,
+     1184.1
+    ],
+    [
+     4470.8,
+     100.0,
+     1244.2
+    ],
+    [
+     4392.5,
+     100.0,
+     1286.2
+    ],
+    [
+     4320.4,
+     100.0,
+     1312.3
+    ],
+    [
+     4253.4,
+     100.0,
+     1323.9
+    ],
+    [
+     4190.5,
+     100.0,
+     1321.9
+    ],
+    [
+     4131.0,
+     100.0,
+     1306.6
+    ],
+    [
+     4074.3,
+     100.0,
+     1277.8
+    ],
+    [
+     4020.0,
+     100.0,
+     1234.9
+    ],
+    [
+     3967.6,
+     100.0,
+     1176.5
+    ],
+    [
+     3916.9,
+     100.0,
+     1100.7
+    ],
+    [
+     3867.4,
+     100.0,
+     1004.7
+    ]
+   ],
+   "ray_surf": [
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "mesa office (HIPÓTESE)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)",
+    "parede sul (J05)"
+   ]
+  },
+  {
+   "id": "Q2a",
+   "circ": "Q2D",
+   "src": [
+    6000,
+    2450,
+    2540
+   ],
+   "tgt": [
+    5500,
+    3035,
+    1550
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "parede da cabeceira (divisória pintada) · oeste",
+   "center": [
+    5478.6324786324785,
+    3060.0,
+    1507.6923076923076
+   ],
+   "center_surf": "divisória sala|quarto REV W",
+   "dist": 1308,
+   "lux": 266,
+   "cd": 976,
+   "surfs": [
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)",
+    "divisória sala|quarto REV W",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     5863.4,
+     3060.0,
+     1829.3
+    ],
+    [
+     5876.1,
+     3060.0,
+     1775.1
+    ],
+    [
+     5884.9,
+     3060.0,
+     1712.4
+    ],
+    [
+     5889.0,
+     3060.0,
+     1640.2
+    ],
+    [
+     5887.8,
+     3060.0,
+     1557.1
+    ],
+    [
+     5880.0,
+     3060.0,
+     1461.7
+    ],
+    [
+     5864.4,
+     3060.0,
+     1352.3
+    ],
+    [
+     5839.1,
+     3060.0,
+     1227.1
+    ],
+    [
+     5802.0,
+     3060.0,
+     1084.3
+    ],
+    [
+     5777.8,
+     2993.0,
+     1100.0
+    ],
+    [
+     5745.1,
+     2938.0,
+     1100.0
+    ],
+    [
+     5706.4,
+     2888.7,
+     1100.0
+    ],
+    [
+     5636.8,
+     2875.0,
+     992.1
+    ],
+    [
+     5540.2,
+     2875.0,
+     831.9
+    ],
+    [
+     5426.4,
+     2875.0,
+     672.7
+    ],
+    [
+     5306.6,
+     2870.1,
+     550.0
+    ],
+    [
+     5218.4,
+     2847.3,
+     550.0
+    ],
+    [
+     5124.7,
+     2834.9,
+     550.0
+    ],
+    [
+     4756.5,
+     2939.6,
+     0.0
+    ],
+    [
+     4624.7,
+     2952.9,
+     0.0
+    ],
+    [
+     4488.1,
+     2981.9,
+     0.0
+    ],
+    [
+     4347.9,
+     3027.5,
+     0.0
+    ],
+    [
+     4291.5,
+     3060.0,
+     121.5
+    ],
+    [
+     4363.4,
+     3060.0,
+     393.6
+    ],
+    [
+     4457.9,
+     3060.0,
+     654.5
+    ],
+    [
+     4564.2,
+     3060.0,
+     892.5
+    ],
+    [
+     4674.2,
+     3060.0,
+     1102.3
+    ],
+    [
+     4782.7,
+     3060.0,
+     1283.1
+    ],
+    [
+     4886.3,
+     3060.0,
+     1436.2
+    ],
+    [
+     4983.5,
+     3060.0,
+     1564.4
+    ],
+    [
+     5073.6,
+     3060.0,
+     1670.8
+    ],
+    [
+     5156.5,
+     3060.0,
+     1758.4
+    ],
+    [
+     5232.6,
+     3060.0,
+     1829.9
+    ],
+    [
+     5302.3,
+     3060.0,
+     1887.6
+    ],
+    [
+     5366.2,
+     3060.0,
+     1933.4
+    ],
+    [
+     5424.8,
+     3060.0,
+     1969.1
+    ],
+    [
+     5478.6,
+     3060.0,
+     1995.9
+    ],
+    [
+     5528.1,
+     3060.0,
+     2014.8
+    ],
+    [
+     5573.7,
+     3060.0,
+     2026.8
+    ],
+    [
+     5615.8,
+     3060.0,
+     2032.5
+    ],
+    [
+     5654.6,
+     3060.0,
+     2032.2
+    ],
+    [
+     5690.3,
+     3060.0,
+     2026.4
+    ],
+    [
+     5723.2,
+     3060.0,
+     2015.1
+    ],
+    [
+     5753.4,
+     3060.0,
+     1998.6
+    ],
+    [
+     5781.0,
+     3060.0,
+     1976.6
+    ],
+    [
+     5805.8,
+     3060.0,
+     1949.0
+    ],
+    [
+     5828.0,
+     3060.0,
+     1915.6
+    ],
+    [
+     5847.2,
+     3060.0,
+     1875.9
+    ]
+   ],
+   "ray_surf": [
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W"
+   ]
+  },
+  {
+   "id": "Q2b",
+   "circ": "Q2D",
+   "src": [
+    6150,
+    2450,
+    2540
+   ],
+   "tgt": [
+    6650,
+    3035,
+    1550
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "parede da cabeceira (divisória pintada) · leste",
+   "center": [
+    6671.3675213675215,
+    3060.0,
+    1507.6923076923076
+   ],
+   "center_surf": "divisória sala|quarto REV W",
+   "dist": 1308,
+   "lux": 266,
+   "cd": 976,
+   "surfs": [
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)",
+    "divisória sala|quarto REV W",
+    "móvel quarto gelo",
+    "parede leste (J01–J04)",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     7692.1,
+     3060.0,
+     654.5
+    ],
+    [
+     7749.0,
+     3046.0,
+     443.0
+    ],
+    [
+     7661.7,
+     2989.7,
+     400.0
+    ],
+    [
+     7541.9,
+     2936.6,
+     400.0
+    ],
+    [
+     7499.0,
+     2924.6,
+     273.7
+    ],
+    [
+     7499.0,
+     2943.2,
+     48.7
+    ],
+    [
+     7393.5,
+     2939.6,
+     0.0
+    ],
+    [
+     7025.3,
+     2834.9,
+     550.0
+    ],
+    [
+     6931.6,
+     2847.3,
+     550.0
+    ],
+    [
+     6843.4,
+     2870.1,
+     550.0
+    ],
+    [
+     6723.6,
+     2875.0,
+     672.7
+    ],
+    [
+     6609.8,
+     2875.0,
+     831.9
+    ],
+    [
+     6513.2,
+     2875.0,
+     992.1
+    ],
+    [
+     6443.6,
+     2888.7,
+     1100.0
+    ],
+    [
+     6404.9,
+     2938.0,
+     1100.0
+    ],
+    [
+     6372.2,
+     2993.0,
+     1100.0
+    ],
+    [
+     6348.0,
+     3060.0,
+     1084.3
+    ],
+    [
+     6310.9,
+     3060.0,
+     1227.1
+    ],
+    [
+     6285.6,
+     3060.0,
+     1352.3
+    ],
+    [
+     6270.0,
+     3060.0,
+     1461.7
+    ],
+    [
+     6262.2,
+     3060.0,
+     1557.1
+    ],
+    [
+     6261.0,
+     3060.0,
+     1640.2
+    ],
+    [
+     6265.1,
+     3060.0,
+     1712.4
+    ],
+    [
+     6273.9,
+     3060.0,
+     1775.1
+    ],
+    [
+     6286.6,
+     3060.0,
+     1829.3
+    ],
+    [
+     6302.8,
+     3060.0,
+     1875.9
+    ],
+    [
+     6322.0,
+     3060.0,
+     1915.6
+    ],
+    [
+     6344.2,
+     3060.0,
+     1949.0
+    ],
+    [
+     6369.0,
+     3060.0,
+     1976.6
+    ],
+    [
+     6396.6,
+     3060.0,
+     1998.6
+    ],
+    [
+     6426.8,
+     3060.0,
+     2015.1
+    ],
+    [
+     6459.7,
+     3060.0,
+     2026.4
+    ],
+    [
+     6495.4,
+     3060.0,
+     2032.2
+    ],
+    [
+     6534.2,
+     3060.0,
+     2032.5
+    ],
+    [
+     6576.3,
+     3060.0,
+     2026.8
+    ],
+    [
+     6621.9,
+     3060.0,
+     2014.8
+    ],
+    [
+     6671.4,
+     3060.0,
+     1995.9
+    ],
+    [
+     6725.2,
+     3060.0,
+     1969.1
+    ],
+    [
+     6783.8,
+     3060.0,
+     1933.4
+    ],
+    [
+     6847.7,
+     3060.0,
+     1887.6
+    ],
+    [
+     6917.4,
+     3060.0,
+     1829.9
+    ],
+    [
+     6993.5,
+     3060.0,
+     1758.4
+    ],
+    [
+     7076.4,
+     3060.0,
+     1670.8
+    ],
+    [
+     7166.5,
+     3060.0,
+     1564.4
+    ],
+    [
+     7263.7,
+     3060.0,
+     1436.2
+    ],
+    [
+     7367.3,
+     3060.0,
+     1283.1
+    ],
+    [
+     7475.8,
+     3060.0,
+     1102.3
+    ],
+    [
+     7585.8,
+     3060.0,
+     892.5
+    ]
+   ],
+   "ray_surf": [
+    "divisória sala|quarto REV W",
+    "parede leste (J01–J04)",
+    "móvel quarto gelo",
+    "móvel quarto gelo",
+    "móvel quarto gelo",
+    "móvel quarto gelo",
+    "piso",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W",
+    "divisória sala|quarto REV W"
+   ]
+  },
+  {
+   "id": "AQ-E",
+   "circ": "Q3",
+   "src": [
+    4870,
+    3000,
+    1200
+   ],
+   "tgt": [
+    5300,
+    2450,
+    600
+   ],
+   "ang": 40,
+   "lm": 250,
+   "func": "arandela na parede da cabeceira · esquerda",
+   "center": [
+    5335.833333333333,
+    2404.166666666667,
+    550.0
+   ],
+   "center_surf": "cama Mochi queen (cabeceira na divisória)",
+   "dist": 997,
+   "lux": 259,
+   "cd": 396,
+   "surfs": [
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     5050.0,
+     2180.1,
+     549.6
+    ],
+    [
+     5050.0,
+     2125.8,
+     444.0
+    ],
+    [
+     5050.0,
+     2095.3,
+     345.4
+    ],
+    [
+     5050.0,
+     2098.0,
+     268.0
+    ],
+    [
+     5050.0,
+     2137.7,
+     224.5
+    ],
+    [
+     5050.0,
+     2209.7,
+     220.6
+    ],
+    [
+     5050.0,
+     2302.7,
+     253.3
+    ],
+    [
+     5050.0,
+     2403.2,
+     312.6
+    ],
+    [
+     5050.0,
+     2500.1,
+     386.9
+    ],
+    [
+     5050.0,
+     2586.7,
+     466.0
+    ],
+    [
+     5050.0,
+     2660.4,
+     543.4
+    ],
+    [
+     5070.0,
+     2690.0,
+     550.0
+    ],
+    [
+     5094.9,
+     2712.4,
+     550.0
+    ],
+    [
+     5122.6,
+     2731.1,
+     550.0
+    ],
+    [
+     5153.2,
+     2746.0,
+     550.0
+    ],
+    [
+     5186.7,
+     2757.0,
+     550.0
+    ],
+    [
+     5050.0,
+     2879.7,
+     868.7
+    ],
+    [
+     5050.0,
+     2892.9,
+     901.9
+    ],
+    [
+     5050.0,
+     2902.5,
+     930.9
+    ],
+    [
+     5050.0,
+     2909.1,
+     956.3
+    ],
+    [
+     5050.0,
+     2913.2,
+     978.7
+    ],
+    [
+     5050.0,
+     2915.1,
+     998.4
+    ],
+    [
+     5050.0,
+     2915.2,
+     1015.7
+    ],
+    [
+     5050.0,
+     2913.8,
+     1030.9
+    ],
+    [
+     5050.0,
+     2910.9,
+     1044.4
+    ],
+    [
+     5050.0,
+     2906.6,
+     1056.1
+    ],
+    [
+     5050.0,
+     2901.2,
+     1066.4
+    ],
+    [
+     5050.0,
+     2894.5,
+     1075.2
+    ],
+    [
+     5050.0,
+     2886.6,
+     1082.7
+    ],
+    [
+     5050.0,
+     2877.5,
+     1088.9
+    ],
+    [
+     5970.7,
+     2187.0,
+     550.0
+    ],
+    [
+     6007.8,
+     2085.0,
+     550.0
+    ],
+    [
+     6030.7,
+     1980.7,
+     550.0
+    ],
+    [
+     6036.2,
+     1878.9,
+     550.0
+    ],
+    [
+     6021.7,
+     1785.0,
+     550.0
+    ],
+    [
+     5986.4,
+     1704.7,
+     550.0
+    ],
+    [
+     5930.8,
+     1643.2,
+     550.0
+    ],
+    [
+     5857.7,
+     1604.1,
+     550.0
+    ],
+    [
+     5771.3,
+     1589.1,
+     550.0
+    ],
+    [
+     5676.6,
+     1597.8,
+     550.0
+    ],
+    [
+     5579.1,
+     1627.6,
+     550.0
+    ],
+    [
+     5483.5,
+     1675.0,
+     550.0
+    ],
+    [
+     5393.4,
+     1735.7,
+     550.0
+    ],
+    [
+     5311.5,
+     1805.3,
+     550.0
+    ],
+    [
+     5239.2,
+     1880.3,
+     550.0
+    ],
+    [
+     5177.2,
+     1957.3,
+     550.0
+    ],
+    [
+     5125.3,
+     2034.1,
+     550.0
+    ],
+    [
+     5083.1,
+     2108.9,
+     550.0
+    ]
+   ],
+   "ray_surf": [
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)"
+   ]
+  },
+  {
+   "id": "AQ-D",
+   "circ": "Q3",
+   "src": [
+    7280,
+    3000,
+    1200
+   ],
+   "tgt": [
+    6850,
+    2450,
+    600
+   ],
+   "ang": 40,
+   "lm": 250,
+   "func": "arandela na parede da cabeceira · direita",
+   "center": [
+    6814.166666666667,
+    2404.166666666667,
+    550.0
+   ],
+   "center_surf": "cama Mochi queen (cabeceira na divisória)",
+   "dist": 997,
+   "lux": 259,
+   "cd": 396,
+   "surfs": [
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     7100.0,
+     2910.9,
+     1044.4
+    ],
+    [
+     7100.0,
+     2913.8,
+     1030.9
+    ],
+    [
+     7100.0,
+     2915.2,
+     1015.7
+    ],
+    [
+     7100.0,
+     2915.1,
+     998.4
+    ],
+    [
+     7100.0,
+     2913.2,
+     978.7
+    ],
+    [
+     7100.0,
+     2909.1,
+     956.3
+    ],
+    [
+     7100.0,
+     2902.5,
+     930.9
+    ],
+    [
+     7100.0,
+     2892.9,
+     901.9
+    ],
+    [
+     7100.0,
+     2879.7,
+     868.7
+    ],
+    [
+     6963.3,
+     2757.0,
+     550.0
+    ],
+    [
+     6996.8,
+     2746.0,
+     550.0
+    ],
+    [
+     7027.4,
+     2731.1,
+     550.0
+    ],
+    [
+     7055.1,
+     2712.4,
+     550.0
+    ],
+    [
+     7080.0,
+     2690.0,
+     550.0
+    ],
+    [
+     7100.0,
+     2660.4,
+     543.4
+    ],
+    [
+     7100.0,
+     2586.7,
+     466.0
+    ],
+    [
+     7100.0,
+     2500.1,
+     386.9
+    ],
+    [
+     7100.0,
+     2403.2,
+     312.6
+    ],
+    [
+     7100.0,
+     2302.7,
+     253.3
+    ],
+    [
+     7100.0,
+     2209.7,
+     220.6
+    ],
+    [
+     7100.0,
+     2137.7,
+     224.5
+    ],
+    [
+     7100.0,
+     2098.0,
+     268.0
+    ],
+    [
+     7100.0,
+     2095.3,
+     345.4
+    ],
+    [
+     7100.0,
+     2125.8,
+     444.0
+    ],
+    [
+     7100.0,
+     2180.1,
+     549.6
+    ],
+    [
+     7066.9,
+     2108.9,
+     550.0
+    ],
+    [
+     7024.7,
+     2034.1,
+     550.0
+    ],
+    [
+     6972.8,
+     1957.3,
+     550.0
+    ],
+    [
+     6910.8,
+     1880.3,
+     550.0
+    ],
+    [
+     6838.5,
+     1805.3,
+     550.0
+    ],
+    [
+     6756.6,
+     1735.7,
+     550.0
+    ],
+    [
+     6666.5,
+     1675.0,
+     550.0
+    ],
+    [
+     6570.9,
+     1627.6,
+     550.0
+    ],
+    [
+     6473.4,
+     1597.8,
+     550.0
+    ],
+    [
+     6378.7,
+     1589.1,
+     550.0
+    ],
+    [
+     6292.3,
+     1604.1,
+     550.0
+    ],
+    [
+     6219.2,
+     1643.2,
+     550.0
+    ],
+    [
+     6163.6,
+     1704.7,
+     550.0
+    ],
+    [
+     6128.3,
+     1785.0,
+     550.0
+    ],
+    [
+     6113.8,
+     1878.9,
+     550.0
+    ],
+    [
+     6119.3,
+     1980.7,
+     550.0
+    ],
+    [
+     6142.2,
+     2085.0,
+     550.0
+    ],
+    [
+     6179.3,
+     2187.0,
+     550.0
+    ],
+    [
+     7100.0,
+     2877.5,
+     1088.9
+    ],
+    [
+     7100.0,
+     2886.6,
+     1082.7
+    ],
+    [
+     7100.0,
+     2894.5,
+     1075.2
+    ],
+    [
+     7100.0,
+     2901.2,
+     1066.4
+    ],
+    [
+     7100.0,
+     2906.6,
+     1056.1
+    ]
+   ],
+   "ray_surf": [
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cama Mochi queen (cabeceira na divisória)",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi",
+    "cabeceira estofada Mochi"
+   ]
+  },
+  {
+   "id": "K1a",
+   "circ": "K1D",
+   "src": [
+    820,
+    4615,
+    2440
+   ],
+   "tgt": [
+    560,
+    4615,
+    750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "bancada · linha oeste",
+   "center": [
+    560.0,
+    4615.0,
+    750.0
+   ],
+   "center_surf": "bancada 0,60 × 2,77",
+   "dist": 1710,
+   "lux": 330,
+   "cd": 976,
+   "surfs": [
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "piso",
+    "porta de correr do hall (vidro)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     560.0,
+     4059.4,
+     750.0
+    ],
+    [
+     486.1,
+     4060.6,
+     750.0
+    ],
+    [
+     412.6,
+     4071.3,
+     750.0
+    ],
+    [
+     340.7,
+     4091.7,
+     750.0
+    ],
+    [
+     271.7,
+     4121.5,
+     750.0
+    ],
+    [
+     207.1,
+     4160.4,
+     750.0
+    ],
+    [
+     380.0,
+     4348.4,
+     1333.5
+    ],
+    [
+     380.0,
+     4401.1,
+     1413.5
+    ],
+    [
+     380.0,
+     4448.8,
+     1472.8
+    ],
+    [
+     380.0,
+     4493.1,
+     1515.7
+    ],
+    [
+     380.0,
+     4535.0,
+     1544.6
+    ],
+    [
+     380.0,
+     4575.3,
+     1561.4
+    ],
+    [
+     380.0,
+     4615.0,
+     1566.9
+    ],
+    [
+     380.0,
+     4654.7,
+     1561.4
+    ],
+    [
+     380.0,
+     4695.0,
+     1544.6
+    ],
+    [
+     380.0,
+     4736.9,
+     1515.7
+    ],
+    [
+     380.0,
+     4781.2,
+     1472.8
+    ],
+    [
+     380.0,
+     4828.9,
+     1413.5
+    ],
+    [
+     380.0,
+     4881.6,
+     1333.5
+    ],
+    [
+     166.1,
+     5100.0,
+     637.0
+    ],
+    [
+     281.2,
+     5100.0,
+     779.0
+    ],
+    [
+     375.8,
+     5100.0,
+     873.7
+    ],
+    [
+     456.6,
+     5100.0,
+     932.4
+    ],
+    [
+     528.0,
+     5100.0,
+     961.7
+    ],
+    [
+     593.0,
+     5100.0,
+     964.7
+    ],
+    [
+     654.2,
+     5100.0,
+     942.2
+    ],
+    [
+     713.5,
+     5100.0,
+     892.9
+    ],
+    [
+     772.9,
+     5100.0,
+     812.6
+    ],
+    [
+     834.7,
+     5100.0,
+     693.9
+    ],
+    [
+     901.7,
+     5100.0,
+     523.8
+    ],
+    [
+     978.4,
+     5100.0,
+     279.8
+    ],
+    [
+     1063.9,
+     5084.7,
+     0.0
+    ],
+    [
+     1118.3,
+     4999.4,
+     0.0
+    ],
+    [
+     1161.3,
+     4908.4,
+     0.0
+    ],
+    [
+     1192.4,
+     4813.0,
+     0.0
+    ],
+    [
+     1211.2,
+     4714.8,
+     0.0
+    ],
+    [
+     1217.5,
+     4615.0,
+     0.0
+    ],
+    [
+     1211.2,
+     4515.2,
+     0.0
+    ],
+    [
+     1192.4,
+     4417.0,
+     0.0
+    ],
+    [
+     1161.3,
+     4321.6,
+     0.0
+    ],
+    [
+     1118.3,
+     4230.6,
+     0.0
+    ],
+    [
+     1063.9,
+     4145.3,
+     0.0
+    ],
+    [
+     998.9,
+     4067.2,
+     0.0
+    ],
+    [
+     924.1,
+     3997.4,
+     0.0
+    ],
+    [
+     840.5,
+     3937.3,
+     0.0
+    ],
+    [
+     749.4,
+     3887.8,
+     0.0
+    ],
+    [
+     700.0,
+     4068.7,
+     697.3
+    ],
+    [
+     632.9,
+     4067.7,
+     750.0
+    ]
+   ],
+   "ray_surf": [
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77"
+   ]
+  },
+  {
+   "id": "K1b",
+   "circ": "K1D",
+   "src": [
+    1420,
+    4615,
+    2440
+   ],
+   "tgt": [
+    1890,
+    4615,
+    1500
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "nichos de livros · linha leste",
+   "center": [
+    1890.0,
+    4615.0,
+    1500.0
+   ],
+   "center_surf": "nichos de livros leste 0,25",
+   "dist": 1051,
+   "lux": 395,
+   "cd": 976,
+   "surfs": [
+    "nichos de livros leste 0,25",
+    "parede concreto 22 cm (buffet)",
+    "parede cozinha|banho",
+    "piso",
+    "porta de correr do hall (vidro)"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     1890.0,
+     4273.5,
+     1500.0
+    ],
+    [
+     1890.0,
+     4245.1,
+     1391.1
+    ],
+    [
+     1890.0,
+     4218.5,
+     1262.4
+    ],
+    [
+     1890.0,
+     4195.1,
+     1111.1
+    ],
+    [
+     2140.0,
+     3943.9,
+     133.7
+    ],
+    [
+     2091.0,
+     3975.1,
+     0.0
+    ],
+    [
+     2011.5,
+     4052.8,
+     0.0
+    ],
+    [
+     1943.5,
+     4137.0,
+     0.0
+    ],
+    [
+     1887.6,
+     4226.5,
+     0.0
+    ],
+    [
+     1843.9,
+     4320.1,
+     0.0
+    ],
+    [
+     1812.6,
+     4416.7,
+     0.0
+    ],
+    [
+     1793.8,
+     4515.4,
+     0.0
+    ],
+    [
+     1787.5,
+     4615.0,
+     0.0
+    ],
+    [
+     1793.8,
+     4714.6,
+     0.0
+    ],
+    [
+     1812.6,
+     4813.3,
+     0.0
+    ],
+    [
+     1843.9,
+     4909.9,
+     0.0
+    ],
+    [
+     1887.6,
+     5003.5,
+     0.0
+    ],
+    [
+     1943.5,
+     5093.0,
+     0.0
+    ],
+    [
+     1930.3,
+     5100.0,
+     335.0
+    ],
+    [
+     1928.6,
+     5100.0,
+     590.7
+    ],
+    [
+     1940.4,
+     5100.0,
+     773.1
+    ],
+    [
+     1962.9,
+     5100.0,
+     905.1
+    ],
+    [
+     1994.9,
+     5100.0,
+     999.7
+    ],
+    [
+     2036.2,
+     5100.0,
+     1064.8
+    ],
+    [
+     2087.5,
+     5100.0,
+     1104.9
+    ],
+    [
+     2140.0,
+     5093.1,
+     1140.7
+    ],
+    [
+     2140.0,
+     5047.5,
+     1259.2
+    ],
+    [
+     2140.0,
+     5002.0,
+     1358.5
+    ],
+    [
+     2140.0,
+     4956.9,
+     1441.4
+    ],
+    [
+     1890.0,
+     4809.1,
+     1833.1
+    ],
+    [
+     1890.0,
+     4780.4,
+     1869.9
+    ],
+    [
+     1890.0,
+     4752.2,
+     1899.7
+    ],
+    [
+     1890.0,
+     4724.3,
+     1923.1
+    ],
+    [
+     1890.0,
+     4696.7,
+     1940.8
+    ],
+    [
+     1890.0,
+     4669.3,
+     1953.1
+    ],
+    [
+     1890.0,
+     4642.1,
+     1960.4
+    ],
+    [
+     1890.0,
+     4615.0,
+     1962.8
+    ],
+    [
+     1890.0,
+     4587.9,
+     1960.4
+    ],
+    [
+     1890.0,
+     4560.7,
+     1953.1
+    ],
+    [
+     1890.0,
+     4533.3,
+     1940.8
+    ],
+    [
+     1890.0,
+     4505.7,
+     1923.1
+    ],
+    [
+     1890.0,
+     4477.8,
+     1899.7
+    ],
+    [
+     1890.0,
+     4449.6,
+     1869.9
+    ],
+    [
+     1890.0,
+     4420.9,
+     1833.1
+    ],
+    [
+     1890.0,
+     4391.8,
+     1788.2
+    ],
+    [
+     1890.0,
+     4362.3,
+     1734.0
+    ],
+    [
+     1890.0,
+     4332.6,
+     1669.2
+    ],
+    [
+     1890.0,
+     4302.9,
+     1591.9
+    ]
+   ],
+   "ray_surf": [
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "parede cozinha|banho",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "porta de correr do hall (vidro)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25"
+   ]
+  },
+  {
+   "id": "K2a",
+   "circ": "K1D",
+   "src": [
+    820,
+    3747,
+    2440
+   ],
+   "tgt": [
+    560,
+    3747,
+    750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "bancada · linha oeste",
+   "center": [
+    560.0,
+    3747.0,
+    750.0
+   ],
+   "center_surf": "bancada 0,60 × 2,77",
+   "dist": 1710,
+   "lux": 330,
+   "cd": 976,
+   "surfs": [
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     560.0,
+     3191.4,
+     750.0
+    ],
+    [
+     486.1,
+     3192.6,
+     750.0
+    ],
+    [
+     412.6,
+     3203.3,
+     750.0
+    ],
+    [
+     340.7,
+     3223.7,
+     750.0
+    ],
+    [
+     271.7,
+     3253.5,
+     750.0
+    ],
+    [
+     207.1,
+     3292.4,
+     750.0
+    ],
+    [
+     380.0,
+     3480.4,
+     1333.5
+    ],
+    [
+     380.0,
+     3533.1,
+     1413.5
+    ],
+    [
+     380.0,
+     3580.8,
+     1472.8
+    ],
+    [
+     380.0,
+     3625.1,
+     1515.7
+    ],
+    [
+     380.0,
+     3667.0,
+     1544.6
+    ],
+    [
+     380.0,
+     3707.3,
+     1561.4
+    ],
+    [
+     380.0,
+     3747.0,
+     1566.9
+    ],
+    [
+     380.0,
+     3786.7,
+     1561.4
+    ],
+    [
+     380.0,
+     3827.0,
+     1544.6
+    ],
+    [
+     380.0,
+     3868.9,
+     1515.7
+    ],
+    [
+     380.0,
+     3913.2,
+     1472.8
+    ],
+    [
+     380.0,
+     3960.9,
+     1413.5
+    ],
+    [
+     380.0,
+     4013.6,
+     1333.5
+    ],
+    [
+     207.1,
+     4201.6,
+     750.0
+    ],
+    [
+     271.7,
+     4240.5,
+     750.0
+    ],
+    [
+     340.7,
+     4270.3,
+     750.0
+    ],
+    [
+     412.6,
+     4290.7,
+     750.0
+    ],
+    [
+     486.1,
+     4301.4,
+     750.0
+    ],
+    [
+     560.0,
+     4302.6,
+     750.0
+    ],
+    [
+     632.9,
+     4294.3,
+     750.0
+    ],
+    [
+     700.0,
+     4293.3,
+     697.3
+    ],
+    [
+     749.4,
+     4474.2,
+     0.0
+    ],
+    [
+     840.5,
+     4424.7,
+     0.0
+    ],
+    [
+     924.1,
+     4364.6,
+     0.0
+    ],
+    [
+     998.9,
+     4294.8,
+     0.0
+    ],
+    [
+     1063.9,
+     4216.7,
+     0.0
+    ],
+    [
+     1118.3,
+     4131.4,
+     0.0
+    ],
+    [
+     1161.3,
+     4040.4,
+     0.0
+    ],
+    [
+     1192.4,
+     3945.0,
+     0.0
+    ],
+    [
+     1211.2,
+     3846.8,
+     0.0
+    ],
+    [
+     1217.5,
+     3747.0,
+     0.0
+    ],
+    [
+     1211.2,
+     3647.2,
+     0.0
+    ],
+    [
+     1192.4,
+     3549.0,
+     0.0
+    ],
+    [
+     1161.3,
+     3453.6,
+     0.0
+    ],
+    [
+     1118.3,
+     3362.6,
+     0.0
+    ],
+    [
+     1063.9,
+     3277.3,
+     0.0
+    ],
+    [
+     998.9,
+     3199.2,
+     0.0
+    ],
+    [
+     924.1,
+     3129.4,
+     0.0
+    ],
+    [
+     840.5,
+     3069.3,
+     0.0
+    ],
+    [
+     749.4,
+     3019.8,
+     0.0
+    ],
+    [
+     700.0,
+     3200.7,
+     697.3
+    ],
+    [
+     632.9,
+     3199.7,
+     750.0
+    ]
+   ],
+   "ray_surf": [
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77"
+   ]
+  },
+  {
+   "id": "K2b",
+   "circ": "K1D",
+   "src": [
+    1420,
+    3747,
+    2440
+   ],
+   "tgt": [
+    1890,
+    3747,
+    1500
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "nichos de livros · linha leste",
+   "center": [
+    1890.0,
+    3747.0,
+    1500.0
+   ],
+   "center_surf": "nichos de livros leste 0,25",
+   "dist": 1051,
+   "lux": 395,
+   "cd": 976,
+   "surfs": [
+    "nichos de livros leste 0,25",
+    "parede cozinha|banho",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     1890.0,
+     3405.5,
+     1500.0
+    ],
+    [
+     1890.0,
+     3377.1,
+     1391.1
+    ],
+    [
+     1890.0,
+     3350.5,
+     1262.4
+    ],
+    [
+     1890.0,
+     3327.1,
+     1111.1
+    ],
+    [
+     2140.0,
+     3075.9,
+     133.7
+    ],
+    [
+     2091.0,
+     3107.1,
+     0.0
+    ],
+    [
+     2011.5,
+     3184.8,
+     0.0
+    ],
+    [
+     1943.5,
+     3269.0,
+     0.0
+    ],
+    [
+     1887.6,
+     3358.5,
+     0.0
+    ],
+    [
+     1843.9,
+     3452.1,
+     0.0
+    ],
+    [
+     1812.6,
+     3548.7,
+     0.0
+    ],
+    [
+     1793.8,
+     3647.4,
+     0.0
+    ],
+    [
+     1787.5,
+     3747.0,
+     0.0
+    ],
+    [
+     1793.8,
+     3846.6,
+     0.0
+    ],
+    [
+     1812.6,
+     3945.3,
+     0.0
+    ],
+    [
+     1843.9,
+     4041.9,
+     0.0
+    ],
+    [
+     1887.6,
+     4135.5,
+     0.0
+    ],
+    [
+     1943.5,
+     4225.0,
+     0.0
+    ],
+    [
+     2011.5,
+     4309.2,
+     0.0
+    ],
+    [
+     2091.0,
+     4386.9,
+     0.0
+    ],
+    [
+     2140.0,
+     4418.1,
+     133.7
+    ],
+    [
+     1890.0,
+     4166.9,
+     1111.1
+    ],
+    [
+     1890.0,
+     4143.5,
+     1262.4
+    ],
+    [
+     1890.0,
+     4116.9,
+     1391.1
+    ],
+    [
+     1890.0,
+     4088.5,
+     1500.0
+    ],
+    [
+     1890.0,
+     4059.1,
+     1591.9
+    ],
+    [
+     1890.0,
+     4029.4,
+     1669.2
+    ],
+    [
+     1890.0,
+     3999.7,
+     1734.0
+    ],
+    [
+     1890.0,
+     3970.2,
+     1788.2
+    ],
+    [
+     1890.0,
+     3941.1,
+     1833.1
+    ],
+    [
+     1890.0,
+     3912.4,
+     1869.9
+    ],
+    [
+     1890.0,
+     3884.2,
+     1899.7
+    ],
+    [
+     1890.0,
+     3856.3,
+     1923.1
+    ],
+    [
+     1890.0,
+     3828.7,
+     1940.8
+    ],
+    [
+     1890.0,
+     3801.3,
+     1953.1
+    ],
+    [
+     1890.0,
+     3774.1,
+     1960.4
+    ],
+    [
+     1890.0,
+     3747.0,
+     1962.8
+    ],
+    [
+     1890.0,
+     3719.9,
+     1960.4
+    ],
+    [
+     1890.0,
+     3692.7,
+     1953.1
+    ],
+    [
+     1890.0,
+     3665.3,
+     1940.8
+    ],
+    [
+     1890.0,
+     3637.7,
+     1923.1
+    ],
+    [
+     1890.0,
+     3609.8,
+     1899.7
+    ],
+    [
+     1890.0,
+     3581.6,
+     1869.9
+    ],
+    [
+     1890.0,
+     3552.9,
+     1833.1
+    ],
+    [
+     1890.0,
+     3523.8,
+     1788.2
+    ],
+    [
+     1890.0,
+     3494.3,
+     1734.0
+    ],
+    [
+     1890.0,
+     3464.6,
+     1669.2
+    ],
+    [
+     1890.0,
+     3434.9,
+     1591.9
+    ]
+   ],
+   "ray_surf": [
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "parede cozinha|banho",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede cozinha|banho",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25"
+   ]
+  },
+  {
+   "id": "K3a",
+   "circ": "K1D",
+   "src": [
+    820,
+    2879,
+    2440
+   ],
+   "tgt": [
+    560,
+    2879,
+    750
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "bancada · linha oeste",
+   "center": [
+    560.0,
+    2879.0,
+    750.0
+   ],
+   "center_surf": "bancada 0,60 × 2,77",
+   "dist": 1710,
+   "lux": 330,
+   "cd": 976,
+   "surfs": [
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     560.0,
+     2323.4,
+     750.0
+    ],
+    [
+     486.1,
+     2324.6,
+     750.0
+    ],
+    [
+     412.6,
+     2335.3,
+     750.0
+    ],
+    [
+     340.7,
+     2355.7,
+     750.0
+    ],
+    [
+     271.7,
+     2385.5,
+     750.0
+    ],
+    [
+     207.1,
+     2424.4,
+     750.0
+    ],
+    [
+     380.0,
+     2612.4,
+     1333.5
+    ],
+    [
+     380.0,
+     2665.1,
+     1413.5
+    ],
+    [
+     380.0,
+     2712.8,
+     1472.8
+    ],
+    [
+     380.0,
+     2757.1,
+     1515.7
+    ],
+    [
+     380.0,
+     2799.0,
+     1544.6
+    ],
+    [
+     380.0,
+     2839.3,
+     1561.4
+    ],
+    [
+     380.0,
+     2879.0,
+     1566.9
+    ],
+    [
+     380.0,
+     2918.7,
+     1561.4
+    ],
+    [
+     380.0,
+     2959.0,
+     1544.6
+    ],
+    [
+     380.0,
+     3000.9,
+     1515.7
+    ],
+    [
+     380.0,
+     3045.2,
+     1472.8
+    ],
+    [
+     380.0,
+     3092.9,
+     1413.5
+    ],
+    [
+     380.0,
+     3145.6,
+     1333.5
+    ],
+    [
+     207.1,
+     3333.6,
+     750.0
+    ],
+    [
+     271.7,
+     3372.5,
+     750.0
+    ],
+    [
+     340.7,
+     3402.3,
+     750.0
+    ],
+    [
+     412.6,
+     3422.7,
+     750.0
+    ],
+    [
+     486.1,
+     3433.4,
+     750.0
+    ],
+    [
+     560.0,
+     3434.6,
+     750.0
+    ],
+    [
+     632.9,
+     3426.3,
+     750.0
+    ],
+    [
+     700.0,
+     3425.3,
+     697.3
+    ],
+    [
+     749.4,
+     3606.2,
+     0.0
+    ],
+    [
+     840.5,
+     3556.7,
+     0.0
+    ],
+    [
+     924.1,
+     3496.6,
+     0.0
+    ],
+    [
+     998.9,
+     3426.8,
+     0.0
+    ],
+    [
+     1063.9,
+     3348.7,
+     0.0
+    ],
+    [
+     1118.3,
+     3263.4,
+     0.0
+    ],
+    [
+     1161.3,
+     3172.4,
+     0.0
+    ],
+    [
+     1192.4,
+     3077.0,
+     0.0
+    ],
+    [
+     1211.2,
+     2978.8,
+     0.0
+    ],
+    [
+     1217.5,
+     2879.0,
+     0.0
+    ],
+    [
+     1211.2,
+     2779.2,
+     0.0
+    ],
+    [
+     1192.4,
+     2681.0,
+     0.0
+    ],
+    [
+     1161.3,
+     2585.6,
+     0.0
+    ],
+    [
+     1118.3,
+     2494.6,
+     0.0
+    ],
+    [
+     1063.9,
+     2409.3,
+     0.0
+    ],
+    [
+     998.9,
+     2331.2,
+     0.0
+    ],
+    [
+     924.1,
+     2261.4,
+     0.0
+    ],
+    [
+     840.5,
+     2201.3,
+     0.0
+    ],
+    [
+     749.4,
+     2151.8,
+     0.0
+    ],
+    [
+     700.0,
+     2332.7,
+     697.3
+    ],
+    [
+     632.9,
+     2331.7,
+     750.0
+    ]
+   ],
+   "ray_surf": [
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "nichos suspensos oeste 0,28",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "bancada 0,60 × 2,77",
+    "bancada 0,60 × 2,77"
+   ]
+  },
+  {
+   "id": "K3b",
+   "circ": "K1D",
+   "src": [
+    1420,
+    2879,
+    2440
+   ],
+   "tgt": [
+    1890,
+    2879,
+    1500
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "nichos de livros · linha leste",
+   "center": [
+    1890.0,
+    2879.0,
+    1500.0
+   ],
+   "center_surf": "nichos de livros leste 0,25",
+   "dist": 1051,
+   "lux": 395,
+   "cd": 976,
+   "surfs": [
+    "nichos de livros leste 0,25",
+    "parede cozinha|banho",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     1890.0,
+     2537.5,
+     1500.0
+    ],
+    [
+     1890.0,
+     2509.1,
+     1391.1
+    ],
+    [
+     1890.0,
+     2482.5,
+     1262.4
+    ],
+    [
+     1890.0,
+     2459.1,
+     1111.1
+    ],
+    [
+     2140.0,
+     2207.9,
+     133.7
+    ],
+    [
+     2091.0,
+     2239.1,
+     0.0
+    ],
+    [
+     2011.5,
+     2316.8,
+     0.0
+    ],
+    [
+     1943.5,
+     2401.0,
+     0.0
+    ],
+    [
+     1887.6,
+     2490.5,
+     0.0
+    ],
+    [
+     1843.9,
+     2584.1,
+     0.0
+    ],
+    [
+     1812.6,
+     2680.7,
+     0.0
+    ],
+    [
+     1793.8,
+     2779.4,
+     0.0
+    ],
+    [
+     1787.5,
+     2879.0,
+     0.0
+    ],
+    [
+     1793.8,
+     2978.6,
+     0.0
+    ],
+    [
+     1812.6,
+     3077.3,
+     0.0
+    ],
+    [
+     1843.9,
+     3173.9,
+     0.0
+    ],
+    [
+     1887.6,
+     3267.5,
+     0.0
+    ],
+    [
+     1943.5,
+     3357.0,
+     0.0
+    ],
+    [
+     2011.5,
+     3441.2,
+     0.0
+    ],
+    [
+     2091.0,
+     3518.9,
+     0.0
+    ],
+    [
+     2140.0,
+     3550.1,
+     133.7
+    ],
+    [
+     1890.0,
+     3298.9,
+     1111.1
+    ],
+    [
+     1890.0,
+     3275.5,
+     1262.4
+    ],
+    [
+     1890.0,
+     3248.9,
+     1391.1
+    ],
+    [
+     1890.0,
+     3220.5,
+     1500.0
+    ],
+    [
+     1890.0,
+     3191.1,
+     1591.9
+    ],
+    [
+     1890.0,
+     3161.4,
+     1669.2
+    ],
+    [
+     1890.0,
+     3131.7,
+     1734.0
+    ],
+    [
+     1890.0,
+     3102.2,
+     1788.2
+    ],
+    [
+     1890.0,
+     3073.1,
+     1833.1
+    ],
+    [
+     1890.0,
+     3044.4,
+     1869.9
+    ],
+    [
+     1890.0,
+     3016.2,
+     1899.7
+    ],
+    [
+     1890.0,
+     2988.3,
+     1923.1
+    ],
+    [
+     1890.0,
+     2960.7,
+     1940.8
+    ],
+    [
+     1890.0,
+     2933.3,
+     1953.1
+    ],
+    [
+     1890.0,
+     2906.1,
+     1960.4
+    ],
+    [
+     1890.0,
+     2879.0,
+     1962.8
+    ],
+    [
+     1890.0,
+     2851.9,
+     1960.4
+    ],
+    [
+     1890.0,
+     2824.7,
+     1953.1
+    ],
+    [
+     1890.0,
+     2797.3,
+     1940.8
+    ],
+    [
+     1890.0,
+     2769.7,
+     1923.1
+    ],
+    [
+     1890.0,
+     2741.8,
+     1899.7
+    ],
+    [
+     1890.0,
+     2713.6,
+     1869.9
+    ],
+    [
+     1890.0,
+     2684.9,
+     1833.1
+    ],
+    [
+     1890.0,
+     2655.8,
+     1788.2
+    ],
+    [
+     1890.0,
+     2626.3,
+     1734.0
+    ],
+    [
+     1890.0,
+     2596.6,
+     1669.2
+    ],
+    [
+     1890.0,
+     2566.9,
+     1591.9
+    ]
+   ],
+   "ray_surf": [
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "parede cozinha|banho",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede cozinha|banho",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25",
+    "nichos de livros leste 0,25"
+   ]
+  },
+  {
+   "id": "K4a",
+   "circ": "K2D",
+   "src": [
+    820,
+    2010,
+    2300
+   ],
+   "tgt": [
+    820,
+    2010,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "passagem junto à torre do aquecedor",
+   "center": [
+    820.0,
+    2010.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2300,
+   "lux": 184,
+   "cd": 976,
+   "surfs": [
+    "bancada 0,60 × 2,77",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "torre técnica do aquecedor AT-A"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     820.0,
+     1408.9,
+     450.0
+    ],
+    [
+     741.5,
+     1414.0,
+     450.0
+    ],
+    [
+     664.4,
+     1429.4,
+     450.0
+    ],
+    [
+     700.0,
+     1720.3,
+     1334.9
+    ],
+    [
+     700.0,
+     1802.2,
+     1561.4
+    ],
+    [
+     700.0,
+     1853.6,
+     1693.3
+    ],
+    [
+     700.0,
+     1890.0,
+     1777.7
+    ],
+    [
+     700.0,
+     1917.9,
+     1834.5
+    ],
+    [
+     700.0,
+     1940.7,
+     1873.5
+    ],
+    [
+     700.0,
+     1960.3,
+     1900.2
+    ],
+    [
+     700.0,
+     1977.8,
+     1917.6
+    ],
+    [
+     700.0,
+     1994.2,
+     1927.5
+    ],
+    [
+     700.0,
+     2010.0,
+     1930.7
+    ],
+    [
+     700.0,
+     2025.8,
+     1927.5
+    ],
+    [
+     700.0,
+     2042.2,
+     1917.6
+    ],
+    [
+     700.0,
+     2059.7,
+     1900.2
+    ],
+    [
+     700.0,
+     2079.3,
+     1873.5
+    ],
+    [
+     700.0,
+     2102.1,
+     1834.5
+    ],
+    [
+     700.0,
+     2130.0,
+     1777.7
+    ],
+    [
+     700.0,
+     2166.4,
+     1693.3
+    ],
+    [
+     700.0,
+     2217.8,
+     1561.4
+    ],
+    [
+     700.0,
+     2299.7,
+     1334.9
+    ],
+    [
+     689.7,
+     2496.5,
+     750.0
+    ],
+    [
+     722.5,
+     2750.9,
+     0.0
+    ],
+    [
+     820.0,
+     2757.3,
+     0.0
+    ],
+    [
+     917.5,
+     2750.9,
+     0.0
+    ],
+    [
+     1013.4,
+     2731.9,
+     0.0
+    ],
+    [
+     1106.0,
+     2700.4,
+     0.0
+    ],
+    [
+     1193.7,
+     2657.2,
+     0.0
+    ],
+    [
+     1274.9,
+     2602.9,
+     0.0
+    ],
+    [
+     1348.4,
+     2538.4,
+     0.0
+    ],
+    [
+     1412.9,
+     2464.9,
+     0.0
+    ],
+    [
+     1467.2,
+     2383.7,
+     0.0
+    ],
+    [
+     1510.4,
+     2296.0,
+     0.0
+    ],
+    [
+     1541.9,
+     2203.4,
+     0.0
+    ],
+    [
+     1560.9,
+     2107.5,
+     0.0
+    ],
+    [
+     1567.3,
+     2010.0,
+     0.0
+    ],
+    [
+     1560.9,
+     1912.5,
+     0.0
+    ],
+    [
+     1541.9,
+     1816.6,
+     0.0
+    ],
+    [
+     1510.4,
+     1724.0,
+     0.0
+    ],
+    [
+     1467.2,
+     1636.3,
+     0.0
+    ],
+    [
+     1412.9,
+     1555.1,
+     0.0
+    ],
+    [
+     1300.0,
+     1530.0,
+     210.8
+    ],
+    [
+     1188.3,
+     1530.0,
+     437.9
+    ],
+    [
+     1120.6,
+     1489.4,
+     450.0
+    ],
+    [
+     1050.0,
+     1454.7,
+     450.0
+    ],
+    [
+     975.6,
+     1429.4,
+     450.0
+    ],
+    [
+     898.5,
+     1414.0,
+     450.0
+    ]
+   ],
+   "ray_surf": [
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "bancada 0,60 × 2,77",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40"
+   ]
+  },
+  {
+   "id": "K4b",
+   "circ": "K2D",
+   "src": [
+    1420,
+    2010,
+    2300
+   ],
+   "tgt": [
+    1420,
+    2010,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "MaxQuintal · piso",
+   "center": [
+    1420.0,
+    2010.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2300,
+   "lux": 184,
+   "cd": 976,
+   "surfs": [
+    "parede cozinha|banho",
+    "parede nova drywall acústico (fecha vão da base)",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "torre técnica do aquecedor AT-A"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     1420.0,
+     1408.9,
+     450.0
+    ],
+    [
+     1341.5,
+     1414.0,
+     450.0
+    ],
+    [
+     1264.4,
+     1429.4,
+     450.0
+    ],
+    [
+     1190.0,
+     1454.7,
+     450.0
+    ],
+    [
+     1119.4,
+     1489.4,
+     450.0
+    ],
+    [
+     1051.7,
+     1530.0,
+     437.9
+    ],
+    [
+     940.0,
+     1530.0,
+     210.8
+    ],
+    [
+     827.1,
+     1555.1,
+     0.0
+    ],
+    [
+     772.8,
+     1636.3,
+     0.0
+    ],
+    [
+     729.6,
+     1724.0,
+     0.0
+    ],
+    [
+     700.0,
+     1817.1,
+     5.9
+    ],
+    [
+     700.0,
+     1915.2,
+     64.9
+    ],
+    [
+     700.0,
+     2010.0,
+     84.1
+    ],
+    [
+     700.0,
+     2104.8,
+     64.9
+    ],
+    [
+     700.0,
+     2202.9,
+     5.9
+    ],
+    [
+     729.6,
+     2296.0,
+     0.0
+    ],
+    [
+     772.8,
+     2383.7,
+     0.0
+    ],
+    [
+     827.1,
+     2464.9,
+     0.0
+    ],
+    [
+     891.6,
+     2538.4,
+     0.0
+    ],
+    [
+     965.1,
+     2602.9,
+     0.0
+    ],
+    [
+     1046.3,
+     2657.2,
+     0.0
+    ],
+    [
+     1134.0,
+     2700.4,
+     0.0
+    ],
+    [
+     1226.6,
+     2731.9,
+     0.0
+    ],
+    [
+     1322.5,
+     2750.9,
+     0.0
+    ],
+    [
+     1420.0,
+     2757.3,
+     0.0
+    ],
+    [
+     1517.5,
+     2750.9,
+     0.0
+    ],
+    [
+     1613.4,
+     2731.9,
+     0.0
+    ],
+    [
+     1706.0,
+     2700.4,
+     0.0
+    ],
+    [
+     1793.7,
+     2657.2,
+     0.0
+    ],
+    [
+     1874.9,
+     2602.9,
+     0.0
+    ],
+    [
+     1948.4,
+     2538.4,
+     0.0
+    ],
+    [
+     2012.9,
+     2464.9,
+     0.0
+    ],
+    [
+     2067.2,
+     2383.7,
+     0.0
+    ],
+    [
+     2110.4,
+     2296.0,
+     0.0
+    ],
+    [
+     2140.0,
+     2202.9,
+     5.9
+    ],
+    [
+     2140.0,
+     2104.8,
+     64.9
+    ],
+    [
+     2140.0,
+     2010.0,
+     84.1
+    ],
+    [
+     2140.0,
+     1915.2,
+     64.9
+    ],
+    [
+     2140.0,
+     1817.1,
+     5.9
+    ],
+    [
+     2110.4,
+     1724.0,
+     0.0
+    ],
+    [
+     2067.2,
+     1636.3,
+     0.0
+    ],
+    [
+     2012.9,
+     1555.1,
+     0.0
+    ],
+    [
+     1900.0,
+     1530.0,
+     210.8
+    ],
+    [
+     1788.3,
+     1530.0,
+     437.9
+    ],
+    [
+     1720.6,
+     1489.4,
+     450.0
+    ],
+    [
+     1650.0,
+     1454.7,
+     450.0
+    ],
+    [
+     1575.6,
+     1429.4,
+     450.0
+    ],
+    [
+     1498.5,
+     1414.0,
+     450.0
+    ]
+   ],
+   "ray_surf": [
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "piso",
+    "piso",
+    "piso",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede cozinha|banho",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "piso",
+    "piso",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40"
+   ]
+  },
+  {
+   "id": "K5a",
+   "circ": "K2D",
+   "src": [
+    820,
+    1142,
+    2300
+   ],
+   "tgt": [
+    820,
+    1142,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "centro do MaxQuintal · sofá-cama",
+   "center": [
+    820.0,
+    1142.0,
+    450.0
+   ],
+   "center_surf": "sofá-cama aberto 2,00 × 1,40",
+   "dist": 1850,
+   "lux": 285,
+   "cd": 976,
+   "surfs": [
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "torre técnica do aquecedor AT-A"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     820.0,
+     540.9,
+     450.0
+    ],
+    [
+     741.5,
+     546.0,
+     450.0
+    ],
+    [
+     664.4,
+     561.4,
+     450.0
+    ],
+    [
+     590.0,
+     586.7,
+     450.0
+    ],
+    [
+     519.4,
+     621.4,
+     450.0
+    ],
+    [
+     454.1,
+     665.1,
+     450.0
+    ],
+    [
+     395.0,
+     717.0,
+     450.0
+    ],
+    [
+     343.1,
+     776.1,
+     450.0
+    ],
+    [
+     299.4,
+     841.4,
+     450.0
+    ],
+    [
+     264.7,
+     912.0,
+     450.0
+    ],
+    [
+     239.4,
+     986.4,
+     450.0
+    ],
+    [
+     224.0,
+     1063.5,
+     450.0
+    ],
+    [
+     218.9,
+     1142.0,
+     450.0
+    ],
+    [
+     224.0,
+     1220.5,
+     450.0
+    ],
+    [
+     239.4,
+     1297.6,
+     450.0
+    ],
+    [
+     264.7,
+     1372.0,
+     450.0
+    ],
+    [
+     299.4,
+     1442.6,
+     450.0
+    ],
+    [
+     343.1,
+     1507.9,
+     450.0
+    ],
+    [
+     291.6,
+     1670.4,
+     0.0
+    ],
+    [
+     391.8,
+     1700.0,
+     135.3
+    ],
+    [
+     497.8,
+     1700.0,
+     317.0
+    ],
+    [
+     588.9,
+     1700.0,
+     441.2
+    ],
+    [
+     670.5,
+     1700.0,
+     522.1
+    ],
+    [
+     722.5,
+     1882.9,
+     0.0
+    ],
+    [
+     820.0,
+     1889.3,
+     0.0
+    ],
+    [
+     917.5,
+     1882.9,
+     0.0
+    ],
+    [
+     1013.4,
+     1863.9,
+     0.0
+    ],
+    [
+     1106.0,
+     1832.4,
+     0.0
+    ],
+    [
+     1193.7,
+     1789.2,
+     0.0
+    ],
+    [
+     1274.9,
+     1734.9,
+     0.0
+    ],
+    [
+     1348.4,
+     1670.4,
+     0.0
+    ],
+    [
+     1296.9,
+     1507.9,
+     450.0
+    ],
+    [
+     1340.6,
+     1442.6,
+     450.0
+    ],
+    [
+     1375.3,
+     1372.0,
+     450.0
+    ],
+    [
+     1400.6,
+     1297.6,
+     450.0
+    ],
+    [
+     1416.0,
+     1220.5,
+     450.0
+    ],
+    [
+     1421.1,
+     1142.0,
+     450.0
+    ],
+    [
+     1416.0,
+     1063.5,
+     450.0
+    ],
+    [
+     1400.6,
+     986.4,
+     450.0
+    ],
+    [
+     1375.3,
+     912.0,
+     450.0
+    ],
+    [
+     1340.6,
+     841.4,
+     450.0
+    ],
+    [
+     1296.9,
+     776.1,
+     450.0
+    ],
+    [
+     1245.0,
+     717.0,
+     450.0
+    ],
+    [
+     1185.9,
+     665.1,
+     450.0
+    ],
+    [
+     1120.6,
+     621.4,
+     450.0
+    ],
+    [
+     1050.0,
+     586.7,
+     450.0
+    ],
+    [
+     975.6,
+     561.4,
+     450.0
+    ],
+    [
+     898.5,
+     546.0,
+     450.0
+    ]
+   ],
+   "ray_surf": [
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "piso",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "torre técnica do aquecedor AT-A",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40"
+   ]
+  },
+  {
+   "id": "K5b",
+   "circ": "K2D",
+   "src": [
+    1420,
+    1142,
+    2300
+   ],
+   "tgt": [
+    1890,
+    1375,
+    1250
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "nicho +1,10 (desvia do rosto de quem deita)",
+   "center": [
+    1890.0,
+    1375.0,
+    1250.0
+   ],
+   "center_surf": "nicho +1,10",
+   "dist": 1174,
+   "lux": 284,
+   "cd": 976,
+   "surfs": [
+    "nicho +1,10",
+    "parede cozinha|banho",
+    "parede nova drywall acústico (fecha vão da base)",
+    "piso",
+    "sofá-cama aberto 2,00 × 1,40"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2140.0,
+     1019.6,
+     1117.6
+    ],
+    [
+     2140.0,
+     990.9,
+     1009.1
+    ],
+    [
+     2140.0,
+     965.1,
+     879.3
+    ],
+    [
+     2140.0,
+     943.2,
+     724.1
+    ],
+    [
+     2140.0,
+     926.7,
+     537.9
+    ],
+    [
+     2090.7,
+     933.0,
+     450.0
+    ],
+    [
+     2010.5,
+     959.0,
+     450.0
+    ],
+    [
+     1936.1,
+     993.4,
+     450.0
+    ],
+    [
+     1867.9,
+     1035.3,
+     450.0
+    ],
+    [
+     1806.7,
+     1084.2,
+     450.0
+    ],
+    [
+     1752.9,
+     1139.3,
+     450.0
+    ],
+    [
+     1706.9,
+     1199.9,
+     450.0
+    ],
+    [
+     1669.1,
+     1265.5,
+     450.0
+    ],
+    [
+     1639.8,
+     1335.3,
+     450.0
+    ],
+    [
+     1619.4,
+     1408.6,
+     450.0
+    ],
+    [
+     1608.1,
+     1484.8,
+     450.0
+    ],
+    [
+     1651.6,
+     1665.6,
+     0.0
+    ],
+    [
+     1661.4,
+     1764.5,
+     0.0
+    ],
+    [
+     1683.5,
+     1864.0,
+     0.0
+    ],
+    [
+     1718.1,
+     1963.0,
+     0.0
+    ],
+    [
+     1765.4,
+     2060.1,
+     0.0
+    ],
+    [
+     1825.3,
+     2154.0,
+     0.0
+    ],
+    [
+     1897.8,
+     2243.2,
+     0.0
+    ],
+    [
+     1982.3,
+     2326.0,
+     0.0
+    ],
+    [
+     2078.5,
+     2400.8,
+     0.0
+    ],
+    [
+     2140.0,
+     2387.5,
+     136.0
+    ],
+    [
+     2140.0,
+     2266.9,
+     421.3
+    ],
+    [
+     2140.0,
+     2156.7,
+     652.9
+    ],
+    [
+     2140.0,
+     2056.4,
+     841.1
+    ],
+    [
+     2140.0,
+     1965.0,
+     994.1
+    ],
+    [
+     2140.0,
+     1881.6,
+     1118.4
+    ],
+    [
+     2140.0,
+     1805.1,
+     1219.2
+    ],
+    [
+     2140.0,
+     1734.7,
+     1300.5
+    ],
+    [
+     2113.3,
+     1650.0,
+     1400.0
+    ],
+    [
+     2140.0,
+     1608.9,
+     1416.4
+    ],
+    [
+     2140.0,
+     1552.2,
+     1455.3
+    ],
+    [
+     2140.0,
+     1498.9,
+     1483.6
+    ],
+    [
+     2140.0,
+     1448.6,
+     1502.3
+    ],
+    [
+     2140.0,
+     1400.9,
+     1512.1
+    ],
+    [
+     2140.0,
+     1355.4,
+     1513.7
+    ],
+    [
+     2140.0,
+     1311.9,
+     1507.1
+    ],
+    [
+     2140.0,
+     1270.2,
+     1492.5
+    ],
+    [
+     2140.0,
+     1230.0,
+     1469.6
+    ],
+    [
+     2140.0,
+     1191.3,
+     1438.1
+    ],
+    [
+     2137.9,
+     1154.0,
+     1400.0
+    ],
+    [
+     2099.5,
+     1119.4,
+     1400.0
+    ],
+    [
+     2140.0,
+     1083.6,
+     1283.9
+    ],
+    [
+     2140.0,
+     1050.7,
+     1208.3
+    ]
+   ],
+   "ray_surf": [
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "sofá-cama aberto 2,00 × 1,40",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "nicho +1,10",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)",
+    "nicho +1,10",
+    "nicho +1,10",
+    "parede nova drywall acústico (fecha vão da base)",
+    "parede nova drywall acústico (fecha vão da base)"
+   ]
+  },
+  {
+   "id": "B1a",
+   "circ": "B1",
+   "src": [
+    2956,
+    2744,
+    2310
+   ],
+   "tgt": [
+    2956,
+    2744,
+    0
+   ],
+   "ang": 36,
+   "lm": 450,
+   "func": "box · versão IP65 (Tiny)",
+   "center": [
+    2956.0,
+    2744.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2310,
+   "lux": 165,
+   "cd": 878,
+   "surfs": [
+    "parede banho leste (P02)",
+    "parede banho|quarto",
+    "parede cozinha|banho",
+    "piso",
+    "vidro do box"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2956.0,
+     2284.0,
+     894.3
+    ],
+    [
+     2895.4,
+     2284.0,
+     882.0
+    ],
+    [
+     2832.7,
+     2284.0,
+     844.3
+    ],
+    [
+     2765.5,
+     2284.0,
+     777.6
+    ],
+    [
+     2690.4,
+     2284.0,
+     675.3
+    ],
+    [
+     2603.0,
+     2284.0,
+     525.5
+    ],
+    [
+     2496.0,
+     2284.0,
+     307.8
+    ],
+    [
+     2360.5,
+     2287.1,
+     0.0
+    ],
+    [
+     2306.0,
+     2368.7,
+     0.0
+    ],
+    [
+     2262.6,
+     2456.8,
+     0.0
+    ],
+    [
+     2240.0,
+     2552.1,
+     28.6
+    ],
+    [
+     2240.0,
+     2649.7,
+     87.4
+    ],
+    [
+     2240.0,
+     2744.0,
+     106.4
+    ],
+    [
+     2240.0,
+     2838.3,
+     87.4
+    ],
+    [
+     2240.0,
+     2935.9,
+     28.6
+    ],
+    [
+     2262.6,
+     3031.2,
+     0.0
+    ],
+    [
+     2306.0,
+     3119.3,
+     0.0
+    ],
+    [
+     2366.9,
+     3196.0,
+     24.8
+    ],
+    [
+     2504.0,
+     3196.0,
+     342.7
+    ],
+    [
+     2609.2,
+     3196.0,
+     556.5
+    ],
+    [
+     2695.0,
+     3196.0,
+     703.7
+    ],
+    [
+     2768.8,
+     3196.0,
+     804.3
+    ],
+    [
+     2834.9,
+     3196.0,
+     869.8
+    ],
+    [
+     2896.5,
+     3196.0,
+     906.9
+    ],
+    [
+     2956.0,
+     3196.0,
+     918.9
+    ],
+    [
+     3015.5,
+     3196.0,
+     906.9
+    ],
+    [
+     3077.1,
+     3196.0,
+     869.8
+    ],
+    [
+     3143.2,
+     3196.0,
+     804.3
+    ],
+    [
+     3217.0,
+     3196.0,
+     703.7
+    ],
+    [
+     3302.8,
+     3196.0,
+     556.5
+    ],
+    [
+     3408.0,
+     3196.0,
+     342.7
+    ],
+    [
+     3545.1,
+     3196.0,
+     24.8
+    ],
+    [
+     3606.0,
+     3119.3,
+     0.0
+    ],
+    [
+     3649.4,
+     3031.2,
+     0.0
+    ],
+    [
+     3672.0,
+     2935.9,
+     28.6
+    ],
+    [
+     3672.0,
+     2838.3,
+     87.4
+    ],
+    [
+     3672.0,
+     2744.0,
+     106.4
+    ],
+    [
+     3672.0,
+     2649.7,
+     87.4
+    ],
+    [
+     3672.0,
+     2552.1,
+     28.6
+    ],
+    [
+     3649.4,
+     2456.8,
+     0.0
+    ],
+    [
+     3606.0,
+     2368.7,
+     0.0
+    ],
+    [
+     3551.5,
+     2287.1,
+     0.0
+    ],
+    [
+     3416.0,
+     2284.0,
+     307.8
+    ],
+    [
+     3309.0,
+     2284.0,
+     525.5
+    ],
+    [
+     3221.6,
+     2284.0,
+     675.3
+    ],
+    [
+     3146.5,
+     2284.0,
+     777.6
+    ],
+    [
+     3079.3,
+     2284.0,
+     844.3
+    ],
+    [
+     3016.6,
+     2284.0,
+     882.0
+    ]
+   ],
+   "ray_surf": [
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "piso",
+    "piso",
+    "piso",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "parede cozinha|banho",
+    "piso",
+    "piso",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "piso",
+    "piso",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "piso",
+    "piso",
+    "piso",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto",
+    "parede banho|quarto"
+   ]
+  },
+  {
+   "id": "B1b",
+   "circ": "B1",
+   "src": [
+    2800,
+    3650,
+    2310
+   ],
+   "tgt": [
+    2800,
+    3650,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "frente da bancada · sul",
+   "center": [
+    2800.0,
+    3650.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2310,
+   "lux": 183,
+   "cd": 976,
+   "surfs": [
+    "bacia",
+    "bancada Linho",
+    "piso",
+    "vidro do box"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2800.0,
+     3212.0,
+     962.0
+    ],
+    [
+     2742.3,
+     3212.0,
+     950.3
+    ],
+    [
+     2682.6,
+     3212.0,
+     914.4
+    ],
+    [
+     2622.2,
+     3220.7,
+     880.0
+    ],
+    [
+     2567.7,
+     3247.6,
+     880.0
+    ],
+    [
+     2517.1,
+     3281.4,
+     880.0
+    ],
+    [
+     2471.5,
+     3321.5,
+     880.0
+    ],
+    [
+     2431.4,
+     3367.1,
+     880.0
+    ],
+    [
+     2397.6,
+     3417.7,
+     880.0
+    ],
+    [
+     2370.7,
+     3472.2,
+     880.0
+    ],
+    [
+     2351.2,
+     3529.7,
+     880.0
+    ],
+    [
+     2339.3,
+     3589.4,
+     880.0
+    ],
+    [
+     2335.4,
+     3650.0,
+     880.0
+    ],
+    [
+     2339.3,
+     3710.6,
+     880.0
+    ],
+    [
+     2351.2,
+     3770.3,
+     880.0
+    ],
+    [
+     2370.7,
+     3827.8,
+     880.0
+    ],
+    [
+     2397.6,
+     3882.3,
+     880.0
+    ],
+    [
+     2431.4,
+     3932.9,
+     880.0
+    ],
+    [
+     2471.5,
+     3978.5,
+     880.0
+    ],
+    [
+     2517.1,
+     4018.6,
+     880.0
+    ],
+    [
+     2567.7,
+     4052.4,
+     880.0
+    ],
+    [
+     2622.2,
+     4079.3,
+     880.0
+    ],
+    [
+     2605.7,
+     4375.0,
+     0.0
+    ],
+    [
+     2702.0,
+     4394.1,
+     0.0
+    ],
+    [
+     2800.0,
+     4400.6,
+     0.0
+    ],
+    [
+     2898.0,
+     4394.1,
+     0.0
+    ],
+    [
+     2994.3,
+     4375.0,
+     0.0
+    ],
+    [
+     3035.0,
+     4217.4,
+     420.0
+    ],
+    [
+     3114.1,
+     4194.0,
+     376.7
+    ],
+    [
+     3217.4,
+     4194.0,
+     199.6
+    ],
+    [
+     3330.7,
+     4180.7,
+     0.0
+    ],
+    [
+     3395.5,
+     4106.9,
+     0.0
+    ],
+    [
+     3450.0,
+     4025.3,
+     0.0
+    ],
+    [
+     3493.4,
+     3937.2,
+     0.0
+    ],
+    [
+     3525.0,
+     3844.3,
+     0.0
+    ],
+    [
+     3544.1,
+     3748.0,
+     0.0
+    ],
+    [
+     3550.6,
+     3650.0,
+     0.0
+    ],
+    [
+     3544.1,
+     3552.0,
+     0.0
+    ],
+    [
+     3525.0,
+     3455.7,
+     0.0
+    ],
+    [
+     3493.4,
+     3362.8,
+     0.0
+    ],
+    [
+     3450.0,
+     3274.7,
+     0.0
+    ],
+    [
+     3370.8,
+     3212.0,
+     95.6
+    ],
+    [
+     3238.0,
+     3212.0,
+     403.6
+    ],
+    [
+     3136.1,
+     3212.0,
+     610.9
+    ],
+    [
+     3052.9,
+     3212.0,
+     753.4
+    ],
+    [
+     2981.4,
+     3212.0,
+     850.9
+    ],
+    [
+     2917.4,
+     3212.0,
+     914.4
+    ],
+    [
+     2857.7,
+     3212.0,
+     950.3
+    ]
+   ],
+   "ray_surf": [
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "bacia",
+    "bacia",
+    "bacia",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box",
+    "vidro do box"
+   ]
+  },
+  {
+   "id": "B1c",
+   "circ": "B1",
+   "src": [
+    2800,
+    4400,
+    2310
+   ],
+   "tgt": [
+    2800,
+    4400,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "frente da bancada · norte",
+   "center": [
+    2800.0,
+    4400.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2310,
+   "lux": 183,
+   "cd": 976,
+   "surfs": [
+    "bacia",
+    "bancada Linho",
+    "caixa acoplada / parede",
+    "parede concreto 22 cm (buffet)",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     2800.0,
+     3649.4,
+     0.0
+    ],
+    [
+     2702.0,
+     3655.9,
+     0.0
+    ],
+    [
+     2605.7,
+     3675.0,
+     0.0
+    ],
+    [
+     2622.2,
+     3970.7,
+     880.0
+    ],
+    [
+     2567.7,
+     3997.6,
+     880.0
+    ],
+    [
+     2517.1,
+     4031.4,
+     880.0
+    ],
+    [
+     2471.5,
+     4071.5,
+     880.0
+    ],
+    [
+     2431.4,
+     4117.1,
+     880.0
+    ],
+    [
+     2397.6,
+     4167.7,
+     880.0
+    ],
+    [
+     2370.7,
+     4222.2,
+     880.0
+    ],
+    [
+     2351.2,
+     4279.7,
+     880.0
+    ],
+    [
+     2339.3,
+     4339.4,
+     880.0
+    ],
+    [
+     2335.4,
+     4400.0,
+     880.0
+    ],
+    [
+     2339.3,
+     4460.6,
+     880.0
+    ],
+    [
+     2351.2,
+     4520.3,
+     880.0
+    ],
+    [
+     2370.7,
+     4577.8,
+     880.0
+    ],
+    [
+     2397.6,
+     4632.3,
+     880.0
+    ],
+    [
+     2431.4,
+     4682.9,
+     880.0
+    ],
+    [
+     2471.5,
+     4728.5,
+     880.0
+    ],
+    [
+     2517.1,
+     4768.6,
+     880.0
+    ],
+    [
+     2567.7,
+     4802.4,
+     880.0
+    ],
+    [
+     2622.2,
+     4829.3,
+     880.0
+    ],
+    [
+     2659.9,
+     4923.0,
+     643.6
+    ],
+    [
+     2731.1,
+     4923.0,
+     686.5
+    ],
+    [
+     2800.0,
+     4923.0,
+     700.4
+    ],
+    [
+     2868.9,
+     4923.0,
+     686.5
+    ],
+    [
+     2940.1,
+     4923.0,
+     643.6
+    ],
+    [
+     3016.6,
+     4923.0,
+     567.8
+    ],
+    [
+     3045.3,
+     4824.9,
+     800.0
+    ],
+    [
+     3098.7,
+     4789.2,
+     800.0
+    ],
+    [
+     3146.9,
+     4746.9,
+     800.0
+    ],
+    [
+     3189.2,
+     4698.7,
+     800.0
+    ],
+    [
+     3265.9,
+     4669.0,
+     654.2
+    ],
+    [
+     3367.4,
+     4635.0,
+     420.0
+    ],
+    [
+     3393.2,
+     4558.9,
+     420.0
+    ],
+    [
+     3408.8,
+     4480.2,
+     420.0
+    ],
+    [
+     3414.1,
+     4400.0,
+     420.0
+    ],
+    [
+     3408.8,
+     4319.8,
+     420.0
+    ],
+    [
+     3393.2,
+     4241.1,
+     420.0
+    ],
+    [
+     3493.4,
+     4112.8,
+     0.0
+    ],
+    [
+     3450.0,
+     4024.7,
+     0.0
+    ],
+    [
+     3395.5,
+     3943.1,
+     0.0
+    ],
+    [
+     3330.7,
+     3869.3,
+     0.0
+    ],
+    [
+     3256.9,
+     3804.5,
+     0.0
+    ],
+    [
+     3175.3,
+     3750.0,
+     0.0
+    ],
+    [
+     3087.2,
+     3706.6,
+     0.0
+    ],
+    [
+     2994.3,
+     3675.0,
+     0.0
+    ],
+    [
+     2898.0,
+     3655.9,
+     0.0
+    ]
+   ],
+   "ray_surf": [
+    "piso",
+    "piso",
+    "piso",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "bancada Linho",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "parede concreto 22 cm (buffet)",
+    "caixa acoplada / parede",
+    "caixa acoplada / parede",
+    "caixa acoplada / parede",
+    "caixa acoplada / parede",
+    "caixa acoplada / parede",
+    "bacia",
+    "bacia",
+    "bacia",
+    "bacia",
+    "bacia",
+    "bacia",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso"
+   ]
+  },
+  {
+   "id": "B1d",
+   "circ": "B1",
+   "src": [
+    3350,
+    4025,
+    2310
+   ],
+   "tgt": [
+    3350,
+    4025,
+    0
+   ],
+   "ang": 36,
+   "lm": 500,
+   "func": "bacia e porta P02",
+   "center": [
+    3350.0,
+    4025.0,
+    0.0
+   ],
+   "center_surf": "piso",
+   "dist": 2310,
+   "lux": 183,
+   "cd": 976,
+   "surfs": [
+    "bacia",
+    "parede banho leste (P02)",
+    "piso"
+   ],
+   "hits_glass": 0,
+   "rays": [
+    [
+     3350.0,
+     3274.4,
+     0.0
+    ],
+    [
+     3252.0,
+     3280.9,
+     0.0
+    ],
+    [
+     3155.7,
+     3300.0,
+     0.0
+    ],
+    [
+     3062.8,
+     3331.6,
+     0.0
+    ],
+    [
+     2974.7,
+     3375.0,
+     0.0
+    ],
+    [
+     2893.1,
+     3429.5,
+     0.0
+    ],
+    [
+     2819.3,
+     3494.3,
+     0.0
+    ],
+    [
+     2754.5,
+     3568.1,
+     0.0
+    ],
+    [
+     2700.0,
+     3649.7,
+     0.0
+    ],
+    [
+     2656.6,
+     3737.8,
+     0.0
+    ],
+    [
+     2625.0,
+     3830.7,
+     0.0
+    ],
+    [
+     2605.9,
+     3927.0,
+     0.0
+    ],
+    [
+     2599.4,
+     4025.0,
+     0.0
+    ],
+    [
+     2605.9,
+     4123.0,
+     0.0
+    ],
+    [
+     2625.0,
+     4219.3,
+     0.0
+    ],
+    [
+     2656.6,
+     4312.2,
+     0.0
+    ],
+    [
+     2700.0,
+     4400.3,
+     0.0
+    ],
+    [
+     2754.5,
+     4481.9,
+     0.0
+    ],
+    [
+     2819.3,
+     4555.7,
+     0.0
+    ],
+    [
+     2893.1,
+     4620.5,
+     0.0
+    ],
+    [
+     3043.0,
+     4556.8,
+     420.0
+    ],
+    [
+     3115.0,
+     4592.4,
+     420.0
+    ],
+    [
+     3191.1,
+     4618.2,
+     420.0
+    ],
+    [
+     3269.8,
+     4633.8,
+     420.0
+    ],
+    [
+     3350.0,
+     4639.1,
+     420.0
+    ],
+    [
+     3448.0,
+     4769.1,
+     0.0
+    ],
+    [
+     3544.3,
+     4750.0,
+     0.0
+    ],
+    [
+     3637.2,
+     4718.4,
+     0.0
+    ],
+    [
+     3672.0,
+     4582.7,
+     328.0
+    ],
+    [
+     3672.0,
+     4444.6,
+     682.1
+    ],
+    [
+     3672.0,
+     4347.0,
+     908.5
+    ],
+    [
+     3672.0,
+     4272.1,
+     1060.9
+    ],
+    [
+     3672.0,
+     4210.9,
+     1165.7
+    ],
+    [
+     3672.0,
+     4158.4,
+     1237.3
+    ],
+    [
+     3672.0,
+     4111.3,
+     1284.0
+    ],
+    [
+     3672.0,
+     4067.4,
+     1310.4
+    ],
+    [
+     3672.0,
+     4025.0,
+     1319.0
+    ],
+    [
+     3672.0,
+     3982.6,
+     1310.4
+    ],
+    [
+     3672.0,
+     3938.7,
+     1284.0
+    ],
+    [
+     3672.0,
+     3891.6,
+     1237.3
+    ],
+    [
+     3672.0,
+     3839.1,
+     1165.7
+    ],
+    [
+     3672.0,
+     3777.9,
+     1060.9
+    ],
+    [
+     3672.0,
+     3703.0,
+     908.5
+    ],
+    [
+     3672.0,
+     3605.4,
+     682.1
+    ],
+    [
+     3672.0,
+     3467.3,
+     328.0
+    ],
+    [
+     3637.2,
+     3331.6,
+     0.0
+    ],
+    [
+     3544.3,
+     3300.0,
+     0.0
+    ],
+    [
+     3448.0,
+     3280.9,
+     0.0
+    ]
+   ],
+   "ray_surf": [
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "piso",
+    "bacia",
+    "bacia",
+    "bacia",
+    "bacia",
+    "bacia",
+    "piso",
+    "piso",
+    "piso",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "parede banho leste (P02)",
+    "piso",
+    "piso",
+    "piso"
+   ]
+  }
+ ],
+ "trilhos": [
+  [
+   "TR-T",
+   "T1D",
+   [
+    4300,
+    3900
+   ],
+   [
+    7300,
+    3900
+   ],
+   "2 × 1,5 m preto",
+   [
+    [
+     4300,
+     3160
+    ],
+    [
+     4300,
+     3900
+    ]
+   ]
+  ]
+ ],
+ "circ": {
+  "L1D": {
+   "nome": "Sala de estar · pares P-E1/P-E2 (estante, quadro, Ficus)",
+   "cor": 2,
+   "rgb": [
+    230,
+    180,
+    0
+   ],
+   "dim": true
+  },
+  "L2D": {
+   "nome": "Jantar · pendente Zettelz sobre a mesa",
+   "cor": 6,
+   "rgb": [
+    200,
+    60,
+    160
+   ],
+   "dim": true
+  },
+  "H1D": {
+   "nome": "Hall · par P-H1 (buffet + entrada)",
+   "cor": 30,
+   "rgb": [
+    230,
+    120,
+    20
+   ],
+   "dim": true
+  },
+  "T1D": {
+   "nome": "Sala de TV · trilho único TR-T (painel + sofá)",
+   "cor": 4,
+   "rgb": [
+    0,
+    160,
+    190
+   ],
+   "dim": true
+  },
+  "Q1D": {
+   "nome": "Quarto · office P-Q1",
+   "cor": 5,
+   "rgb": [
+    40,
+    90,
+    210
+   ],
+   "dim": true
+  },
+  "Q2D": {
+   "nome": "Quarto · cabeceira P-Q2 (luz geral indireta na parede)",
+   "cor": 1,
+   "rgb": [
+    210,
+    50,
+    40
+   ],
+   "dim": true
+  },
+  "Q3": {
+   "nome": "Quarto · arandelas na parede da cabeceira (interruptor na peça)",
+   "cor": 3,
+   "rgb": [
+    40,
+    160,
+    60
+   ],
+   "dim": false
+  },
+  "K1D": {
+   "nome": "Quarto 2 · duas linhas sobre a bancada e os nichos (3 pares)",
+   "cor": 40,
+   "rgb": [
+    150,
+    100,
+    40
+   ],
+   "dim": true
+  },
+  "K2D": {
+   "nome": "Quarto 2 · duas linhas no MaxQuintal / sofá-cama (2 pares)",
+   "cor": 210,
+   "rgb": [
+    150,
+    60,
+    170
+   ],
+   "dim": true
+  },
+  "B1": {
+   "nome": "Banheiro · 4 spots de teto, luz branca 4000K",
+   "cor": 150,
+   "rgb": [
+    30,
+    120,
+    200
+   ],
+   "dim": false
+  },
+  "B2": {
+   "nome": "Banheiro · fitas LED do espelho, em cima e embaixo, 2700K",
+   "cor": 50,
+   "rgb": [
+    225,
+    160,
+    30
+   ],
+   "dim": false
+  }
+ },
+ "exist": [
+  [
+   "PE-01",
+   5090,
+   8816,
+   "sala de estar · par Square Out P-E1",
+   "IMG_4778"
+  ],
+  [
+   "PE-02",
+   6110,
+   8434,
+   "sala de estar · alimenta a Zettelz (gancho desviador)",
+   "IMG_4778"
+  ],
+  [
+   "PE-03",
+   6975,
+   8743,
+   "sala de estar · par Square Out P-E2",
+   "IMG_4778"
+  ],
+  [
+   "PE-04",
+   3000,
+   6085,
+   "hall · par Square Out P-H1",
+   "IMG_4779 (cota 1,02)"
+  ],
+  [
+   "PE-05",
+   2919,
+   1086,
+   "quarto oeste · alimenta P-Q1 (office)",
+   "IMG_4780"
+  ],
+  [
+   "PE-06",
+   5986,
+   1051,
+   "quarto · sem uso na R05 (tampa cega) ou reserva",
+   "IMG_4780"
+  ],
+  [
+   "PE-07",
+   5899,
+   1403,
+   "quarto (marcado com X) · tampa cega",
+   "IMG_4780"
+  ],
+  [
+   "PE-08",
+   5470,
+   160,
+   "parede sul · agora lado da TV (tomada/reserva)",
+   "IMG_4780"
+  ],
+  [
+   "PE-09",
+   7093,
+   160,
+   "parede sul · agora lado da TV (tomada/reserva)",
+   "IMG_4780"
+  ]
+ ],
+ "base_eb": [
+  [
+   "EB-01",
+   1184,
+   1579,
+   "Quarto 2 · MaxQuintal · alimenta a linha K2D"
+  ],
+  [
+   "EB-02",
+   1184,
+   3908,
+   "Quarto 2 · bancada · alimenta a linha K1D"
+  ],
+  [
+   "EB-04",
+   2942,
+   3652,
+   "banheiro · teto · alimenta os 4 spots B1"
+  ],
+  [
+   "EB-05",
+   2464,
+   3862,
+   "banheiro · parede do espelho · fitas LED B2 (ponto que já existe)"
+  ],
+  [
+   "EB-08",
+   5901,
+   3908,
+   "sala de TV · cai sobre a linha do trilho TR-T: se existir na laje, substitui o PN-T"
+  ]
+ ],
+ "fitas": [
+  [
+   "F1",
+   "B2",
+   [
+    2262,
+    3224,
+    2240
+   ],
+   [
+    2262,
+    4824,
+    2240
+   ],
+   "topo do espelho (+2,24)"
+  ],
+  [
+   "F2",
+   "B2",
+   [
+    2262,
+    3224,
+    1340
+   ],
+   [
+    2262,
+    4824,
+    1340
+   ],
+   "base do espelho (+1,34)"
+  ]
+ ],
+ "zettelz": {
+  "id": "Z1",
+  "circ": "L2D",
+  "x": 6140,
+  "y": 7965,
+  "diam": 800,
+  "lm": 1521,
+  "base": 1650,
+  "fonte": "E27 LED 12–15 W ~1500 lm 2700K dimerizável (trocar a 3000K inclusa)"
+ },
+ "zettelz_lux": 50
+}

@@ -1,0 +1,94 @@
+{
+  "revisao": "R06 - 2026-12-01 - planta base (COMPAT-PB R00)",
+  "substitui": [
+    "R04 (11/11)",
+    "R05 (12/11)"
+  ],
+  "vao_livre_mm": {
+    "largura": 700.0,
+    "altura": 2103.0,
+    "parede": 100.0
+  },
+  "folha_mm": {
+    "largura": 694.0,
+    "altura": 2088.0,
+    "espessura": 40.0,
+    "folga_lateral": 3.0,
+    "folga_superior": 3.0,
+    "folga_inferior": 12.0
+  },
+  "abertura": {
+    "sentido": "para dentro do banheiro",
+    "giro": "horario visto em planta",
+    "dobradicas": "batente norte (lado da bacia)",
+    "eixo_dobradicas_planta_mm": [
+      3672.0,
+      4184.0
+    ],
+    "complemento_parede_mm": [
+      [
+        3672,
+        3384
+      ],
+      [
+        3772,
+        3484
+      ]
+    ],
+    "contato_bacia_graus_estimado": 89.3,
+    "batedor_parada_graus": 85
+  },
+  "visor": {
+    "tipo": "circular",
+    "diametro_mm": 400.0,
+    "centro_horizontal_mm": 347.0,
+    "eixo_piso_mm": 1550.0,
+    "vidro": "aramado incolor 6 mm, corte Ø396",
+    "fixacao": "baguete duplo 13x12 na cor da folha + EPDM 2 mm"
+  },
+  "ferragens": {
+    "acabamento": "niquel escovado",
+    "puxador_externo_mm": 300.0,
+    "puxador_interno_mm": 300.0,
+    "puxador_z_mm": [
+      850.0,
+      1150.0
+    ],
+    "puxador_eixo_borda_livre_mm": 65.5,
+    "tranqueta_eixo_mm": 820.0,
+    "dobradicas": {
+      "qtd": 3,
+      "medida": "3.1/2 x 3 pol",
+      "eixos_mm": [
+        290.0,
+        1040.0,
+        1790.0
+      ]
+    }
+  },
+  "cor": {
+    "fabricante": "Suvinil",
+    "nome": "Estrela Intensa",
+    "codigo": "R671",
+    "rgb": [
+      15,
+      63,
+      98
+    ],
+    "hex": "#0F3F62",
+    "ncs": "S 5932-R89B",
+    "produto": "Esmalte Suvinil Cor & Protecao Acetinado Base Agua",
+    "alternativas": [
+      "Suvinil R672 Oceano Profundo",
+      "Coral Noite Artica",
+      "Coral Azul Mediterraneo",
+      "sob medida por espectrofotometro"
+    ]
+  },
+  "pendencias": [
+    "vao real e tipo de batente (0,70 entre alvenarias x 0,77-0,78 com batente comum)",
+    "modelo da bacia",
+    "cor final por amostra fisica",
+    "atualizar SKP R100"
+  ]
+}

@@ -17,3 +17,6 @@ Modelos SKP, BLEND e GLB são armazenados com Git LFS. Para baixar pelo Git, ins
 Os executivos existentes estão identificados como **pendentes de compatibilização com a R100**. Este acervo não constitui um executivo final completamente compatibilizado. Escolhas recentes prevalecem sobre o histórico.
 
 As imagens em Referencias_Estudo são renders de estudos, não prints da R100 reaberta. Os HTML originais podem conter caminhos locais; use os índices Markdown para navegar pelo acervo.
+
+
+Atualização01/12/2026: [Bath MainFloor — planta base, portaR06 e estudoIL-R07](Bath%20MainFloor/ATUALIZACAO_PLANTA_BASE_2026-12-01.md).

@@ -1,0 +1,22 @@
+Grupo;ID;Nome;Marca_Codigo;NCS;RGB;HEX;L*;dE00_vs_tom_central;dE00_vs_tom_claro;URL;Leitura
+Proposta porta;P1;Estrela Intensa;Suvinil R671;S 5932-R89B;15,63,98;#0F3F62;25;9.5;5.9;https://www.suvinil.com.br/cores/estrela-intensa-r671;"A mais próxima encontrada nas duas marcas. Mesmo matiz azul-petróleo do Bleu Nuit e quase a mesma saturação; só um pouco mais clara que o tom central."
+Proposta porta;P2;Oceano Profundo;Suvinil R672;S 5833-R93B;28,72,104;#1C4868;29;12.2;8.0;https://www.suvinil.com.br/cores/oceano-profundo-r672;Vizinha da P1, um degrau mais clara. Tom sobre tom: a porta se destaca sem sair da família do revestimento.
+Proposta porta;P3;Noite Ártica;Coral ID 1982093;;37,72,92;#25485C;29;12.7;8.0;https://www.coral.com.br/pt/paletas-de-cor/noite-artica-1982093;"A melhor da Coral. Marinho levemente acinzentado e esverdeado; mais sóbria que a P1."
+Proposta porta;P4;Azul Mediterrâneo;Coral ID 1982187;;39,76,104;#274C68;31;13.4;9.0;https://www.coral.com.br/pt/paletas-de-cor/azul-mediterraneo-1982187;Coral, mais azul e um pouco mais clara que a Noite Ártica. Equivale à P2 da Suvinil.
+Proposta porta;P5;Sombra da Noite;Suvinil R679;S 6031-R69B;45,50,94;#2D325E;22;11.4;11.4;https://www.suvinil.com.br/cores/sombra-da-noite-r679;Mais escura (L* 22), mas puxa para o índigo/violeta ao lado do Bleu Nuit esverdeado.
+Apoio;;Linho Protécnica;—;;247,244,231;#F7F4E7;96;;;;Bancada (referência)
+Apoio;;Branco Neve;Suvinil RM181;;253,255,248;#FDFFF8;100;;;https://www.suvinil.com.br/cores/branco-neve-rm181;Batentes / forro (opção clara)
+Apoio;;Lençol de Linho;Suvinil D502;;240,234,231;#F0EAE7;93;;;https://www.suvinil.com.br/cores/lencol-de-linho-d502;Batentes / forro (off-white)
+Apoio;;Rejunte Cobalto (amostra);—;;106,112,122;#6A707A;47;;;;Rejunte (referência)
+Apoio;;Batalha Naval;Suvinil N783;5020-B10G;90,115,129;#5A7381;47;;;https://www.suvinil.com.br/cores/batalha-naval-n783;Azul-acinzentado de apoio
+Descartada;;Suvinil Noite Intensa;R678;;52,46,75;#342E4B;21;14.2;;;violeta
+Descartada;;Suvinil Azul-marinho;R076;;60,72,92;#3C485C;30;13.3;;;acinzentada, pouco saturada
+Descartada;;Suvinil Índigo Blue;R085;;61,65,95;#3D415F;28;14.2;;;fundo violeta
+Descartada;;Suvinil Meia-noite;R399;;65,69,85;#414555;30;14.3;;;cinza-azulado neutro
+Descartada;;Suvinil Aventura do Oceano;R668;;0,78,98;#004E62;30;16.2;;;esverdeada (petróleo)
+Descartada;;Coral Escrita Antiga;1982153;;49,70,85;#314655;29;12.5;;;grafite-azulado
+Descartada;;Coral Azul Imponente;1982400;;54,74,85;#364A55;30;14.6;;;acinzentada
+Descartada;;Coral Noite de Festa;1982321;;59,73,102;#3B4966;31;13.9;;;lilás acinzentado
+Revestimento Bleu Nuit Bold;;tom escuro;;;0,24,50;#001832;8;;;;amostrado da textura oficial
+Revestimento Bleu Nuit Bold;;tom nucleo;;;0,34,58;#00223A;12;;;;amostrado da textura oficial
+Revestimento Bleu Nuit Bold;;tom claro;;;12,48,71;#0C3047;19;;;;amostrado da textura oficial

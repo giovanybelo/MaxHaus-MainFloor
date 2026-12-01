@@ -1,4 +1,6 @@
-# Memorial da configuração final existente
+# Memorial da configuração final — atualizado em01/12/2026
+
+A [compatibilização com a planta base](ATUALIZACAO_PLANTA_BASE_2026-12-01.md) prevalece nas alterações de porta, forro e interfaces. IL-R07 permanece estudo.
 
 ## Acabamentos e equipamento
 
@@ -10,7 +12,7 @@
 - Cuba Ametista16 branca; chuveiro Bracci Aria B09052; comando do chuveiro B09048; porta-papel B09074; toalheiro Aiello Unique Solo127V, alimentação embutida prevista.
 - Piso Confete WH NAT100×100, produto5041209, conforme modelo. Encontro com sala por perfil metálico, sem soleira de pedra.
 - Box com uma folha fixa e uma de correr; ralo linear72cm.
-- Porta de abrir para fora, visor circular com vidro aramado e puxador30cm. Confirmar fabricação pelo modelo vigente; pranchas antigas podem conter outra escotilha/sentido.
+- Porta P02 R06: vão70cm, abre para dentro em sentido horário, dobradiças norte; visor circularØ400 com vidro aramado6mm, puxadores30cm nas duas faces. Complemento de10cm no lado sul. R06 integrada na R100; conferir batente/giro em obra.
 
 ## Geometria de referência do modelo existente
 
@@ -21,7 +23,7 @@ Banheiro142×256cm antes da interferência da área técnica; área técnica25cm
 - Nivelar o acabamento de porcelanato com o piso da sala por ajuste da base; não assumir rebaixo igual apenas à espessura da placa. Compatibilizar placa+argamassa+impermeabilização e cotas reais do monolítico.
 - Box com rebaixo/contenção e caimento ao ralo; impermeabilização, teste de estanqueidade e intervenções no contrapiso a conferir antes da obra.
 - Água quente para pia; alimentação127V embutida para toalheiro acima do vaso.
-- FAS D1 Halo NF7W TE.0401.BCDS e D2 Tiny5,8W TE.3959.PEDS,2700K,36°,IRC90,ON/OFF. F01 registraIP20; adequação à posição no box pendente de confirmação específica da FAS.
+- Iluminação histórica FAS:1Halo+1Tiny2700K/IP20. Substituição proposta na IL-R07:3Halo e1TinyIP65,4000K, mais2fitas2700K no espelho; estudo pendente de aprovação e confirmação deSKU. Forro da base+2,33m.
 - Não importar alterações de forro/cozinha/closet ainda em estudo para o banheiro.
 
 ## Orçamento

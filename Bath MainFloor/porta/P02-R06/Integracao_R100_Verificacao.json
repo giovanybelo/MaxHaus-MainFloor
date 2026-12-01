@@ -1,0 +1,65 @@
+{
+  "data": "2026-12-01",
+  "arquivo": "/Users/giovanybelo/Library/CloudStorage/GoogleDrive-giovanybelo@gmail.com/My Drive/10. MaxHaus/02.1. Mainfloor/2026-11-27_R100/MaxHaus_R100.skp",
+  "backup": "/Users/giovanybelo/Library/CloudStorage/GoogleDrive-giovanybelo@gmail.com/My Drive/10. MaxHaus/02.1. Mainfloor/2026-11-27_R100/_backup/MaxHaus_R100_antes_P02_R06_2026-12-01.skp",
+  "backup_sha256": "8ed677b4178246c424f1c9e3b873b31b1df275bde7ae2244eb3fb1899274aaeb",
+  "reabertura": "SDK SketchUp 2024",
+  "grupo_novo": {
+    "id": 18496064,
+    "nome": "R06 | P02 0,70 x 2,10 | abre p/ dentro horario | dobradicas norte | visor400 aramado | Suvinil R671",
+    "bounds_m": [
+      [
+        -0.951,
+        -1.242,
+        -0.005
+      ],
+      [
+        -0.157,
+        -0.438,
+        2.152
+      ]
+    ],
+    "filhos": [
+      "NE-04 | complemento de parede 100 | lado sul",
+      "NE-04 | verga ate vao 2110",
+      "R06 | retorno norte pintado",
+      "R06 | Folha 694x2088x40 | visor circular 400",
+      "R06 | Vidro aramado 6mm | corte 396",
+      "R06 | Puxador externo 300 | hall",
+      "R06 | Puxador interno 300 | banheiro (novo: abre para dentro)",
+      "R06 | Tranqueta interna botao fixo",
+      "R06 | Dobradicas 3x 3.5x3 pol | batente norte",
+      "R06 | Perfil inox 3mm 700 | nivelado sem soleira",
+      "R06 | Giro 90 graus | horario para dentro | batedor ~85"
+    ]
+  },
+  "ocultados": {
+    "17736424": "porta antiga 794x2135 abrindo para fora",
+    "17784150": "retornos do vao 800",
+    "17794882": "perfil inox 800"
+  },
+  "raizes_inalteradas": 331,
+  "cor": {
+    "fabricante": "Suvinil",
+    "nome": "Estrela Intensa",
+    "codigo": "R671",
+    "rgb": [
+      15,
+      63,
+      98
+    ],
+    "hex": "#0F3F62",
+    "ncs": "S 5932-R89B",
+    "produto": "Esmalte Suvinil Cor & Protecao Acetinado Base Agua",
+    "alternativas": [
+      "Suvinil R672 Oceano Profundo",
+      "Coral Noite Artica",
+      "Coral Azul Mediterraneo",
+      "sob medida por espectrofotometro"
+    ]
+  },
+  "limites": [
+    "Complemento e verga com material Gouache liso na face do banheiro, sem paginacao peca a peca.",
+    "Sem verificacao visual no aplicativo SketchUp; conferido por reabertura via SDK."
+  ]
+}

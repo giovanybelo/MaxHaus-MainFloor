@@ -1,3 +1,5 @@
+Atualização01/12: [CPB-R00 e portaR06](../ATUALIZACAO_PLANTA_BASE_2026-12-01.md) prevalecem nas respectivas matérias. Cadernos anteriores e quantitativos continuam pendentes de compatibilização.
+
 # Executivo — compatibilização pendente
 
 A PropostaB de27/11 é a referência material mais próxima: Bleu Nuit e Linho. Porém foi desenhada sem prateleira e com alterações de espelho/paginação não incorporadas à R100. R1 tem malha/cortes diferentes da R0. Não misturar quantitativos R0/R1 nem usar como compra definitiva.
