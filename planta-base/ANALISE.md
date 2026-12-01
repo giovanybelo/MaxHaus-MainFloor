@@ -37,7 +37,7 @@ PLANTA BASE x NOSSO
 ## Arquitetura
 
 - **Bate:** contorno, fachadas, vãos das janelas e porta de entrada caem na mesma linha da base (ver `leitura/sobreposicao-base-x-nosso.png`, nosso desenho em magenta sobre a base).
-- **Unidade:** a cota “Final 1 e 2 = 3,28” da sala de estar bate com os nossos 3,26 → somos **final 1 ou 2**.
+- **Unidade:** a cota “Final 1 e 2 = 3,28” da sala de estar bate com os nossos 3,26 → somos **final 1 ou 2** (confirmado: final 1, 81 I).
 - **Pilar de concreto aparente** na face norte do banheiro (memorial: “pilar central”). É estrutura: não demolir. O E5 já preserva a área técnica AT-B, que é o shaft da base.
 - **D1, terraço de serviço.** Na base, o canto sudoeste (onde está o nosso closet) é terraço de serviço: abertura permanente com parapeito, forro de gesso, tanque, máquina de lavar e aquecedor a gás de passagem. No nosso, ele é o closet de 5,30 m², com a J06 do piso ao teto.
 - **D2, parede sala/quarto.** Base: drywall de 4,00 m com porta de abrir de ~0,70 m junto ao banheiro. Nossa: cerca de 0,55 m mais ao sul (eixo do scan), com porta de correr de 1,00 m. → nova execução.
@@ -64,9 +64,12 @@ PLANTA BASE x NOSSO
 
 - **01/12/2026: terraço de serviço fica closet** (Giovany). Entra como nova execução NE-01 (ver [NOVAS_EXECUCOES.md](NOVAS_EXECUCOES.md)).
 
+- **01/12/2026, respostas do Giovany:**
+  - unidade é o **final 1 (81 I)**;
+  - **não há tanque**; o **aquecedor a gás fica onde a base indica** (zona do terraço, hoje closet);
+  - o box da base é comum; mantemos o **ralo linear** do nosso projeto (NE-07).
+
 ## Pendências
 
-1. Final 1 ou 2: confirmar.
-2. Aquecedor a gás, máquina e tanque: onde ficam com o closet. A análise do forro de 28/11 registrou o aquecedor (T1) intocado acima da J06; confirmar se ele já está nessa zona e com ventilação regular.
-3. Box: ralo linear do E5 x pisobox sem ralo do memorial; conferir no detalhe A/B do HID-0007.
-4. Pé-direito da base: 2,62 (HID) x 2,72 (EL).
+1. Aquecedor a gás dentro da zona do closet: garantir ventilação permanente e exaustão conforme NBR 13103 e acesso para manutenção; a marcenaria do closet não pode fechá-lo.
+2. Pé-direito da base: 2,62 (HID) x 2,72 (EL).
