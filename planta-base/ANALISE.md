@@ -72,4 +72,9 @@ PLANTA BASE x NOSSO
 ## Pendências
 
 1. Aquecedor a gás dentro da zona do closet: garantir ventilação permanente e exaustão conforme NBR 13103 e acesso para manutenção; a marcenaria do closet não pode fechá-lo.
-2. Pé-direito da base: 2,62 (HID) x 2,72 (EL).
+2. Forro do banheiro: a base dá PD 2,33 m no banho (forro de gesso); o E5 prevê forro novo a +2,50 m. Confirmar se fica como a base ou se vira nova execução.
+
+## Pé-direito (decidido 01/12/2026: vale a planta base)
+
+- Valor adotado: **2,62 m da laje à laje** (HID-0007 rev. 04, 09/09/2009), com piso acabado a +0,02 m sobre a laje (cota 0,00). Banho 2,33 m e terraço 2,32 m sob o forro de gesso.
+- Por que não 2,72 m: a EL-006 (rev. 09) herdou a base de arquitetura de 18/03/2009 (“acertado base de arquitetura”) e não traz cotas de laje e piso. A hidráulica é a única folha que define a referência (0,00 laje / 0,02 piso) e foi refeita sobre as plantas comentadas de ago/2009. O nosso medido em campo (2,62 m na laje) confirma.
