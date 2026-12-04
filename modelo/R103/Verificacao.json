@@ -1,0 +1,68 @@
+{
+  "cenas": 148,
+  "pares_Boxit": [
+    "P-E1 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | PE-01",
+    "P-E2 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | PE-03",
+    "P-H1 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | PE-04",
+    "P-Q1 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | PE-05",
+    "P-Q2 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | PE-06",
+    "P-T1 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | EB-08/PN-T | locacao TV proposta",
+    "P-T2 | 2 Boxit Duplo SE-385.2550 | 4 GU10 | EB-08/PN-T | locacao TV proposta"
+  ],
+  "feixes": 44,
+  "subgrupos_eletrica": [
+    "ELI-R03 | evaporadoras AC-S, AC-Q1, AC-Q4",
+    "ELI-R03 | linhas de AC e drenos",
+    "ELI-R03 | eletrodutos (rotas da ELI-09)",
+    "ELI-R03 | pontos (caixas)"
+  ],
+  "caixas": 83,
+  "porta_aberta_limites_m": [
+    [
+      -3.829389,
+      0.3600449999999999,
+      0.0
+    ],
+    [
+      -3.709388999999999,
+      1.040045,
+      2.46
+    ]
+  ],
+  "cama_limites_m": [
+    [
+      1.1210000000000004,
+      -4.579999999999999,
+      0.007
+    ],
+    [
+      3.1710000000000003,
+      -2.2799999999999994,
+      1.1
+    ]
+  ],
+  "tv_limites_m": [
+    [
+      1.4759232596840397,
+      -1.7410000000000012,
+      0.7132307692307691
+    ],
+    [
+      2.8180771058378857,
+      -1.659000000000001,
+      1.486769230769231
+    ]
+  ],
+  "ralo_limites_m": [
+    [
+      -1.371,
+      -2.249,
+      -0.027000000000000003
+    ],
+    [
+      -1.2809999999999997,
+      -1.529,
+      -0.018000000000000002
+    ]
+  ]
+}

@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect x="0" y="0" width="420" height="297" fill="white"/>
+<g transform="translate(6.00 13.00)">
+<text x="16.00" y="18.00" font-size="3.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">QUADRO DE CIRCUITOS — PROPOSTA</text>
+<rect x="16.00" y="22.00" width="256.00" height="3.80" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="16.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">CIRC.</text>
+<text x="30.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ATENDE</text>
+<text x="180.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">V</text>
+<text x="192.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DISJ. (A)</text>
+<text x="210.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">CABO mm²</text>
+<text x="228.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">CARGA</text>
+<text x="250.80" y="24.80" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PROTEÇÃO</text>
+<text x="16.80" y="28.50" font-size="2.00" fill="#d4a000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C01</text>
+<text x="30.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Iluminação social: L1D estar, L2D Zettelz, H1D hall, T1D Boxit TV</text>
+<text x="180.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="210.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,5</text>
+<text x="228.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ver carga LED</text>
+<text x="250.80" y="28.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="29.20" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="31.90" font-size="2.00" fill="#c0392b" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="30.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Iluminação quarto (dimmer: Q1D, Q2D, Q3) + banheiro sem dimmer (B1, B2, EX01)</text>
+<text x="180.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="210.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,5</text>
+<text x="228.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ver carga LED</text>
+<text x="250.80" y="31.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<text x="16.80" y="35.30" font-size="2.00" fill="#8e5a1f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C03</text>
+<text x="30.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Iluminação Quarto 2, sem dimmer: K1D, K2D</text>
+<text x="180.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="210.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,5</text>
+<text x="228.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~80 W</text>
+<text x="250.80" y="35.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="36.00" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="38.70" font-size="2.00" fill="#2e7d32" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C04</text>
+<text x="30.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUG sala de estar + motores MP01, MP02</text>
+<text x="180.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~800 W</text>
+<text x="250.80" y="38.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<text x="16.80" y="42.10" font-size="2.00" fill="#00838f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C05</text>
+<text x="30.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUG sala de TV + hall + motor MP03</text>
+<text x="180.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.200 W</text>
+<text x="250.80" y="42.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="42.80" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="45.50" font-size="2.00" fill="#1f5fbf" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C06</text>
+<text x="30.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUG quarto + office + motores MP04, MP05</text>
+<text x="180.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.200 W</text>
+<text x="250.80" y="45.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<text x="16.80" y="48.90" font-size="2.00" fill="#8e24aa" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C07</text>
+<text x="30.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUG Quarto 2 (bancada, sofá-cama, nichos) + MP06 opcional</text>
+<text x="180.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.500 W</text>
+<text x="250.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="49.60" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="52.30" font-size="2.00" fill="#00897b" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C08</text>
+<text x="30.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUG banheiro (lavatório, secador)</text>
+<text x="180.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.200 W</text>
+<text x="250.80" y="52.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<text x="16.80" y="55.70" font-size="2.00" fill="#6d4c41" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C09</text>
+<text x="30.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUE toalheiro T20</text>
+<text x="180.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="210.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~150 W</text>
+<text x="250.80" y="55.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="56.40" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="59.10" font-size="2.00" fill="#37474f" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C10</text>
+<text x="30.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUE rack técnico na sala de TV (rede, nobreak)</text>
+<text x="180.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16</text>
+<text x="210.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~400 W</text>
+<text x="250.80" y="59.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<text x="16.80" y="62.50" font-size="2.00" fill="#ef6c00" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C11</text>
+<text x="30.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">TUE aquecedor a gás AT-A</text>
+<text x="180.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">127</text>
+<text x="192.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="210.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~100 W</text>
+<text x="250.80" y="62.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR</text>
+<rect x="16.00" y="63.20" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="65.90" font-size="2.00" fill="#0d47a1" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C12</text>
+<text x="30.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AC-S sala, 18.000 BTU</text>
+<text x="180.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">220</text>
+<text x="192.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="210.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.800 W</text>
+<text x="250.80" y="65.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR rec.</text>
+<text x="16.80" y="69.30" font-size="2.00" fill="#1565c0" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C13</text>
+<text x="30.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AC-Q1 quarto, 12.000 BTU</text>
+<text x="180.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">220</text>
+<text x="192.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16</text>
+<text x="210.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~1.200 W</text>
+<text x="250.80" y="69.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR rec.</text>
+<rect x="16.00" y="70.00" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="72.70" font-size="2.00" fill="#1e88e5" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C14</text>
+<text x="30.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AC-Q4 Quarto 2, 9.000 BTU</text>
+<text x="180.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">220</text>
+<text x="192.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16</text>
+<text x="210.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,5</text>
+<text x="228.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">~900 W</text>
+<text x="250.80" y="72.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DR rec.</text>
+<text x="16.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R1</text>
+<text x="30.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Reserva: fechamento da claraboia (2027/28)</text>
+<text x="180.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="192.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="210.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="228.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="250.80" y="76.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif"></text>
+<rect x="16.00" y="76.80" width="256.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R2</text>
+<text x="30.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Reserva: balizadores da escada</text>
+<text x="180.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="192.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="210.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="228.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">—</text>
+<text x="250.80" y="79.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif"></text>
+<line x1="16.00" y1="80.20" x2="272.00" y2="80.20" stroke="#000" stroke-width="0.20"/>
+<text x="16.00" y="84.20" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• QD existente junto à P01: trocar disjuntores; DR 30 mA em todos os circuitos de tomadas, banheiro, Quarto 2 e iluminação (NBR 5410); DPS classe II;</text>
+<text x="16.00" y="87.20" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">barramento de terra; identificar cada circuito na porta.</text>
+<text x="16.00" y="90.20" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• Circuitos da antiga cozinha (forno, micro-ondas, bancada, máquina) são desligados. O de 220 V e maior seção, se existir, passa a alimentar o AC-Q4.</text>
+<text x="16.00" y="93.20" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• Iluminação: um circuito de proteção por zona (C01–C03); dentro dele, um retorno por grupo de luminárias até o seu comando na parede.</text>
+<text x="16.00" y="96.20" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• Disjuntores e seções são indicativos (127 / 220 V, Enel SP). Confirmar demanda total e o disjuntor geral com o eletricista.</text>
+<text x="16.00" y="103.20" font-size="3.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">COMPOSIÇÃO DOS COMANDOS</text>
+<rect x="16.00" y="107.20" width="282.00" height="3.60" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="16.80" y="109.80" font-size="1.90" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ID</text>
+<text x="32.80" y="109.80" font-size="1.90" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">LOCAL</text>
+<text x="94.80" y="109.80" font-size="1.90" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">CAIXA</text>
+<text x="124.80" y="109.80" font-size="1.90" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">h</text>
+<text x="138.80" y="109.80" font-size="1.90" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">MÓDULOS (Legrand Pial Plus+ de referência)</text>
+<text x="16.80" y="113.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="32.80" y="113.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Hall, entrada (P01)</text>
+<text x="94.80" y="113.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×4 existente</text>
+<text x="124.80" y="113.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="113.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">H1D dimmer 611037 · L1D dimmer 611039 · L2D interruptor (Zettelz, E27 comum) · T1D dimmer 611039 (Boxit da TV)</text>
+<rect x="16.00" y="114.00" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="116.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B</text>
+<text x="32.80" y="116.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Banheiro, dentro, parede leste junto à P02</text>
+<text x="94.80" y="116.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="116.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="116.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1 interruptor simples · EX01 interruptor (temporizador no exaustor) · 1 módulo livre</text>
+<text x="16.80" y="119.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B2</text>
+<text x="32.80" y="119.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Banheiro, embaixo do espelho (parede da bancada)</text>
+<text x="94.80" y="119.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 existente</text>
+<text x="124.80" y="119.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">existente</text>
+<text x="138.80" y="119.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B2 interruptor da fita do espelho · tomada ao lado alimenta a fonte 12 V</text>
+<rect x="16.00" y="120.40" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="122.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1</text>
+<text x="32.80" y="122.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto 2, entrada</text>
+<text x="94.80" y="122.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="122.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="122.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D interruptor · K2D interruptor paralelo · 1 módulo livre (tampa)</text>
+<text x="16.80" y="126.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S2</text>
+<text x="32.80" y="126.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto 2, sofá-cama</text>
+<text x="94.80" y="126.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="126.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="126.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D interruptor paralelo · 2 módulos livres (tampa)</text>
+<rect x="16.00" y="126.80" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="129.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q1</text>
+<text x="32.80" y="129.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto, entrada (parede do banheiro)</text>
+<text x="94.80" y="129.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 existente</text>
+<text x="124.80" y="129.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="129.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q2D dimmer 611037 + interruptor paralelo</text>
+<text x="16.80" y="132.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q2</text>
+<text x="32.80" y="132.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto, cabeceira dir.</text>
+<text x="94.80" y="132.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="132.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+0,75</text>
+<text x="138.80" y="132.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q2D interruptor paralelo · Q3 dimmer 611037 (arandelas)</text>
+<rect x="16.00" y="133.20" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="135.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q4</text>
+<text x="32.80" y="135.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto, office</text>
+<text x="94.80" y="135.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 existente</text>
+<text x="124.80" y="135.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="135.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q1D dimmer 611037</text>
+<text x="16.80" y="138.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">SP-12</text>
+<text x="32.80" y="138.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sala de estar, montante J01/J02</text>
+<text x="94.80" y="138.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="138.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="138.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">persiana J01 · persiana J02</text>
+<rect x="16.00" y="139.60" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="142.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">SP-3</text>
+<text x="32.80" y="142.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sala de TV, montante J03</text>
+<text x="94.80" y="142.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="142.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="142.10" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">persiana J03</text>
+<text x="16.80" y="145.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">SP-4</text>
+<text x="32.80" y="145.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto, montante J04</text>
+<text x="94.80" y="145.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="145.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="145.30" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">persiana J04</text>
+<rect x="16.00" y="146.00" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="148.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">SP-5</text>
+<text x="32.80" y="148.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Office, montante J05</text>
+<text x="94.80" y="148.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="148.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="148.50" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">persiana J05</text>
+<text x="16.80" y="151.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">SP-6</text>
+<text x="32.80" y="151.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto 2 (opcional)</text>
+<text x="94.80" y="151.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4×2 nova</text>
+<text x="124.80" y="151.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,10</text>
+<text x="138.80" y="151.70" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">persiana J06, se motorizada</text>
+<rect x="16.00" y="152.40" width="282.00" height="3.20" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="154.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q3</text>
+<text x="32.80" y="154.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Arandelas do quarto</text>
+<text x="94.80" y="154.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">na peça</text>
+<text x="124.80" y="154.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+1,20</text>
+<text x="138.80" y="154.90" font-size="1.90" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">chave da própria peça liga/desliga cada arandela; a intensidade vem do dimmer no S-Q2</text>
+<line x1="16.00" y1="155.60" x2="298.00" y2="155.60" stroke="#000" stroke-width="0.20"/>
+<text x="16.00" y="159.60" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Dimmers (6): 4 × 611037, rotativo LED 1 módulo (H1D, Q1D, Q2D, Q3) e 2 × 611039, digital universal 2 módulos (L1D, T1D). Zettelz, Quarto 2 e banheiro sem dimmer.</text>
+<text x="16.00" y="162.60" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Interruptores: K1D, L2D (Zettelz), B1, B2 e EX01 simples; 2 pares de paralelos (K2D: S1 ↔ S2; Q2D: S-Q1 ↔ S-Q2). Botoeiras de persiana: 5 (J01–J05); J06 opcional. Cortina CT01 removida.</text>
+</g>
+<rect x="10" y="5" width="405" height="287" fill="none" stroke="#000" stroke-width="0.13"/>
+<rect x="20" y="10" width="390" height="277" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="25.00" y="19.20" font-size="5.84" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">QUADRO DE CIRCUITOS (QD) E COMPOSIÇÃO DOS COMANDOS</text>
+<text x="25.00" y="22.30" font-size="2.50" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Proposta de distribuição para a troca de fiação; disjuntores a confirmar com o eletricista após abrir o QD e conferir o ramal</text>
+<rect x="290.00" y="221.00" width="120.00" height="66.00" fill="white" stroke="#000" stroke-width="0.5"/>
+<rect x="290.00" y="221.00" width="120.00" height="11" fill="#121212"/>
+<text x="294.00" y="229.50" font-size="8.34" fill="#ffffff" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">MAXCASA</text>
+<text x="407.00" y="227.45" font-size="2.64" fill="#fac83c" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ESTUDO · NÃO EXECUTIVO</text>
+<line x1="290.00" y1="232.00" x2="410.00" y2="232.00" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="234.75" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">OBRA</text>
+<text x="292.00" y="237.15" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">MaxHaus Mobi · Apto 81 Duplex · Bloco I · Main Floor</text>
+<line x1="290.00" y1="239.40" x2="410.00" y2="239.40" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="242.15" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ENDEREÇO</text>
+<text x="292.00" y="244.55" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Rua João Baldinato, 109 · Vila Suzana · São Paulo/SP</text>
+<line x1="290.00" y1="246.80" x2="410.00" y2="246.80" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="249.55" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CLIENTE</text>
+<text x="292.00" y="251.95" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Giovany Belo do Nascimento</text>
+<line x1="290.00" y1="254.20" x2="410.00" y2="254.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="256.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PROJETO</text>
+<text x="292.00" y="259.35" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Projeto elétrico integrado · ELI-R03</text>
+<line x1="290.00" y1="261.60" x2="410.00" y2="261.60" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="264.35" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CONTEÚDO</text>
+<text x="292.00" y="266.75" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">QUADRO DE CIRCUITOS (QD) E COMPOSIÇÃO DOS COMANDOS</text>
+<line x1="290.00" y1="270.20" x2="410.00" y2="270.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PRANCHA</text>
+<text x="292.00" y="276.60" font-size="3.06" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ELI-07  (8/14)</text>
+<line x1="326.00" y1="270.20" x2="326.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="328.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ESCALA</text>
+<text x="328.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">—</text>
+<line x1="356.00" y1="270.20" x2="356.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="358.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DATA</text>
+<text x="358.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">02/12/2026</text>
+<line x1="382.00" y1="270.20" x2="382.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="384.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">REVISÃO</text>
+<text x="384.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="292.00" y="284.80" font-size="1.81" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Cotas em mm · conferir em obra · pontos EB ±10 cm, PE ±150 mm · sem ART</text>
+<text x="291.00" y="219.50" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R00</text>
+<text x="299.00" y="219.50" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="219.50" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Primeira emissão: existentes, comandos, tomadas, rede e ar.</text>
+<text x="291.00" y="216.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R01</text>
+<text x="299.00" y="216.30" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="216.30" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem Crestron; dimmer em todas as luzes, exceto Quarto 2. Padrão MAXCASA.</text>
+<text x="291.00" y="213.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R02</text>
+<text x="299.00" y="213.10" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="213.10" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem comando no canto P02/P03: S-Q1 na caixa existente, S-B por dentro, T1D no S-H1.</text>
+<text x="291.00" y="209.90" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="299.00" y="209.90" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">02/12</text>
+<text x="309.00" y="209.90" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Boxit IL-R07 consolidado, rotas e metragens atualizadas.</text>
+<text x="291.00" y="206.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">REVISÕES</text>
+<line x1="290.00" y1="207.30" x2="410.00" y2="207.30" stroke="#000" stroke-width="0.13"/>
+</svg>

@@ -1,0 +1,30 @@
+﻿ID;Ambiente;X mm;Y mm;Altura mm;Situação;Função;Circuito;Comando;Conferência no SKP;Observação do caderno
+EB-03;Quarto principal · office;2942;1579;2620;CONFERIR;"provavelmente é o mesmo ponto PE-05 das fotos (0,5 m ao sul); se forem dois, EB-03 vira tampa cega";;;Caixa conferida;IL-R07 em aberto nº 1
+PE-05;Quarto principal · office;2919;1086;2620;MANTER;alimenta o par P-Q1 (office): corpo A centrado na saída (IL-R07 02/12);C02;S-Q4;Caixa conferida;
+EB-07;Quarto principal;5899;1403;2620;DESATIVAR;sem luminária na IL-R07: tampa cega pintada na cor da laje;;;Referência do caderno;
+PE-06;Quarto principal;5986;1051;2620;MANTER;alimenta o par P-Q2 (cabeceira sul): corpo A centrado na saída (IL-R07 02/12);C02;S-Q1 / S-Q2;Caixa conferida;
+PN-Q1;Quarto principal · office;3800;950;2620;ANULADO;derivação do PE-05 retirada: o par P-Q1 fica sobre o PE-05 (IL-R07 02/12);;;Referência do caderno;
+PN-Q2;Quarto principal;6075;2450;2620;ANULADO;descida pela divisória retirada: o par P-Q2 fica sobre o PE-06 (IL-R07 02/12);;;Referência do caderno;
+S-Q1;Quarto principal;3800;2600;1100;REAPROVEITAR;entrada do quarto: Q2D (dimmer 611037 + interruptor paralelo);C02;;Caixa conferida;face leste da parede do banheiro, entre a parede e a folha aberta da P03 (o AC-Q1 saiu desta parede na R03)
+S-Q2;Quarto principal;7330;125;750;NOVO;cabeceira sul, lado direito: Q2D (paralelo) + Q3 arandelas (dimmer 611037);C02;;Caixa conferida;entre a cama (até x 7100) e o móvel (de x 7499)
+S-Q4;Quarto principal · office;3530;2160;1100;REAPROVEITAR;office: Q1D (dimmer 611037);C02;;Caixa conferida;interruptor da base na face sul da parede do banheiro
+SP-4;Quarto principal;7720;2400;1100;NOVO;persiana J04 (sobe/desce);C06;;Caixa conferida;montante norte da J04, sobre o móvel
+SP-5;Quarto principal · office;3700;125;1100;NOVO;persiana J05 (sobe/desce);C06;;Caixa conferida;montante leste da J05, sobre a mesa
+TQ-L;Quarto principal;4950;125;600;NOVO;2×TUG + USB · criado esquerdo (parede sul);C06;;Caixa conferida;
+TQ-R;Quarto principal;7190;125;600;NOVO;2×TUG + USB · criado direito (parede sul);C06;;Caixa conferida;
+PE-08;Quarto principal;5470;125;300;REAPROVEITAR;caixa baixa existente: sobe a +1,20 para a arandela AQ-E (IL-R07 02/12);C02;;Caixa conferida;
+TV-Q;Quarto principal;6076;3040;1250;NOVO;2×TUG atrás da TV do quarto;C06;;Caixa conferida;"divisória drywall, face do quarto; AC-Q1 acima (+2,18)"
+PE-09;Quarto principal;7093;125;300;REAPROVEITAR;caixa baixa existente: sobe a +1,20 para a arandela AQ-D (IL-R07 02/12);C02;;Caixa conferida;
+T04;Quarto principal;7560;125;300;MANTER;TUG · canto sudeste, sobre o móvel;C06;;Caixa conferida;
+MP04;Quarto principal;7720;2220;2500;NOVO;motor 127 V da persiana J04;C06;SP-4;Caixa conferida;
+AQ-E;Quarto principal;5470;125;1200;NOVO;arandela esquerda, parede sul · chave na peça, dimmer Q3 no S-Q2;C02;S-Q2 + peça;Caixa conferida;
+AQ-D;Quarto principal;7093;125;1200;NOVO;arandela direita, parede sul · chave na peça, dimmer Q3 no S-Q2;C02;S-Q2 + peça;Caixa conferida;
+T-OF1;Quarto principal · office;3000;125;300;NOVO;2×TUG sob o peitoril da J05 · mesa;C06;;Caixa conferida;
+T-OF2;Quarto principal · office;4400;125;300;NOVO;2×TUG + USB · mesa, lado leste;C06;;Caixa conferida;
+T-OFb;Quarto principal · office;2300;125;300;REAPROVEITAR;TUG · montante oeste da J05 (luminária, impressora);C06;;Caixa conferida;
+T-BW;Quarto principal · office;2577;2160;300;REAPROVEITAR;TUG · face sul da parede do banheiro (aspirador, armário);C06;;Caixa conferida;
+T07;Quarto principal · office;2450;1810;300;CONFERIR;posição sem parede no layout atual (antigo closet): se estava em parede demolida, eliminar;;;Caixa conferida;
+MP05;Quarto principal · office;3590;125;2500;NOVO;motor 127 V da persiana J05;C06;SP-5;Caixa conferida;
+R-QTV;Quarto principal;6300;3040;1250;NOVO;1×RJ45 atrás da TV do quarto;;;Caixa conferida;
+R-OF;Quarto principal · office;3200;125;300;OPCIONAL;ponto do office do quarto principal fora dos quatro enlaces;;;Caixa conferida;
+R-OFb;Quarto principal · office;2300;200;1300;REAPROVEITAR;caixa e duto secos no montante da J05, sem Cat6 nesta etapa;;;Caixa conferida;

@@ -1,6 +1,6 @@
 # MaxHaus — MainFloor
 
-Acervo integrado do living e banheiro térreo, consolidado em 30/11/2026. Base conjunta: **MaxHaus_R100.skp**, com atualização dos metais do banheiro em 28/11.
+Modelo vigente para revisão em 04/12/2026. [Abrir a R103, os estudos de cores e a conferência por ambiente](modelo/R103/README.md). A R103 integra a elétrica ELI-R03 e a iluminação IL-R07 sobre a [base R102](modelo/R102/LEIA-ME_R102.md).
 
 - [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
 - [Bath MainFloor: banheiro do térreo](Bath%20MainFloor/README.md)

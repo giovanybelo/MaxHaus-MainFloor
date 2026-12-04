@@ -1,0 +1,42 @@
+﻿ID;Ambiente;X mm;Y mm;Altura mm;Situação;Função;Circuito;Comando;Conferência no SKP;Observação do caderno
+PE-04;Hall / entrada;3000;6085;2620;MANTER;alimenta o par P-H1 do hall;C01;S-H1;Caixa conferida;EB-06 da base (2942, 6237) é o mesmo ponto
+EB-08;Sala de TV;5901;3908;2620;CONFERIR;"saída na laje a conferir; se confirmada, alimenta os pares Boxit P-T1 e P-T2";C01;S-H1;Caixa conferida;IL-R07 em aberto nº 1
+EB-09;Sala de TV;5901;6237;2620;ANULADO;"cai sobre o vidro da claraboia (não furável): não existe na cobertura; não executar";;;Referência do caderno;
+PE-02;Sala de estar;6110;8434;2620;MANTER;alimenta a Zettelz Z1 com gancho desviador até (6140, 7965), sobre a mesa;C01;S-H1;Caixa conferida;
+PE-01;Sala de estar;5090;8816;2620;MANTER;alimenta o par P-E1;C01;S-H1;Caixa conferida;
+PE-03;Sala de estar;6975;8743;2620;MANTER;alimenta o par P-E2;C01;S-H1;Caixa conferida;
+PN-T;Sala de TV;4300;3900;2620;CONFERIR;"alternativa ao EB-08; alimentação dos pares Boxit na sala de TV";C01;S-H1;Caixa conferida;
+S-H1;Hall / entrada;790;6200;1100;REAPROVEITAR;entrada: H1D hall + L1D estar + L2D Zettelz + T1D Boxit da TV (3 dimmers e 1 interruptor);C01;;Caixa conferida;caixa 4×4 da base junto à P01, lado da fechadura
+SP-12;Sala de estar;7720;7680;1100;NOVO;persianas J01 e J02 (sobe/desce);C04;;Caixa conferida;montante entre J01 e J02
+SP-3;Sala de TV;7720;4780;1100;NOVO;persiana J03 (sobe/desce);C05;;Caixa conferida;montante norte da J03
+SP-CT;Sala de estar;4650;9305;1100;ANULADO;cortina CT01 removida (decisão 02/12): sem comando;;;Referência do caderno;não executar
+T01;Sala de estar;7720;6971;300;MANTER;TUG · mesa / aparador;C04;;Caixa conferida;conferir se fica sob o peitoril da J02
+T-EST;Sala de estar;5887;9305;800;REAPROVEITAR;TUG da estante (régua interna);C04;;Caixa conferida;
+HP-E1;Sala de estar;5300;9305;1200;NOVO;TUG · HomePod mini oeste, atrás do aparelho;C04;;Caixa conferida;
+HP-E2;Sala de estar;7000;9305;1200;NOVO;TUG · HomePod mini leste, atrás do aparelho;C04;;Caixa conferida;
+MCT01;Sala de estar;4520;9250;2500;ANULADO;cortina CT01 removida (decisão 02/12): sem motor;;;Referência do caderno;não executar
+MP01;Sala de estar;7720;7860;2500;NOVO;motor 127 V da persiana J01;C04;SP-12;Caixa conferida;
+MP02;Sala de estar;7720;7500;2500;NOVO;motor 127 V da persiana J02;C04;SP-12;Caixa conferida;
+TV-S;Sala de TV;6326;3215;1250;NOVO;"2×TUG atrás da TV + passagem 1"" até o rack";C05;;Caixa conferida;"drywall da divisória; painel recortado atrás da TV"
+RK-1;Sala de TV;5300;3215;300;NOVO;2×TUG atrás do rack (oeste) · HomePod oeste;C05;;Caixa conferida;
+RK-2;Sala de TV;6900;3215;300;NOVO;2×TUG atrás do rack (leste) · HomePod leste / sub;C05;;Caixa conferida;
+T02;Sala de TV;7720;4920;300;MANTER;TUG · ponta leste do sofá (abajur, carregador);C05;;Caixa conferida;
+T03;Sala de TV;7720;3530;300;MANTER;TUG · ponta leste do rack;C05;;Caixa conferida;
+TP-01;Sala de TV;6200;6150;0;OPCIONAL;caixa de piso no encosto do sofá (2×TUG + USB);C05;;Referência do caderno;só se o contrapiso novo permitir
+MP03;Sala de TV;7720;4580;2500;NOVO;motor 127 V da persiana J03;C05;SP-3;Caixa conferida;
+T-H1;Hall / entrada;2977;5090;300;REAPROVEITAR;TUG do hall (aspirador);C05;;Caixa conferida;espera seca da base no pé da parede de concreto
+BT-3;Hall / entrada;130;5084;1100;DESATIVAR;atrás do pacote da porta camarão (Q4-R12): tampa cega;;;Referência do caderno;
+BT-4;Hall / entrada;130;5197;1100;DESATIVAR;"atrás do pacote da porta camarão (Q4-R12): tampa cega; o rack foi para a sala de TV";;;Referência do caderno;
+BT-5;Hall / entrada;130;5623;1100;DESATIVAR;atrás do pacote da porta camarão (Q4-R12): tampa cega;;;Referência do caderno;
+BT-TV;Sala de TV;6100;3215;300;NOVO;TUE do rack técnico no móvel da TV: roteador, switch PoE, nobreak;C10;;Caixa conferida;"dentro do móvel, com ventilação; independente das TUG RK-1/RK-2"
+QD;Hall / entrada;1350;7080;1500;MANTER;quadro de distribuição: novos disjuntores, DR 30 mA e DPS;;;Caixa conferida;a folha da P01 passa sobre o quadro: conferir
+CX-SIN;Hall / entrada;1050;7080;1500;MANTER;"chegada da operadora; Cat6/fibra até o rack técnico da sala de TV";;;Caixa conferida;posição a conferir junto ao QD
+CT-01;Hall / entrada;500;5510;1100;ANULADO;armário técnico do hall saiu (porta camarão Q4-R12): o rack vai para a sala de TV (CT-TV);;;Referência do caderno;
+CT-TV;Sala de TV;6000;3300;250;NOVO;"rack técnico no móvel da sala de TV: roteador Wi-Fi, switch PoE 8p, patch panel, nobreak; centro da casa";C10;;Caixa conferida;"móvel com fundo ventilado; chegada da CX-SIN pelo hall"
+R-TV;Sala de TV;6480;3215;1250;OPCIONAL;ponto atrás da TV da sala fora dos quatro enlaces;;;Caixa conferida;
+R-RK;Sala de TV;5450;3215;300;NOVO;2×RJ45 no rack da sala · terminações RJ01 e RJ02;;;Caixa conferida;
+R-T03;Sala de TV;7720;3420;1300;CONFERIR;tubulação seca de sinais junto ao T03: se existir, é a rota da sala até a CX-SIN;;;Caixa conferida;
+R-EST;Sala de estar;6030;9305;800;REAPROVEITAR;caixa e duto secos de reserva, sem Cat6 nesta etapa;;;Caixa conferida;
+R-H1;Hall / entrada;3080;5090;300;OPCIONAL;RJ45 de reserva no hall;;;Referência do caderno;
+AP-2;Sala de TV;5000;3215;2300;OPCIONAL;ponto de acesso Wi-Fi PoE sobre o painel;;;Referência do caderno;cabo pela divisória
+ES;Hall / entrada;3100;6700;300;OPCIONAL;eletroduto de reserva para balizadores nos degraus da escada;;;Referência do caderno;

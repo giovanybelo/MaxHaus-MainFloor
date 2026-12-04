@@ -1,0 +1,410 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect x="0" y="0" width="420" height="297" fill="white"/>
+<g transform="translate(6.00 13.00)">
+<text x="15.00" y="19.00" font-size="3.40" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">354,46 m de fio da iluminação · 98,11 m de retornos até as luminárias</text>
+<text x="15.00" y="26.00" font-size="2.25" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">94,54 m de eletroduto estimado para os trechos da iluminação, incluindo as ligações entre comandos paralelos.</text>
+<rect x="15.00" y="34.00" width="168.00" height="4.10" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="15.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Nº</text>
+<text x="24.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">GRUPO</text>
+<text x="55.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DE</text>
+<text x="80.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PARA</text>
+<text x="105.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DUTO m</text>
+<text x="125.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIOS</text>
+<text x="160.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIO m</text>
+<text x="15.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11</text>
+<text x="24.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">H1D</text>
+<text x="55.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="80.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-04</text>
+<text x="105.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,23</text>
+<text x="125.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">14,49</text>
+<rect x="15.00" y="41.80" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">8</text>
+<text x="24.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">L1D</text>
+<text x="55.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="80.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-01</text>
+<text x="105.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,28</text>
+<text x="125.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">29,64</text>
+<text x="15.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9</text>
+<text x="24.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">L1D</text>
+<text x="55.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-01</text>
+<text x="80.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-03</text>
+<text x="105.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,15</text>
+<text x="125.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">8,26</text>
+<rect x="15.00" y="49.20" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10</text>
+<text x="24.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">L2D</text>
+<text x="55.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="80.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-02</text>
+<text x="105.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,98</text>
+<text x="125.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">31,74</text>
+<text x="15.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">12</text>
+<text x="24.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T1D</text>
+<text x="55.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="80.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-08</text>
+<text x="105.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,82</text>
+<text x="125.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">31,25</text>
+<rect x="15.00" y="56.60" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">13</text>
+<text x="24.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T1D</text>
+<text x="55.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-08</text>
+<text x="80.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">P-T1</text>
+<text x="105.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">0,94</text>
+<text x="125.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,63</text>
+<text x="15.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">14</text>
+<text x="24.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T1D</text>
+<text x="55.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-08</text>
+<text x="80.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">P-T2</text>
+<text x="105.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,16</text>
+<text x="125.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">5,29</text>
+<rect x="15.00" y="64.00" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">31</text>
+<text x="24.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="55.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B</text>
+<text x="80.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-04</text>
+<text x="105.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,69</text>
+<text x="125.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,88</text>
+<text x="15.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">32</text>
+<text x="24.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="55.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-04</text>
+<text x="80.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1b</text>
+<text x="105.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">0,48</text>
+<text x="125.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,23</text>
+<rect x="15.00" y="71.40" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">33</text>
+<text x="24.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="55.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1b</text>
+<text x="80.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1c</text>
+<text x="105.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,46</text>
+<text x="125.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">6,19</text>
+<text x="15.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">34</text>
+<text x="24.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="55.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1c</text>
+<text x="80.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1d</text>
+<text x="105.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,66</text>
+<text x="125.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">6,77</text>
+<rect x="15.00" y="78.80" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">35</text>
+<text x="24.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="55.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1d</text>
+<text x="80.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1a</text>
+<text x="105.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,48</text>
+<text x="125.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,24</text>
+<text x="15.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">36</text>
+<text x="24.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B2</text>
+<text x="55.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B2</text>
+<text x="80.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-05</text>
+<text x="105.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,23</text>
+<text x="125.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,49</text>
+<rect x="15.00" y="86.20" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">39</text>
+<text x="24.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EX01</text>
+<text x="55.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B</text>
+<text x="80.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EX01</text>
+<text x="105.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,76</text>
+<text x="125.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10,08</text>
+<text x="15.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">15</text>
+<text x="24.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q1D</text>
+<text x="55.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q4</text>
+<text x="80.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-05</text>
+<text x="105.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,53</text>
+<text x="125.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">12,38</text>
+<rect x="15.00" y="93.60" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16</text>
+<text x="24.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q2D</text>
+<text x="55.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q1</text>
+<text x="80.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PE-06</text>
+<text x="105.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">5,78</text>
+<text x="125.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="160.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">19,14</text>
+<line x1="15.00" y1="97.30" x2="183.00" y2="97.30" stroke="#000" stroke-width="0.20"/>
+<rect x="215.00" y="34.00" width="168.00" height="4.10" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="215.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">Nº</text>
+<text x="224.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">GRUPO</text>
+<text x="255.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DE</text>
+<text x="280.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PARA</text>
+<text x="305.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DUTO m</text>
+<text x="325.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIOS</text>
+<text x="360.80" y="37.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIO m</text>
+<text x="215.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">17</text>
+<text x="224.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q2D paralelo</text>
+<text x="255.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q1</text>
+<text x="280.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q2</text>
+<text x="305.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10,33</text>
+<text x="325.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T T RP PE</text>
+<text x="360.80" y="41.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">43,74</text>
+<rect x="215.00" y="41.80" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">37</text>
+<text x="224.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q3</text>
+<text x="255.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q2</text>
+<text x="280.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AQ-D</text>
+<text x="305.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">0,76</text>
+<text x="325.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="44.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,07</text>
+<text x="215.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">38</text>
+<text x="224.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q3</text>
+<text x="255.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AQ-D</text>
+<text x="280.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">AQ-E</text>
+<text x="305.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,79</text>
+<text x="325.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="48.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">7,16</text>
+<rect x="215.00" y="49.20" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">18</text>
+<text x="224.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1</text>
+<text x="280.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-02</text>
+<text x="305.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,85</text>
+<text x="325.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="52.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">13,34</text>
+<text x="215.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">19</text>
+<text x="224.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-02</text>
+<text x="280.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2b</text>
+<text x="305.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">0,61</text>
+<text x="325.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="55.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,64</text>
+<rect x="215.00" y="56.60" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">20</text>
+<text x="224.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2b</text>
+<text x="280.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2a</text>
+<text x="305.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,01</text>
+<text x="325.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="59.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,84</text>
+<text x="215.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">21</text>
+<text x="224.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2a</text>
+<text x="280.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1a</text>
+<text x="305.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,31</text>
+<text x="325.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="63.30" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">5,72</text>
+<rect x="215.00" y="64.00" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">22</text>
+<text x="224.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1a</text>
+<text x="280.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1b</text>
+<text x="305.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,01</text>
+<text x="325.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="67.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,84</text>
+<text x="215.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">23</text>
+<text x="224.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1b</text>
+<text x="280.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K3b</text>
+<text x="305.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,26</text>
+<text x="325.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="70.70" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">8,58</text>
+<rect x="215.00" y="71.40" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">24</text>
+<text x="224.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="255.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K3b</text>
+<text x="280.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K3a</text>
+<text x="305.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,01</text>
+<text x="325.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="74.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,84</text>
+<text x="215.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">25</text>
+<text x="224.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="255.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S2</text>
+<text x="280.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-01</text>
+<text x="305.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,91</text>
+<text x="325.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="78.10" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10,54</text>
+<rect x="215.00" y="78.80" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">26</text>
+<text x="224.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="255.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-01</text>
+<text x="280.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K4b</text>
+<text x="305.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,06</text>
+<text x="325.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="81.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,99</text>
+<text x="215.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">27</text>
+<text x="224.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="255.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K4b</text>
+<text x="280.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K4a</text>
+<text x="305.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,32</text>
+<text x="325.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="85.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">5,76</text>
+<rect x="215.00" y="86.20" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">28</text>
+<text x="224.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="255.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K4a</text>
+<text x="280.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K5a</text>
+<text x="305.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,61</text>
+<text x="325.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="89.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">6,64</text>
+<text x="215.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">29</text>
+<text x="224.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="255.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K5a</text>
+<text x="280.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K5b</text>
+<text x="305.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">1,32</text>
+<text x="325.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R N PE</text>
+<text x="360.80" y="92.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">5,76</text>
+<rect x="215.00" y="93.60" width="168.00" height="3.70" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="215.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">30</text>
+<text x="224.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D paralelo</text>
+<text x="255.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1</text>
+<text x="280.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S2</text>
+<text x="305.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,50</text>
+<text x="325.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T T N PE</text>
+<text x="360.80" y="96.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16,39</text>
+<line x1="215.00" y1="97.30" x2="383.00" y2="97.30" stroke="#000" stroke-width="0.20"/>
+<text x="15.00" y="105.30" font-size="2.60" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">SUBTOTAIS POR GRUPO DE ILUMINAÇÃO</text>
+<rect x="15.00" y="110.30" width="123.00" height="3.80" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="15.80" y="113.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">GRUPO</text>
+<text x="33.80" y="113.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">QD</text>
+<text x="46.80" y="113.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">COMANDO</text>
+<text x="94.80" y="113.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DUTO m</text>
+<text x="116.80" y="113.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIO m</text>
+<text x="15.80" y="116.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B1</text>
+<text x="33.80" y="116.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="46.80" y="116.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B</text>
+<text x="94.80" y="116.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">8,77</text>
+<text x="116.80" y="116.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">35,31</text>
+<rect x="15.00" y="117.50" width="123.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="120.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B2</text>
+<text x="33.80" y="120.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="46.80" y="120.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B2</text>
+<text x="94.80" y="120.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,23</text>
+<text x="116.80" y="120.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,49</text>
+<text x="15.80" y="123.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">H1D</text>
+<text x="33.80" y="123.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C01</text>
+<text x="46.80" y="123.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="94.80" y="123.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">4,23</text>
+<text x="116.80" y="123.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">14,49</text>
+<rect x="15.00" y="124.30" width="123.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="127.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K1D</text>
+<text x="33.80" y="127.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C03</text>
+<text x="46.80" y="127.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1</text>
+<text x="94.80" y="127.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,06</text>
+<text x="116.80" y="127.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">45,79</text>
+<text x="15.80" y="130.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">K2D</text>
+<text x="33.80" y="130.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C03</text>
+<text x="46.80" y="130.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1 / S2</text>
+<text x="94.80" y="130.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,73</text>
+<text x="116.80" y="130.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">50,08</text>
+<rect x="15.00" y="131.10" width="123.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="133.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">L1D</text>
+<text x="33.80" y="133.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C01</text>
+<text x="46.80" y="133.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="94.80" y="133.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,43</text>
+<text x="116.80" y="133.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">37,90</text>
+<text x="15.80" y="137.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">L2D</text>
+<text x="33.80" y="137.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C01</text>
+<text x="46.80" y="137.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="94.80" y="137.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">9,98</text>
+<text x="116.80" y="137.20" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">31,74</text>
+<rect x="15.00" y="137.90" width="123.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="140.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q1D</text>
+<text x="33.80" y="140.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="46.80" y="140.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q4</text>
+<text x="94.80" y="140.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">3,53</text>
+<text x="116.80" y="140.60" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">12,38</text>
+<text x="15.80" y="144.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q2D</text>
+<text x="33.80" y="144.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="46.80" y="144.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q1 / S-Q2</text>
+<text x="94.80" y="144.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">16,12</text>
+<text x="116.80" y="144.00" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">62,88</text>
+<rect x="15.00" y="144.70" width="123.00" height="3.40" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="147.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q3</text>
+<text x="33.80" y="147.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C02</text>
+<text x="46.80" y="147.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-Q2</text>
+<text x="94.80" y="147.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">2,54</text>
+<text x="116.80" y="147.40" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,22</text>
+<text x="15.80" y="150.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">T1D</text>
+<text x="33.80" y="150.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">C01</text>
+<text x="46.80" y="150.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1</text>
+<text x="94.80" y="150.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,92</text>
+<text x="116.80" y="150.80" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">41,17</text>
+<line x1="15.00" y1="151.50" x2="138.00" y2="151.50" stroke="#000" stroke-width="0.20"/>
+<text x="160.00" y="109.30" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Fio total é a soma dos comprimentos de cada condutor, com 0,30 m de sobra por ponta. O eletroduto inclui 10% de</text>
+<text x="160.00" y="112.60" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">margem de rota.</text>
+<text x="160.00" y="119.90" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R retorno · N neutro · PE proteção · T viajante · RP comum comutado. Validar a ligação dos paralelos e do dimmer</text>
+<text x="160.00" y="123.20" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">escolhido.</text>
+<text x="160.00" y="130.50" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EX01 aparece na tabela por compartilhar a caixa S-B. Seu trecho e a alimentação QD → caixas ficam fora dos totais</text>
+<text x="160.00" y="133.80" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">de iluminação.</text>
+<text x="160.00" y="141.10" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">B2 vai até a interface do espelho. As fitas são 2 × 1,60 m; medir os cabos 12 V após confirmação do local da</text>
+<text x="160.00" y="144.40" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">fonte.</text>
+<text x="160.00" y="151.70" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">As sete pontes entre Boxit são medidas à parte dos trechos prediais: 0,23 m por ponte e 9,03 m de fio com sobras.</text>
+<text x="160.00" y="159.00" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Confirmar em obra os caminhos e os segmentos que usarão caixas e dutos existentes antes do fechamento do</text>
+<text x="160.00" y="162.30" font-size="2.03" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">quantitativo.</text>
+<text x="15.00" y="176.00" font-size="2.40" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">T1D · ALIMENTAÇÃO DA SALA DE TV</text>
+<rect x="15.00" y="181.00" width="182.00" height="4.00" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="15.80" y="184.00" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">CENÁRIO</text>
+<text x="48.80" y="184.00" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ROTA</text>
+<text x="159.80" y="184.00" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">DUTO m</text>
+<text x="178.80" y="184.00" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FIO m</text>
+<text x="15.80" y="187.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">EB-08 · base</text>
+<text x="48.80" y="187.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1 → EB-08 → ramais P-T1 + P-T2</text>
+<text x="159.80" y="187.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">11,92</text>
+<text x="178.80" y="187.90" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">41,17</text>
+<rect x="15.00" y="188.60" width="182.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="15.80" y="191.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PN-T · alternativa</text>
+<text x="48.80" y="191.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-H1 → PN-T → P-T1 → P-T2</text>
+<text x="159.80" y="191.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">10,98</text>
+<text x="178.80" y="191.50" font-size="1.95" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">38,33</text>
+<line x1="15.00" y1="192.20" x2="197.00" y2="192.20" stroke="#000" stroke-width="0.20"/>
+</g>
+<rect x="10" y="5" width="405" height="287" fill="none" stroke="#000" stroke-width="0.13"/>
+<rect x="20" y="10" width="390" height="277" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="25.00" y="19.20" font-size="5.84" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">METRAGEM DE FIOS · DO COMANDO À ILUMINAÇÃO</text>
+<text x="25.00" y="22.30" font-size="2.50" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Estimativa de orçamento para 1,5 mm². IDs de trecho correspondem às ELI-09 e ELI-10.</text>
+<rect x="290.00" y="221.00" width="120.00" height="66.00" fill="white" stroke="#000" stroke-width="0.5"/>
+<rect x="290.00" y="221.00" width="120.00" height="11" fill="#121212"/>
+<text x="294.00" y="229.50" font-size="8.34" fill="#ffffff" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">MAXCASA</text>
+<text x="407.00" y="227.45" font-size="2.64" fill="#fac83c" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ESTUDO · NÃO EXECUTIVO</text>
+<line x1="290.00" y1="232.00" x2="410.00" y2="232.00" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="234.75" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">OBRA</text>
+<text x="292.00" y="237.15" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">MaxHaus Mobi · Apto 81 Duplex · Bloco I · Main Floor</text>
+<line x1="290.00" y1="239.40" x2="410.00" y2="239.40" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="242.15" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ENDEREÇO</text>
+<text x="292.00" y="244.55" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Rua João Baldinato, 109 · Vila Suzana · São Paulo/SP</text>
+<line x1="290.00" y1="246.80" x2="410.00" y2="246.80" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="249.55" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CLIENTE</text>
+<text x="292.00" y="251.95" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Giovany Belo do Nascimento</text>
+<line x1="290.00" y1="254.20" x2="410.00" y2="254.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="256.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PROJETO</text>
+<text x="292.00" y="259.35" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Projeto elétrico integrado · ELI-R03</text>
+<line x1="290.00" y1="261.60" x2="410.00" y2="261.60" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="264.35" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CONTEÚDO</text>
+<text x="292.00" y="266.75" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">METRAGEM DE FIOS · DO COMANDO À ILUMINAÇÃO</text>
+<line x1="290.00" y1="270.20" x2="410.00" y2="270.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PRANCHA</text>
+<text x="292.00" y="276.60" font-size="3.06" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ELI-12  (13/14)</text>
+<line x1="326.00" y1="270.20" x2="326.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="328.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ESCALA</text>
+<text x="328.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">—</text>
+<line x1="356.00" y1="270.20" x2="356.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="358.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DATA</text>
+<text x="358.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">02/12/2026</text>
+<line x1="382.00" y1="270.20" x2="382.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="384.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">REVISÃO</text>
+<text x="384.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="292.00" y="284.80" font-size="1.81" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Cotas em mm · conferir em obra · pontos EB ±10 cm, PE ±150 mm · sem ART</text>
+<text x="291.00" y="219.50" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R00</text>
+<text x="299.00" y="219.50" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="219.50" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Primeira emissão: existentes, comandos, tomadas, rede e ar.</text>
+<text x="291.00" y="216.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R01</text>
+<text x="299.00" y="216.30" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="216.30" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem Crestron; dimmer em todas as luzes, exceto Quarto 2. Padrão MAXCASA.</text>
+<text x="291.00" y="213.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R02</text>
+<text x="299.00" y="213.10" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="213.10" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem comando no canto P02/P03: S-Q1 na caixa existente, S-B por dentro, T1D no S-H1.</text>
+<text x="291.00" y="209.90" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="299.00" y="209.90" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">02/12</text>
+<text x="309.00" y="209.90" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Boxit IL-R07 consolidado, rotas e metragens atualizadas.</text>
+<text x="291.00" y="206.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">REVISÕES</text>
+<line x1="290.00" y1="207.30" x2="410.00" y2="207.30" stroke="#000" stroke-width="0.13"/>
+</svg>

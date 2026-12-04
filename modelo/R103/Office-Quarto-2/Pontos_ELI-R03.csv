@@ -1,0 +1,25 @@
+﻿ID;Ambiente;X mm;Y mm;Altura mm;Situação;Função;Circuito;Comando;Conferência no SKP;Observação do caderno
+EB-01;Quarto 2 / escritório (antiga cozinha);1184;1579;2620;REAPROVEITAR;caixa de passagem da linha K2D (4 spots do MaxQuintal), acima do forro F2 +2,32;C03;S1 / S2;Caixa conferida;"acesso pelo furo do K4a; conferir posição ±10 cm"
+EB-02;Quarto 2 / escritório (antiga cozinha);1184;3908;2620;REAPROVEITAR;caixa de passagem da linha K1D (6 spots), acima do forro F1 +2,46;C03;S1;Caixa conferida;"acesso pelo furo do K2a; conferir posição ±10 cm"
+S1;Quarto 2 / escritório (antiga cozinha);2110;4960;1100;NOVO;"entrada do Quarto 2: K1D (interruptor) + K2D (interruptor paralelo), sem dimmer; 1 módulo livre";C03;;Caixa conferida;acesso garantido nas duas alternativas de porta
+S2;Quarto 2 / escritório (antiga cozinha);2110;1780;1100;NOVO;sofá-cama: K2D (interruptor paralelo);C03;;Caixa conferida;drywall nova
+SP-6;Quarto 2 / escritório (antiga cozinha);130;1600;1100;OPCIONAL;persiana/blackout J06 (se motorizada);C07;;Referência do caderno;
+T-Q2a;Quarto 2 / escritório (antiga cozinha);130;2750;950;NOVO;2×TUG da bancada (ponta sul);C07;;Caixa conferida;
+T08;Quarto 2 / escritório (antiga cozinha);130;3380;1100;REAPROVEITAR;2×TUG da bancada;C07;;Caixa conferida;caixa até +1,15: abaixo do nicho (+1,25). Acima disso, rebaixar a +0,95
+T09;Quarto 2 / escritório (antiga cozinha);130;3730;1100;REAPROVEITAR;2×TUG + USB da bancada;C07;;Caixa conferida;idem T08
+BT-1;Quarto 2 / escritório (antiga cozinha);130;4033;1100;REAPROVEITAR;2×TUG da bancada;C07;;Caixa conferida;idem T08
+BT-2;Quarto 2 / escritório (antiga cozinha);130;4629;1100;REAPROVEITAR;2×TUG da bancada (ponta norte);C07;;Caixa conferida;idem T08
+T-SW;Quarto 2 / escritório (antiga cozinha);130;1450;300;NOVO;2×TUG · sofá-cama, lado oeste;C07;;Caixa conferida;
+T-SE;Quarto 2 / escritório (antiga cozinha);2110;930;300;REAPROVEITAR;2×TUG · sofá-cama, lado leste;C07;;Caixa conferida;
+T05;Quarto 2 / escritório (antiga cozinha);2110;4680;300;REAPROVEITAR;TUG junto à porta do hall;C07;;Caixa conferida;"altura a conferir; se estiver a +1,10, fica no fundo do nicho"
+T06;Quarto 2 / escritório (antiga cozinha);2110;4180;1100;REAPROVEITAR;tomada no fundo do nicho de livros;C07;;Caixa conferida;altura a conferir
+T-NB;Quarto 2 / escritório (antiga cozinha);2110;3407;300;REAPROVEITAR;TUG sob o nicho leste;C07;;Caixa conferida;
+T-NU;Quarto 2 / escritório (antiga cozinha);2110;2335;1100;REAPROVEITAR;tomada USB no nicho leste;C07;;Caixa conferida;
+T-AQ;Quarto 2 / escritório (antiga cozinha);400;1780;1100;MANTER;TUE do aquecedor a gás AT-A, dentro da torre;C11;;Caixa conferida;acesso pela porta de manutenção
+MQ;Quarto 2 / escritório (antiga cozinha);171;1960;1100;DESATIVAR;ponto da máquina: tampa cega dentro da torre;;;Referência do caderno;
+DRV-L2;Quarto 2 / escritório (antiga cozinha);380;4700;2250;NOVO;"RESERVA (decisão 02/12): a fita Q4-L2 saiu; caixa com tampa e eletroduto seco até o S1, sem fiação";;;Caixa conferida;luz futura, só espera elétrica
+MP06;Quarto 2 / escritório (antiga cozinha);1950;150;2320;OPCIONAL;motor da persiana J06, no forro F2;C07;SP-6;Referência do caderno;
+R-Q2;Quarto 2 / escritório (antiga cozinha);130;3850;950;NOVO;1×RJ45 na mesa do Quarto 2;;;Caixa conferida;enlace direto ao CT-TV pelo forro F1, trajeto a conferir
+R-Q2N;Quarto 2 / escritório (antiga cozinha);2110;3211;1300;OPCIONAL;RJ45 no fundo do nicho (impressora / ponto de acesso);;;Referência do caderno;
+R-Q2S;Quarto 2 / escritório (antiga cozinha);2070;125;1300;DESATIVAR;"tampa cega; tubo seco fica como reserva";;;Referência do caderno;
+AP-1;Quarto 2 / escritório (antiga cozinha);1120;4300;2460;OPCIONAL;ponto de acesso Wi-Fi PoE no forro F1;;;Referência do caderno;

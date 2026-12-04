@@ -1,0 +1,121 @@
+{
+ "folhas": [
+  {
+   "code": "EB-00",
+   "title": "Capa · índice · legenda geral",
+   "scale": 20,
+   "origin": [
+    0.0,
+    -15440.0
+   ]
+  },
+  {
+   "code": "EB-01",
+   "title": "Planta base × projeto · o que muda",
+   "scale": 15,
+   "origin": [
+    9400.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-02",
+   "title": "Planta de layout cotada",
+   "scale": 15,
+   "origin": [
+    16700.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-03",
+   "title": "Planta de piso · níveis, caimentos e impermeabilização",
+   "scale": 15,
+   "origin": [
+    24000.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-04",
+   "title": "Planta de forro e iluminação",
+   "scale": 15,
+   "origin": [
+    31300.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-05",
+   "title": "Fachos de luz · planta e cortes",
+   "scale": 20,
+   "origin": [
+    38600.0,
+    -15440.0
+   ]
+  },
+  {
+   "code": "EB-06",
+   "title": "Hidráulica · água fria, quente e misturada",
+   "scale": 15,
+   "origin": [
+    48000.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-07",
+   "title": "Hidráulica · esgoto, ralos e ventilação",
+   "scale": 15,
+   "origin": [
+    55300.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-08",
+   "title": "Tubulações em vista frontal · P3 e P2",
+   "scale": 20,
+   "origin": [
+    62600.0,
+    -15440.0
+   ]
+  },
+  {
+   "code": "EB-09",
+   "title": "Tubulações em vista frontal · P5, P4 e P1",
+   "scale": 20,
+   "origin": [
+    72000.0,
+    -15440.0
+   ]
+  },
+  {
+   "code": "EB-10",
+   "title": "Elétrica · pontos, comandos e circuitos",
+   "scale": 15,
+   "origin": [
+    81400.0,
+    -13955.0
+   ]
+  },
+  {
+   "code": "EB-11",
+   "title": "Elétrica em vista frontal · alturas das caixas",
+   "scale": 20,
+   "origin": [
+    88700.0,
+    -15440.0
+   ]
+  },
+  {
+   "code": "EB-12",
+   "title": "Exaustão · rota do duto e corte do plenum",
+   "scale": 30,
+   "origin": [
+    98100.0,
+    -18410.0
+   ]
+  }
+ ]
+}

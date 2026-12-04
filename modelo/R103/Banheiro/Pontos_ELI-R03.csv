@@ -1,0 +1,10 @@
+﻿ID;Ambiente;X mm;Y mm;Altura mm;Situação;Função;Circuito;Comando;Conferência no SKP;Observação do caderno
+EB-04;Banheiro;2942;3652;2620;MANTER;alimenta os 4 spots B1 (4000K) e o exaustor EX01, acima do forro +2,33;C02;S-B;Caixa conferida;
+EB-05;Banheiro;2464;3862;2240;MANTER;ponto na parede do espelho: fitas B2 comuns 2700K (fonte 12 V na tomada existente, sem dimmer);C02;S-B2;Caixa conferida;
+S-B;Banheiro;3640;3420;1100;NOVO;dentro do banheiro, face interna da parede leste, entre o box e a P02: B1 spots (interruptor simples, sem dimmer) + EX01 exaustor (interruptor);C02;;Caixa conferida;"posição em estudo; validar em obra com Bath e responsável elétrico antes de instalar"
+S-B2;Banheiro;2380;4815;1100;REAPROVEITAR;"interruptor existente do banheiro, dedicado à fita do espelho (B2, sem dimmer); tomada ao lado";C02;;Caixa conferida;"embaixo do espelho, na parede da bancada (decisão 02/12): fora do box; validar afastamentos em obra; tomada ao lado com DR (C08)"
+T17;Banheiro;2265;4659;1100;MANTER;TUG do lavatório (IP44, tampa);C08;;Caixa conferida;
+T-BS;Banheiro;2265;3501;1100;CONFERIR;se for tomada: TUG do secador, ponta sul da bancada;C08;;Caixa conferida;
+T20;Banheiro;3226;4815;600;NOVO;TUE do toalheiro elétrico, atrás da bacia;C09;;Caixa conferida;
+EX01;Banheiro;3056;3534;2330;MANTER;exaustor no forro +2,33 (temporizador);C02;S-B;Caixa conferida;
+HX;Banheiro;3530;3889;1100;CONFERIR;símbolo sem legenda (campainha/sinal?): sem função prevista → tampa cega;;;Caixa conferida;

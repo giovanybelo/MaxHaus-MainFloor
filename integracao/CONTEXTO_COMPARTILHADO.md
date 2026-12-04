@@ -171,3 +171,8 @@ A pedido do usuário, banheiro-terreo passou a Bath MainFloor no repositório gi
 - Decisão do usuário: seguir com a porta azul de visor circular aramado, nas medidas da planta base e **abrindo para dentro, sentido horário** (dobradiças no batente norte). Pasta `3.1. Bath/2026-12-01_Porta_P02_R06`: vão 700 × 2103, folha 694 × 2088 × 40, visor Ø400 eixo 1550, ferragens níquel escovado, puxador 300 nas DUAS faces (novo), batedor a ~85° (contato com a bacia estimado ~89°). Substitui R04/R05. Pendente: vão real × tipo de batente (0,70 embutido ou ~0,77–0,78 com batente comum) e modelo da bacia.
 - Paleta em `3.1. Bath/2026-12-01_Paleta_Porta_Suvinil_Coral` (rev. 2, Suvinil + Coral, valores dos sites oficiais). Recomendada P1 **Suvinil Estrela Intensa R671** (#0F3F62); alternativas Suvinil R672, Coral Noite Ártica, Coral Azul Mediterrâneo, Suvinil R679. Para igualar ao Bleu Nuit: cor sob medida por espectrofotômetro a partir de uma peça real.
 - **R100 ATUALIZADO em 01/12** (em lugar, backup em `2026-11-27_R100/_backup/`): grupo `R06 | P02 ...` id 18496064 (porta 694x2088 cor Suvinil R671, complemento de parede sul 100, verga até 2110, perfil 700, arco de giro). Porta/retornos/perfil antigos ocultados como "SUBSTITUIDO R06". Outras 330 raízes conferidas idênticas via SDK. Escrita concluída; o arquivo está livre para os outros projetos.
+
+
+## 04/12/2026 · R103 para revisão
+
+[Modelo integrado e estudos de cor por ambiente](../modelo/R103/README.md). Aguardando aprovação das propostas de pintura.

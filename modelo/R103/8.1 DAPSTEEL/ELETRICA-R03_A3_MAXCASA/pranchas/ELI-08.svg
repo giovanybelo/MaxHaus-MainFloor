@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297">
+<rect x="0" y="0" width="420" height="297" fill="white"/>
+<g transform="translate(6.00 13.00)">
+<text x="16.00" y="20.00" font-size="3.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PENDÊNCIAS E INTERFACES</text>
+<rect x="16.00" y="24.00" width="380.00" height="4.00" stroke="#000" stroke-width="0.20" fill="#ececec"/>
+<text x="16.80" y="27.00" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">TEMA</text>
+<text x="40.80" y="27.00" font-size="2.00" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">O QUE FALTA</text>
+<text x="16.80" y="30.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Levantamento</text>
+<text x="40.80" y="30.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Conferir em obra todos os pontos da base (±10 cm), sobretudo EB-03 × PE-05, EB-08, T07, T-BS, HX, CX-SIN e R-T03.</text>
+<rect x="16.00" y="31.60" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="34.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Levantamento</text>
+<text x="40.80" y="34.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Abrir o QD: identificar os circuitos da antiga cozinha (forno, micro, bancada, máquina) e a capacidade do ramal. O circuito 220 V da cozinha, se existir, pode alimentar o AC-Q4.</text>
+<text x="16.80" y="38.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Levantamento</text>
+<text x="40.80" y="38.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Altura real das tomadas da antiga bancada (T08, T09, BT-1, BT-2): até +1,15 ficam; acima disso conflitam com o nicho (+1,25) e descem a +0,95.</text>
+<rect x="16.00" y="38.80" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="41.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="41.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Local da condensadora (tri-split ou 2 aparelhos) fora da J06: aprovar com o condomínio e confirmar o furo na verga.</text>
+<text x="16.80" y="45.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="45.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Capacidades 18.000 / 12.000 / 9.000 BTU são estimativas: o instalador dimensiona.</text>
+<rect x="16.00" y="46.00" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="48.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03: AC-S e AC-Q1 costas com costas na divisória drywall sala de TV × quarto (x 5765–6915, eixo 6340). Linhas, cabos PP e dreno sobem juntos dentro da divisória e correm a +2,45/+2,55 sobre a verga da P03 até o plenum do banheiro.</text>
+<text x="16.80" y="52.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="52.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Dreno conjunto: ~3,0 m da evaporadora ao HB-09 com caimento ≥ 1 % (≥ 30 mm). Medir a cota do HB-09: se ficar acima de +2,10, levar ao AT-B pelo forro do banheiro ou usar minibomba de dreno.</text>
+<rect x="16.00" y="53.20" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="56.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="56.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Medidas das evaporadoras (1,15 × 0,22 desenhadas pela marcação do usuário): confirmar com o modelo; deixar ≥ 0,15 livre até a laje para retorno do ar.</text>
+<text x="16.80" y="59.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Ar</text>
+<text x="40.80" y="59.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Folga do forro F1 (+2,46): Kitchen indicou cerca de 107 mm úteis. Três pares de linhas isoladas cabem lado a lado, com ~50 mm de altura.</text>
+<rect x="16.00" y="60.40" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="63.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Layout</text>
+<text x="40.80" y="63.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">IL-R07 de 02/12: cama com cabeceira ao sul (y 125–2425) e TV do quarto na divisória norte. TQ-L, TQ-R e S-Q2 passam para a parede sul; TV-Q e R-QTV vão para a divisória, abaixo do AC-Q1.</text>
+<text x="16.80" y="66.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="66.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Arandelas AQ-E / AQ-D nas caixas existentes PE-08 / PE-09 (parede sul), subindo a +1,20. Pares P-Q1 e P-Q2 sobre PE-05 e PE-06: PN-Q1 e PN-Q2 anulados.</text>
+<rect x="16.00" y="67.60" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="70.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="70.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Verificar carga LED e compatibilidade dos dimmers com os modelos escolhidos, sobretudo L1D e T1D, com 8 GU10 cada. Validar Q2D em paralelo e o comando de Q3 com o modelo das arandelas.</text>
+<text x="16.80" y="74.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="74.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Decisão 01/12: tudo dimerizado exceto o Quarto 2. R03: banheiro também sem dimmer (B1 e B2). Lâmpadas dimerizáveis só nos circuitos com dimmer; Q3 com E27 dimerizável e chave da peça mecânica.</text>
+<rect x="16.00" y="74.80" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="77.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="77.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Quarto 2 sem dimmer: K1D simples e K2D paralelo. Reaproveitar as 10 lâmpadas do Quarto 2 e as 4 do banheiro.</text>
+<text x="16.80" y="81.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Kitchen</text>
+<text x="40.80" y="81.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S1, S2 e as tomadas do Quarto 2 seguem a Q4 R05. O T-SE reaproveita a caixa da base em y ~930 (Kitchen marcava 1150).</text>
+<rect x="16.00" y="82.00" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="84.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Living</text>
+<text x="40.80" y="84.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Recorte do painel Ipê/Tauari só para a caixa atrás da TV: o S-TV saiu e T1D é comandado na entrada (S-H1). Os HomePods ficam sobre o rack.</text>
+<text x="16.80" y="88.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Living</text>
+<text x="40.80" y="88.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03: o AC-S fica sobre a TV (+2,22 a +2,55), com linha e dreno dentro da divisória. Interface com o painel: só quando o usuário decidir a marcenaria (regra 02/12). Cortina CT01 e motor MCT01 saíram (02/12).</text>
+<rect x="16.00" y="89.20" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="92.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="92.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03: AC-Q1 sobre a TV do quarto (divisória norte, +2,18 a +2,48); TV até +1,88. Os fachos Q2a/Q2b miram a cabeceira sul, longe do AC. Zettelz (L2D) com lâmpada E27 comum: interruptor no S-H1, sem dimmer.</text>
+<text x="16.80" y="95.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Bath</text>
+<text x="40.80" y="95.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">S-B dentro do banheiro, na parede leste, para B1 e EX01. A posição em planta está em estudo. Validar a posição e os afastamentos com Bath e o responsável elétrico antes da instalação.</text>
+<rect x="16.00" y="96.40" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="99.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Lighting</text>
+<text x="40.80" y="99.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">O caderno IL-R07 ainda lista S-TV. Para T1D, vale a decisão elétrica anterior de acionar no S-H1. B1 fica no S-B interno e Q2D no S-Q1 / S-Q2.</text>
+<text x="16.80" y="102.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Bath</text>
+<text x="40.80" y="102.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03: as linhas do AC-S e do AC-Q1 entram juntas no plenum do banheiro (+2,33) pela parede leste em y ~3106 e seguem a oeste até x 2190, paralelas ao duto Ø100 do EX01 (y 3534) sem cruzá-lo. O dreno desce na parede leste até o HB-09.</text>
+<rect x="16.00" y="103.60" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="106.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Bath</text>
+<text x="40.80" y="106.50" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03 (decisão 01/12): banheiro sem dimmer. B1 no S-B com interruptor simples; fita do espelho B2 no interruptor existente, com a fonte 12 V na tomada ao lado (sem S-B2 novo). Interruptor e tomada ficam embaixo do espelho, na parede da bancada, fora dos volumes 0/1/2; tomada com DR (decisão 02/12).</text>
+<text x="16.80" y="110.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Kitchen</text>
+<text x="40.80" y="110.10" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">R03 (02/12): AC-Q4 vai para a parede divisória com o banheiro (x 1900–2140, y 2400–3200, +2,08 a +2,38) e sopra para oeste. Kitchen Q4-R11: tomada 220 V do AC antigo (parede oeste) retirada; HB-01 só tamponado. Dreno na própria parede até a prumada AT-B.</text>
+<rect x="16.00" y="110.80" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="113.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Kitchen</text>
+<text x="40.80" y="113.70" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q4-R12 (02/12): porta camarão em y 5065, rente à face norte do pilar, de x 2140 à parede oeste; 3 folhas de 0,68 com pacote a oeste (x 100–220, y 5065–5745). S1 em (2110, 4960). BT-3, BT-4 e BT-5 atrás do pacote: tampa cega. O armário técnico saiu do hall: rack na sala de TV (CT-TV + TUE BT-TV, C10).</text>
+<text x="16.80" y="117.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Kitchen</text>
+<text x="40.80" y="117.30" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Q4-R12: porta y 5065, S1 y 4960, DRV-L2 como reserva seca. R-Q2 na parede oeste à altura da bancada, com um Cat6 direto do rack da sala.</text>
+<rect x="16.00" y="118.00" width="380.00" height="3.60" stroke="none" stroke-width="0.00" fill="#f7f7f7"/>
+<text x="16.80" y="120.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Escopo</text>
+<text x="40.80" y="120.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Pontos marcados OPCIONAL (TP-01, AP-1, AP-2, ES, MP06, SP-6, R-Q2N, R-H1) só entram com o "aprovado".</text>
+<line x1="16.00" y1="121.60" x2="396.00" y2="121.60" stroke="#000" stroke-width="0.20"/>
+<text x="16.00" y="127.60" font-size="2.60" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ALTURAS PADRÃO (centro da caixa, salvo indicação)</text>
+<text x="16.00" y="131.60" font-size="2.10" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• Comandos +1,10 · cabeceira +0,75 · TUG baixa +0,30 · bancada do Quarto 2 +0,95 (ou existente até +1,15) · atrás das TVs +1,25 · motores +2,50 (Quarto 2: no forro) · evaporadoras +2,00 a</text>
+<text x="16.00" y="134.70" font-size="2.10" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">+2,55.</text>
+<text x="16.00" y="137.80" font-size="2.10" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• Caixa 4×2 leva até 3 módulos e 4×4 até 6; o dimmer 611039 ocupa 2 módulos. Neutro em todas as caixas de comando.</text>
+<text x="16.00" y="144.90" font-size="2.60" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">FONTES</text>
+<text x="16.00" y="148.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• 01.2 MaxHaus Mobi / 4.1 Planta Base / PLANTA_ELETRICA.PDF (EL-006 rev.09).</text>
+<text x="16.00" y="151.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• 7.1 AutoCAD / 2026-12-01_COMPAT-PB-R00 (pontos EB, base transferida, NE-01…08).</text>
+<text x="16.00" y="154.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• 2.1 Lightining / IL_R07_CAD_A3_MAXCASA (caderno consolidado). Ver decisões de 02/12 no contexto compartilhado.</text>
+<text x="16.00" y="157.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• 4.1 Kitchen / 2026-12-01_Estudo_04_Quarto_Escritorio / Executivo Q4-R12 (porta, bancada, rede e forros).</text>
+<text x="16.00" y="160.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• 7.1 AutoCAD / 2026-11-17_CADERNOS-R00 (T01…T09, T17, T20, QD, AC01/AC02 do Caderno Alt. A).</text>
+<text x="16.00" y="163.90" font-size="2.00" fill="#111" text-anchor="start" font-family="Helvetica, Arial, sans-serif">• ARQUITETURA_MASTER.md e CONTEXTO_COMPARTILHADO.md (interfaces e decisões posteriores).</text>
+</g>
+<rect x="10" y="5" width="405" height="287" fill="none" stroke="#000" stroke-width="0.13"/>
+<rect x="20" y="10" width="390" height="277" fill="none" stroke="#000" stroke-width="0.5"/>
+<text x="25.00" y="19.20" font-size="5.84" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PENDÊNCIAS, INTERFACES E PRÓXIMOS PASSOS</text>
+<text x="25.00" y="22.30" font-size="2.50" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">O que precisa estar fechado antes de liberar para obra; interfaces com Lighting, Kitchen, Bath, Living e Air</text>
+<rect x="290.00" y="221.00" width="120.00" height="66.00" fill="white" stroke="#000" stroke-width="0.5"/>
+<rect x="290.00" y="221.00" width="120.00" height="11" fill="#121212"/>
+<text x="294.00" y="229.50" font-size="8.34" fill="#ffffff" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">MAXCASA</text>
+<text x="407.00" y="227.45" font-size="2.64" fill="#fac83c" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ESTUDO · NÃO EXECUTIVO</text>
+<line x1="290.00" y1="232.00" x2="410.00" y2="232.00" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="234.75" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">OBRA</text>
+<text x="292.00" y="237.15" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">MaxHaus Mobi · Apto 81 Duplex · Bloco I · Main Floor</text>
+<line x1="290.00" y1="239.40" x2="410.00" y2="239.40" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="242.15" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ENDEREÇO</text>
+<text x="292.00" y="244.55" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Rua João Baldinato, 109 · Vila Suzana · São Paulo/SP</text>
+<line x1="290.00" y1="246.80" x2="410.00" y2="246.80" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="249.55" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CLIENTE</text>
+<text x="292.00" y="251.95" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Giovany Belo do Nascimento</text>
+<line x1="290.00" y1="254.20" x2="410.00" y2="254.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="256.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PROJETO</text>
+<text x="292.00" y="259.35" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Projeto elétrico integrado · ELI-R03</text>
+<line x1="290.00" y1="261.60" x2="410.00" y2="261.60" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="264.35" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">CONTEÚDO</text>
+<text x="292.00" y="266.75" font-size="2.43" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">PENDÊNCIAS, INTERFACES E PRÓXIMOS PASSOS</text>
+<line x1="290.00" y1="270.20" x2="410.00" y2="270.20" stroke="#000" stroke-width="0.13"/>
+<text x="292.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">PRANCHA</text>
+<text x="292.00" y="276.60" font-size="3.06" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">ELI-08  (9/14)</text>
+<line x1="326.00" y1="270.20" x2="326.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="328.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">ESCALA</text>
+<text x="328.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">—</text>
+<line x1="356.00" y1="270.20" x2="356.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="358.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">DATA</text>
+<text x="358.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">02/12/2026</text>
+<line x1="382.00" y1="270.20" x2="382.00" y2="287.00" stroke="#000" stroke-width="0.13"/>
+<text x="384.00" y="272.95" font-size="1.88" fill="#787878" text-anchor="start" font-family="Helvetica, Arial, sans-serif">REVISÃO</text>
+<text x="384.00" y="276.30" font-size="2.64" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="292.00" y="284.80" font-size="1.81" fill="#808080" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Cotas em mm · conferir em obra · pontos EB ±10 cm, PE ±150 mm · sem ART</text>
+<text x="291.00" y="219.50" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R00</text>
+<text x="299.00" y="219.50" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="219.50" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Primeira emissão: existentes, comandos, tomadas, rede e ar.</text>
+<text x="291.00" y="216.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R01</text>
+<text x="299.00" y="216.30" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="216.30" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem Crestron; dimmer em todas as luzes, exceto Quarto 2. Padrão MAXCASA.</text>
+<text x="291.00" y="213.10" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R02</text>
+<text x="299.00" y="213.10" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">01/12</text>
+<text x="309.00" y="213.10" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Sem comando no canto P02/P03: S-Q1 na caixa existente, S-B por dentro, T1D no S-H1.</text>
+<text x="291.00" y="209.90" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">R03</text>
+<text x="299.00" y="209.90" font-size="1.95" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">02/12</text>
+<text x="309.00" y="209.90" font-size="1.81" fill="#555" text-anchor="start" font-family="Helvetica, Arial, sans-serif">Boxit IL-R07 consolidado, rotas e metragens atualizadas.</text>
+<text x="291.00" y="206.30" font-size="1.95" fill="#000" text-anchor="start" font-family="Helvetica, Arial, sans-serif" font-weight="bold">REVISÕES</text>
+<line x1="290.00" y1="207.30" x2="410.00" y2="207.30" stroke="#000" stroke-width="0.13"/>
+</svg>

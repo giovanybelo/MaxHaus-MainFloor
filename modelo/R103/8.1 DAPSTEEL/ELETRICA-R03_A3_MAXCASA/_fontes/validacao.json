@@ -1,0 +1,37 @@
+{
+ "rev": "ELI-R03",
+ "data": "02/12/2026",
+ "pranchas": [
+  "ELI-00",
+  "ELI-01",
+  "ELI-02",
+  "ELI-03",
+  "ELI-04",
+  "ELI-05",
+  "ELI-06",
+  "ELI-07",
+  "ELI-08",
+  "ELI-09",
+  "ELI-10",
+  "ELI-11",
+  "ELI-12",
+  "ELI-13"
+ ],
+ "pontos": 103,
+ "por_destino": {
+  "REAPROVEITAR": 23,
+  "CONFERIR": 7,
+  "MANTER": 17,
+  "DESATIVAR": 6,
+  "ANULADO": 6,
+  "NOVO": 34,
+  "OPCIONAL": 10
+ },
+ "dxf_entidades": 1137,
+ "circuitos": 16,
+ "comandos": 14,
+ "fontes": {
+  "COMPAT": "14c191c3a36ae8cb",
+  "il_r07_design": "94f83be5e0fa4dca"
+ }
+}
