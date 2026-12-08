@@ -176,3 +176,6 @@ A pedido do usuário, banheiro-terreo passou a Bath MainFloor no repositório gi
 ## 04/12/2026 · R103 para revisão
 
 [Modelo integrado e estudos de cor por ambiente](../modelo/R103/README.md). Aguardando aprovação das propostas de pintura.
+
+## 08/12/2026 · Novo capítulo: automação, persianas e som
+[Estudo de 07/12 e pendências](../automacao/README.md). Matter + Apple Home, persianas de madeira com motor novo, som sem fio, Crestron MC3 aposentado. Nada comprado.

@@ -5,6 +5,7 @@ Modelo vigente para revisão em 04/12/2026. [Abrir a R103, os estudos de cores e
 - [Living: definições e especificações](living/DEFINICOES_FINAIS.md)
 - [Bath MainFloor: banheiro do térreo](Bath%20MainFloor/README.md)
 - [Modelo R100](modelo/R100/MaxHaus_R100.skp)
+- [Automação, persianas e som (capítulo aberto em 08/12)](automacao/README.md)
 - [Situação dos executivos](executivo/STATUS.md)
 - [Interfaces cozinha/closet](integracao/INTERFACES.md)
 - [Histórico compartilhado](integracao/CONTEXTO_COMPARTILHADO.md)
