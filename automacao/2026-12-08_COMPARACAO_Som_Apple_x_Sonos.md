@@ -30,7 +30,7 @@ Preços consultados em 07–08/12/2026. São referências de loja, não orçamen
 | Sonos + Apple TV | Apple TV + Arc Ultra + Sub 4 + 2 Era 100 na sala + 2 Era 100 no quarto | ~R$ 30.700 |
 | Sonos em etapas | Fase 1: Apple TV + Arc Ultra + Sub 4 (~R$ 20.700). Depois: traseiras e quarto (~R$ 10.000) | ~R$ 30.700 |
 
-## Decisão do usuário (08/12/2026): Sonos + Apple TV
+## Decisão do usuário (08/12/2026): a priori, nada da linha Sonos. Escolha do som em aberto (Apple, híbrido com LHT ou adiar). A recomendação abaixo fica só como registro.
 
 ## Recomendação
 **Sonos na sala + Apple TV como central e fonte.**

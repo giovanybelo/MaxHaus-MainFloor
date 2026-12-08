@@ -11,7 +11,7 @@ Status: **estudo, nada comprado.** Base: [estudo de 07/12/2026](2026-12-07_ESTUD
 - **Crestron:** aposentar e vender MC3 + tela de parede. Substituto: iPad fixo × Apple HomeView importada.
 
 ## Pendências (ordem sugerida)
-1. ~~Som da sala~~ **DECIDIDO 08/12: Sonos + Apple TV** ([comparação](2026-12-08_COMPARACAO_Som_Apple_x_Sonos.md)). Próximo: confirmar HDMI eARC da TV e loja autorizada.
+1. Som da sala: **Sonos descartado a priori (08/12)**. Caminho em aberto: Apple, híbrido com as LHT, ou adiar ([comparação](2026-12-08_COMPARACAO_Som_Apple_x_Sonos.md)).
 2. Persianas de madeira: fabricante e tipo de motor.
 3. Modelos dos aparelhos de AC (Wi-Fi nativo?).
 4. Foto do controle das romanas (só se alguma ficar).
