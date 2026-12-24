@@ -1,0 +1,33 @@
+﻿ref;familia;cor_destaque;hex_foto;suvinil_mais_proxima;codigo;rgb;hex;ncs;deltaE2000;outras_suvinil;coral_lista_27;coral_muse;situacao_coral
+1;Azuis;Azul royal / cobalto;#21255C;Luau;R666;40,47,101;#282F65;;67,7;Imaginação Fértil E665;Zona do Crepúsculo;Azul Barroco;Zona do Crepúsculo: ID 2225271 sem HEX / Azul Barroco: ID 1982329 #94B5C2
+2;Azuis;Azul luminoso;#060F35;Luau;R666;40,47,101;#282F65;;67,7;Safira da Noite R663;Indigo Profundo;Azul Mediterrâneo;Indigo Profundo: ID 2225176 sem HEX / Azul Mediterrâneo: ID 1982187 #274C68
+3;Azuis;Azul jeans;#828896;Domingo Azul;N772;110,134,152;#6E8698;4020-B;30,4;Titânio P157;Céu de Raios;Azul Burguês;Céu de Raios: não localizada / Azul Burguês: ID 1982326 #829096
+4;Azuis;Azul empoeirado;#596B80;Sino da Igreja;E336;97,114,126;#61727E;5615-B01G;35,0;Domingo Azul N772;Valsa Azul;Azul Burguês;Valsa Azul: não localizada / Azul Burguês: ID 1982326 #829096
+5;Azuis;Azul claro acinzentado;#7F8581;Barra de Ferro;J163;151,157,161;#979DA1;4005-R93B;19,0;Arrecifes R521;Metrópole;Azul Prata;Metrópole: ID 2225628 sem HEX / Azul Prata: ID 1982258 sem HEX
+6;Azuis;Azul gelo;#959FA8;Golfinho;C336;144,158,168;#909EA8;3613-R95B;21,5;Geleiras Alpinas B520;Metrópole;Iceberg;Metrópole: ID 2225628 sem HEX / Iceberg: ID 1982083 sem HEX
+7;Verdes;Verde oliva musgo;#5A4C1B;Azeitona Verde;R729;108,87,48;#6C5730;;41,2;Matcha N858;Crise de Consciência;Musgo Esverdeado;Crise de Consciência: não localizada / Musgo Esverdeado: não localizada
+8;Verdes;Verde escuro do banco;#212A17;Verde Ubatuba;N899;37,51,37;#253325;8010-G10Y;65,9;Folha de Taioba N885;;Verde Trevo;Verde Trevo: não localizada
+9;Verdes;Verde menta / sálvia;#A2AC9C;Sálvia;N864;139,152,138;#8B988A;4010-G10Y;21,6;Verde-musgo RM007;Sálvia de Verão;Sálvia;Sálvia de Verão: ID 2226259 sem HEX / Sálvia: ID 1982206 sem HEX
+10;Verdes;Verde lima pistache;#BBAE7A;Salgueiro;N066;181,171,122;#B5AB7A;3023-G88Y;15,8;Verde-fashion P305;Folha de Oliveira;Pitada Mexicana;Folha de Oliveira: não localizada / Pitada Mexicana: não localizada
+11;Verdes;Aqua splash;#5B8A7E;Agave;E316;112,154,136;#709A88;3723-B94G;28,0;Verde-água RM029;Sálvia Vigorosa;Turquesa Veneziana;Sálvia Vigorosa: ID 2226230 sem HEX / Turquesa Veneziana: ID 1982195 sem HEX
+12;Verdes;Verde pistache acinzentado;#635E43;Jacaré;R295;101,100,72;#656448;6518-G73Y;37,4;Fundo do Mar D056;Verde Plantação;Folha de Alcachofra;Verde Plantação: ID 2227236 sem HEX / Folha de Alcachofra: ID 1982344 sem HEX
+13;Verdes;Verde botânico;#182B16;Verde Ubatuba;N899;37,51,37;#253325;8010-G10Y;65,9;Verde Taiga N877;Verde Colonial;Verde Absoluto;Verde Colonial: ID 1198818 sem HEX / Verde Absoluto: ID 1982366 sem HEX
+14;Verdes;Verde sálvia oliva;#74795F;Verde-exército;P302;102,110,87;#666E57;6116-G42Y;34,8;Sálvia N864;Verde Artesão;Sálvia;Verde Artesão: não localizada / Sálvia: ID 1982206 sem HEX
+15;Vinhos e lilases;Vermelho vinho do teto;#711220;Mármore Vinho;N680;127,29,46;#7F1D2E;3060-R;57,3;Bolsa de Veludo R570;Veludo Clássico;Burgundy;Veludo Clássico: ID 2225165 sem HEX / Burgundy: ID 1982139 #6E3936
+16;Vinhos e lilases;Amor(a) bordô amora;#3A1C1B;Geleia de Ameixa;R701;78,44,51;#4E2C33;7018-R06B;62,5;Vinho-Chassis RM061 / Bolsa de Veludo R570;Marrom Burguês;Vinhedo;Marrom Burguês: ID 1982144 sem HEX / Vinhedo: não localizada
+17;Vinhos e lilases;Vinho bordô veludo;#400E19;Vinho Sedutor;N708;91,27,46;#5B1B2E;5040-R10B;66,6;Mármore Vinho N680;Imbuia do Sul;Burgundy;Imbuia do Sul: ID 2225163 sem HEX / Burgundy: ID 1982139 #6E3936
+18;Vinhos e lilases;Vinho profundo do painel;#50000A;Desejo Escarlate;N707;102,43,38;#662B26;5040-Y90R;58,6;Vinho Sedutor N708;Vermelho Goya;Rota do Vinho;Vermelho Goya: ID 1198783 sem HEX / Rota do Vinho: ID 1982371 sem HEX
+19;Vinhos e lilases;Berinjela / ameixa;#2B1519;Geleia de Ameixa;R701;78,44,51;#4E2C33;7018-R06B;62,5;Berinjela Intenso R689;Imbuia do Sul;Licor de Ameixa;Imbuia do Sul: ID 2225163 sem HEX / Licor de Ameixa: não localizada
+20;Vinhos e lilases;Lilás lavanda;#9D8094;Surpresa de Amora;D231;178,144,154;#B2909A;3220-R20B;22,8;Mistura Encantada C681;Sonata;Colheita de Lavanda;Sonata: ID 2225930 sem HEX / Colheita de Lavanda: não localizada
+21;Vinhos e lilases;Lilás queimado;#5C494E;Visão Noturna;N890;85,63,67;#553F43;7010-R10B;52,7;Entardecer D090;Anel de Ametista;Violeta Antigo;Anel de Ametista: ID 2225164 sem HEX / Violeta Antigo: ID 1982402 sem HEX
+22;Vinhos e lilases;Rosa queimado;#733A34;Desejo Escarlate;N707;102,43,38;#662B26;5040-Y90R;58,6;Rosa-queimado Z016;;Rosa Empoeirada;Rosa Empoeirada: não localizada
+23;Terrosos e amarelos;Mostarda / ocre;#8D602B;Açúcar Queimado;R274;149,105,61;#95693D;4939-Y26R;32,4;Mostarda Picante R615;Ocre Profundo;Molho de Mostarda;Ocre Profundo: ID 2226124 sem HEX / Molho de Mostarda: não localizada
+24;Terrosos e amarelos;Âmbar mel;#B24D1C;Laranja;RM052;199,95,55;#C75F37;;33,2;Torta de Caramelo N621;Ferrugem;Sol Dourado;Ferrugem: ID 2226068 sem HEX / Sol Dourado: ID 1982180 sem HEX
+25;Terrosos e amarelos;Terracota do corredor;#7B3422;Café Colonial;N642;118,62,41;#763E29;5040-Y70R;49,2;Vesúvio R699 / Terracota R118;Tempero Forte;Pote de Argila;Tempero Forte: ID 1982236 sem HEX / Pote de Argila: não localizada
+26;Terrosos e amarelos;Vermelho queimado / ferrugem;#501007;Desejo Escarlate;N707;102,43,38;#662B26;5040-Y90R;58,6;Terracota R118;Vermelho Goya;Tempero Forte;Vermelho Goya: ID 1198783 sem HEX / Tempero Forte: ID 1982236 sem HEX
+27;Terrosos e amarelos;Marrom escuro das manchas;#553626;Marrom;RM038;82,68,60;#52443C;;50,2;;;Marrom do Século;Marrom do Século: ID 1982373 sem HEX
+28;Terrosos e amarelos;Marrom chocolate;#1D140F;Café Torrado;R703;69,51,48;#453330;7907-Y93R;59,9;Café Colonial N642;Brigadeiro;Bomba de Chocolate;Brigadeiro: ID 2227144 sem HEX / Bomba de Chocolate: ID 1982088 #8A7662
+29;Neutros;Bege taupe;#C8B29E;Bolo de Nozes;D276;201,173,140;#C9AD8C;2716-Y31R;11,2;Papel Picado B148;Calma Natural;Camurça;Calma Natural: não localizada / Camurça: ID 1982453 #BDA68D
+30;Neutros;Bege areia quente;#CBA67D;Bolo de Nozes;D276;201,173,140;#C9AD8C;2716-Y31R;11,2;Areia RM003;Calma Natural;Areia Quente;Calma Natural: não localizada / Areia Quente: ID 1982381 #F3E7DE
+31;Neutros;Marfim osso;#DBCEB7;Pudim de Caramelo;B168;229,217,202;#E5D9CA;;1,8;Marfim RM017;Branco Rússia;Marfim;Branco Rússia: não localizada / Marfim: ID 1982454 sem HEX
+32;Neutros;Branco leitoso creme;#E0D2C2;Pudim de Caramelo;B168;229,217,202;#E5D9CA;;1,8;Leite Quente G117;Branco Rússia;Creme Batido;Branco Rússia: não localizada / Creme Batido: ID 1982149 #D7C1A8
