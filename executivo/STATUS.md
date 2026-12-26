@@ -1,3 +1,7 @@
+# Atualização de 26/12/2026 · REV. Z4
+
+[Cadernos e prancha de esquadrias · REV. Z4 Executivo Final](caderno-alternativo-REV-Z4/LEIA-ME.md): box com 1 lâmina fixa, junto da área técnica, e 2 de correr. Substitui a REV. Z3. Medir em obra antes de fabricar; sem ART.
+
 # Atualização de 26/12/2026 · REV. Z3
 
 [Cadernos e prancha de esquadrias · REV. Z3 Executivo Final](caderno-alternativo-REV-Z3/LEIA-ME.md): porta do banheiro com vão de 900 × 2100 e box de 3 lâminas, da área técnica à outra parede (1170 mm pela planta). Substitui a REV. Z2. O box não toca mais na bancada. Medir em obra antes de fabricar; sem ART.
