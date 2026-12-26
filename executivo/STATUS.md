@@ -1,3 +1,7 @@
+# Atualização de 26/12/2026 · REV. Z
+
+[Cadernos Alternativo e Fornecedores · REV. Z Executivo Final](caderno-alternativo-REV-Z/LEIA-ME.md), montados no CADCraft no padrão MAXCASA. Substitui a REV. Y. Quatro pontos a confirmar marcados em vermelho nas pranchas; sem ART.
+
 # Atualização de 26/12/2026
 
 [Caderno Alternativo A · REV. Y](caderno-alternativo-REV-Y/LEIA-ME.md): parede do closet fechada (R05), parede do banheiro com 15 cm (R02) e Quarto 2. Para conferência, não liberado para execução.
