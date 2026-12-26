@@ -1,3 +1,7 @@
+# Atualização de 26/12/2026
+
+[Caderno Alternativo A · REV. Y](caderno-alternativo-REV-Y/LEIA-ME.md): parede do closet fechada (R05), parede do banheiro com 15 cm (R02) e Quarto 2. Para conferência, não liberado para execução.
+
 # Atualização de01/12/2026
 
 COMPAT-PB R00 e portaP02 R06 publicadas em Bath MainFloor. PortaR06 incorporada ao SKP. IL-R07 é estudo ainda pendente de aprovação. Forro2,33m e paginação complementar não estão integralmente refletidos no3D/executivo. Consulte [alterações da planta base](../Bath%20MainFloor/ATUALIZACAO_PLANTA_BASE_2026-12-01.md).
