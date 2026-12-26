@@ -1,3 +1,7 @@
+# Atualização de 26/12/2026 · REV. Z1
+
+[Cadernos Alternativo e Fornecedores · REV. Z1 Executivo Final](caderno-alternativo-REV-Z1/LEIA-ME.md): parede do banheiro para os dois lados, porta P02 para dentro, monolítico Palha e paginação do piso do banheiro. Substitui a REV. Z. Duas medidas a conferir em obra; sem ART.
+
 # Atualização de 26/12/2026 · REV. Z
 
 [Cadernos Alternativo e Fornecedores · REV. Z Executivo Final](caderno-alternativo-REV-Z/LEIA-ME.md), montados no CADCraft no padrão MAXCASA. Substitui a REV. Y. Quatro pontos a confirmar marcados em vermelho nas pranchas; sem ART.
