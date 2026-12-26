@@ -1,3 +1,7 @@
+# Atualização de 26/12/2026 · REV. Z2
+
+[Cadernos e prancha de esquadrias avulsa · REV. Z2 Executivo Final](caderno-alternativo-REV-Z2/LEIA-ME.md): box na CA-07 e na FO-07, divisão real das janelas e CA-07 separada para fornecedores. Substitui a REV. Z1. A folha do box esbarra na bancada: a decidir. Sem ART.
+
 # Atualização de 26/12/2026 · REV. Z1
 
 [Cadernos Alternativo e Fornecedores · REV. Z1 Executivo Final](caderno-alternativo-REV-Z1/LEIA-ME.md): parede do banheiro para os dois lados, porta P02 para dentro, monolítico Palha e paginação do piso do banheiro. Substitui a REV. Z. Duas medidas a conferir em obra; sem ART.
