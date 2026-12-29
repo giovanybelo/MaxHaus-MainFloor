@@ -48,3 +48,13 @@ Substitui a QT-R00. O que mudou: a parede das janelas da sala fica clara (decis�
 - https://www.leroymerlin.com.br/resina-multiuso-acqua-fosca-incolor-18-litros-hydronorth_92118670
 - https://www.lesteimper.com.br/resina-multiuso-acqua-fosca-incolor-18l-hydronorth
 - https://www.casasjardim.com.br/p-fundo-suvinil-preparador-de-parede-base-agua-3-6l-01956
+
+## Reparos do concreto aparente (teto e parede do hall) · recomendação, a aprovar
+
+- Não usar massa decorativa de cimento queimado nos remendos: é revestimento para a parede inteira e o remendo fica visível.
+- Falhas rasas, de 1 a 6 mm: argamassa de estucamento para concreto aparente. Referência: Sika MonoTop-2500, cores Cinza e Cinza Claro, saco de 20 kg, 1,45 kg/m² por mm (um saco cobre ~4,6 m² com 3 mm). A ficha não trata de teto: confirmar com a Sika.
+- Alternativa: estuque feito em obra, com cimento cinza, cimento branco, aditivo acrílico e água, com o traço acertado por amostras.
+- Buraco fundo, ferro aparente, ferrugem, trinca ou infiltração: avaliação de engenheiro antes de tapar.
+- Ordem: limpar, reparar, curar, lixar, resina. O pó do lixamento vem antes da pintura das paredes. A quantidade de resina não muda.
+- Cura antes da resina: confirmar com o fabricante. O verniz acrílico da Suvinil pede 28 dias em concreto novo.
+- Fontes: https://bra.sika.com/dam/dms/br01/l/sika-monotop-2500.pdf · https://masseiraplastica.com.br/tratamento-de-concreto-com-estuque-e-lixamento/ · https://cdn.suvinil.com.br/catalog/products/8/docs/bt/suvinil-verniz-acrilico.pdf
