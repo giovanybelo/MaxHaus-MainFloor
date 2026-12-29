@@ -1,8 +1,8 @@
-# QT-R01 · Quantidades de tinta e resina · MainFloor (29/12/2026)
+# QT-R02 · Quantidades de tinta e resina · MainFloor (29/12/2026)
 
 Só o andar inferior. Áreas tiradas do Caderno Alternativo REV. Z4, já sem portas e janelas. Todos os volumes têm 10% de sobra. Nada comprado; as cores estão em teste. Medir em obra antes de fechar.
 
-Substitui a QT-R00. O que mudou: a parede das janelas da sala fica clara (decisão do Giovany, 29/12); azul só nos tijolinhos; o rendimento da tinta passou para um valor mais conservador, de outra fonte.
+Substitui a QT-R01. O que entrou: lixas, estuque e removedor de tinta para o concreto aparente. Tinta, fundo e resina não mudaram.
 
 ## Lista de compra
 
@@ -17,6 +17,25 @@ Substitui a QT-R00. O que mudou: a parede das janelas da sala fica clara (decis�
 - Duas cores claras (uma na sala, outra nos quartos): 8,0 L em cada. Trocar a lata por 3 galões de cada cor.
 - Resina com 2 demãos: 14,3 L, basta o balde de 18 L.
 - Opcional, fora do pedido: forros de gesso do Quarto 2 e do banheiro, 13,8 m², 2,2 L.
+
+## Preparo do concreto aparente (45 m²: laje 40,2 + hall 4,9)
+
+| Item | Uso | Comprar | Certeza |
+|---|---|---|---|
+| Disco de lixa com velcro, grão 120 | lixamento leve geral e remendos curados | 20 discos (2 caixas de 10) | estimativa: ~3 m² por disco |
+| Disco de lixa com velcro, grão 80 | só rebarbas e pontos ásperos | 10 discos (1 caixa) | estimativa |
+| Folha de lixa para massa ou alvenaria, grão 120 | cantos e bordas, à mão | 10 folhas | estimativa |
+| Estuque para concreto aparente (ref. Sika MonoTop-2500) | remendos de 1 a 6 mm | 1 saco de 20 kg | confirmar pelas fotos |
+| Removedor de tinta em gel, sem diclorometano (ref. Alabastine Gel Removedor) | tinta e respingos no concreto | 1 pote de 900 ml, ~3 a 5 m² | premissa: local e área a confirmar |
+| Máscara PFF2, óculos, luvas para solvente | lixamento e removedor | conforme a equipe | |
+
+- Discos: 225 mm é o diâmetro mais comum. Conferir na máquina o diâmetro e os furos (há versões de 6 e de 8). Preferir carbeto de silício; os discos comuns são de óxido de alumínio, para massa e madeira.
+- O concreto gasta o disco rápido e um guia do setor não recomenda a lixadeira girafa para desbaste de concreto. Usar só para lixamento leve. Abrir uma caixa, medir quantos m² rende, e só então comprar o resto.
+- Removedor: a ficha cita alvenaria, não concreto. Testar num canto. A alternativa que cita superfície cimentícia é o Striptizi Gel (Montana), 3 a 6 m² por litro, mas tem solventes clorados.
+- Ordem: removedor, limpeza do resíduo e secagem, lixamento leve, reparo, cura, lixar remendos, aspirar, resina.
+- O removedor é inflamável: janelas abertas, longe de chama e faísca. Não lixar antes de secar e ventilar.
+- Área grande pintada: não usar gel no teto todo; preferir remoção mecânica.
+- Fontes: https://www.alabastine.com.br/files/2020/04/BT-Gel-Removedor.pdf · https://montana.com.br/wp-content/uploads/2024/05/BT-STRIPTIZI-GEL-REV-00.pdf · https://ojeitocerto.com.br/lixadeira-de-parede-girafa/ · https://hessen.com.br/produto/hessen/abrasivos/disco-de-lixa-velcro-teto-parede/
 
 ## Áreas de parede (m², líquidas)
 
