@@ -8,8 +8,8 @@ Substitui a QT-R00. O que mudou: a parede das janelas da sala fica clara (decis�
 
 | Item | Onde | Área | Conta | Comprar |
 |---|---|---|---|---|
-| Tinta acrílica fosca clara (Lua de Cristal N517 ou Sorbet de Baunilha B509) | paredes da sala, hall, Quarto 1 e Quarto 2 | 99,9 m² | 15,9 L | 1 lata de 18 L (ou 16 L, se a cor só sair em base: fica sem folga além dos 10%) |
-| Tinta acrílica fosca azul (Luau R666, a confirmar no teste) | tijolinhos, parede sul do Quarto 1 | 12,5 m² | 3,7 L | 1 galão de 3,2 L + 1 quarto de 0,8 L |
+| Tinta acrílica fosca clara (Lua de Cristal N517 ou Sorbet de Baunilha B509) | paredes da sala, hall, Quarto 1 e Quarto 2 | 99,9 m² | 16,0 L | 1 lata de 18 L (ou 16 L, se a cor só sair em base: fica sem folga além dos 10%) |
+| Tinta acrílica fosca azul (Luau R666, a confirmar no teste) | tijolinhos, parede sul do Quarto 1 | 12,5 m² | 3,8 L | 1 galão de 3,2 L + 1 quarto de 0,8 L |
 | Fundo preparador base água | tijolinhos e paredes novas R02 e R05 | 26,5 m² | 1 demão | 1 galão de 3,6 L |
 | Resina acrílica incolor fosca, base água | laje aparente | 40,2 m² | 19,1 L (3 demãos) | ver linha abaixo |
 | A mesma resina | parede de concreto do hall | 4,9 m² | 2,3 L (3 demãos) | total 21,4 L: 1 balde de 18 L + 1 galão de 3,6 L |
